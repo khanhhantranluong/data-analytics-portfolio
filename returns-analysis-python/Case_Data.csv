@@ -1,0 +1,1501 @@
+order_id,customer_id,product_id,product_category,brand,price,discount,quantity,order_date,customer_tenure_months,avg_past_return_rate,region,signup_channel,shipping_time,promised_delivery_days,delay_flag,warehouse_region,rating,return_flag
+A10001,C5552,P1005, Sports ,Nike,36.0,13.0,1,08/09/2025,51,0.17,West,Paid Search,6.0,4,Yes,West DC,4.0,no
+A10002,C5553,P1019,Electronics,Apple,559.83,0.0,1,2025-07-14,7,0.41,West,Paid Search,2.0,2,No,West DC,5.0,no
+A10003,C5367,P1024,Electronics,Samsung,658.98,0.0,2,2025-06-30,7,0.08,Northeast,email,4.0,2,Yes,Central DC,4.0,yes
+A10004,C5248,P1023,Electronics,Samsung,456.39,0.0,2,07/07/2025,17,0.37,Northeast,Organic,7.0,3,Yes,East DC,4.0,no
+A10005,C5566,P1070,Sports,Puma,12.0,0.0,1,2025-08-27,23,0.08,South,Referral,4.0,2,Yes,West DC,4.0,no
+A10006,C5169,P1069,Sports,Adidas,57.0,14.0,2,Jul 25 2025,35,0.03,Midwest,Paid Search,3.0,3,No,East DC,5.0,no
+A10007,C5185,P1047,Home,KitchenAid,79.72,0.0,2,2025-07-21,27,0.29,Northeast,Paid Search,3.0,4,No,Central DC,5.0,no
+A10008,C5032,P1059,Beauty,Sephora,27.19,11.0,1,2025-02-17,46,0.1,South,Social,3.0,2,Yes,East DC,4.0,no
+A10009,C5436,P1025,Electronics,Samsung,223.0,0.04,1,2025-03-22,50,0.28,Mid-West,Organic,2.0,3,No,Central DC,4.0,no
+A10010,C5489,P1066,Sports,Puma,26.8,27.0,1,2025-06-16,13,0.3,Northeast, Email ,2.0,2,No,East DC,5.0,no
+A10011,C5509,P1057,Beauty,Sephora,34.74,14.0,1,09/02/2025,2,0.12,Northeast,Social,2.0,4,No,East DC,,no
+A10012,C5515,P1063,Beauty,Sephora,52.08,0.21,2,2025-04-10,10,0.17,West,Referral,4.0,5,Yes,East DC,5.0,no
+A10013,C5544,P1068,Sports,Under Armour,171.8,0.09,1,Jun 17 2025,30,0.2,west, Referral ,8.0,5,Yes,East DC,4.0,no
+A10014,C5339,P1065,Sports,Under Armour,164.0,10.0,1,2025-04-05,37,0.32,West,Social,6.0,4,No,East DC,5.0,no
+A10015,C5452,P1044,Home,Ikea,113.39,0.18,1,04/24/2025,30,0.04,Northeast,Email,1.0,2,No,Central DC,5.0,no
+A10016,C5595,P1051,Beauty,L'Oreal,83.0,0.09,1,May 20 2025,5,,Northeast,Referral,0.0,2,no,East DC,5.0,no
+A10017,C5401,P1006, Sports ,Adidas,35.0,29.0,1,2025-01-19,5,0.06,Northeast,Email,1.0,2,No,Central DC,4.0,no
+A10018,C5197,P1066,Sports,Puma,27.87,0.14,1,2025-08-03,24,0.2,West,Email,3.0,2,Yes,Central DC,5.0,no
+A10019,C5526,P1019,Electronics,Apple,579.4,0.0,2,2025-01-06,4,,South,Social,7.0,5,Yes,East DC,3.0,no
+A10020,C5570,P1069,Sports,Adidas,48.0,12.0,3,Jun 26 2025,48,0.17,South,Paid Search,4.0,5,No,West DC,4.0,no
+A10021,C5204,P1071,Sports,Adidas,180.41,4.0,1,2025-03-15,31,0.08,Northeast,Email,2.0,3,No,East DC,5.0,no
+A10022,C5166,P1022,Electronics,Anker,312.78,0.06,1,2025-03-25,12,0.34,West,Organic,6.0,3,Yes,Central DC,4.0,no
+A10023,C5483,P1066,Sports,Puma,29.0,0.0,1,2025-08-21,6,,Midwest,Referral,6.0,4,Yes,East DC,4.0,no
+A10024,C5443,P1059,Beauty,Sephora,31.07,10.0,1,Jan 25 2025,7,0.06,Northeast,Referral,6.0,4,Yes,East DC,5.0,no
+A10025,C5284,P1065,Sports,Under Armour,157.0,0.0,1,Apr 16 2025,4,0.03,South,Paid Search,6.0,4,Yes,West DC,,yes
+A10026,C5262,P1048,Home,Cuisinart,302.0,24.0,1,May 07 2025,5,,West,Paid Search,4.0,2,Yes,East DC,,no
+A10027,C5409,P1028,Electronics,Samsung,64.0,0.08,2,02/10/2025,6,,West,social,6.0,2,Yes,East DC,4.0,yes
+A10028,C5170,P1050,Beauty,Nivea,92.32,16.0,1,06/10/2025,44,0.16,South,Paid Search,,4,No,Central DC,,yes
+A10029,C5331,P1016,Clothing,Levi's,39.41,17.0,1,06/23/2025,38,0.2,Northeast, Social ,8.0,5,Yes,West DC,5.0,no
+A10030,C5387,P1074,Sports,Nike,182.66,0.19,1,Apr 17 2025,45,0.22,Midwest,Paid Search,2.0,3,N,Central DC,4.0,no
+A10031,C5295,P1060,Beauty,Sephora,78.0,10.0,1,02/27/2025,25,0.51,South,Referral,5.0,3,Yes,East DC,3.0,no
+A10032,C5363,P1060,Beauty,Sephora,89.41,31.0,2,Jan 18 2025,3,,South,Referral,6.0,5,Yes,East DC,3.0,yes
+A10033,C5063,P1022,Electronics,Anker,332.32,0.0,2,03/29/2025,56,0.09,West,Organic,8.0,5,Yes,East DC,5.0,no
+A10034,C5207,P1001,clothing,Levi's,71.98,22.0,2,May 13 2025,6,0.11,Midwest,Organic,3.0,4,No,West DC,3.0,yes
+A10035,C5021,P1071,Sports,Adidas,179.0,0.17,1,08/22/2025,16,0.12,Northeast,Referral,3.0,3,No,East DC,4.0,no
+A10036,C5535,P1025,Electronics,Samsung,216.47,3.0,1,Feb 01 2025,16,0.24,Northeast,Referral,1.0,2,No,East DC,3.0,no
+A10037,C5567,P1005, Sports ,Nike,37.28,0.0,1,2025-05-30,6,0.12,Midwest,Organic,5.0,4,Yes,West DC,4.0,yes
+A10038,C5425,P1005, Sports ,Nike,45.87,9.0,1,2025-08-02,55,0.11,West,Organic,2.0,2,No,Central DC,5.0,no
+A10039,C5457,P1029,Electronics,JBL,627.44,17.0,1,Feb 14 2025,33,0.23,South,Referral,4.0,4,No,East DC,4.0,no
+A10040,C5401,P1066,Sports,Puma,22.21,9.0,1,05/06/2025,5,0.06,Northeast,Email,3.0,2,Yes,Central DC,4.0,no
+A10041,C5235,P1032,Electronics,Anker,1231.37,0.01,2,Jul 20 2025,45,0.19, West ,Referral,0.0,2,N,Central DC,4.0,no
+A10042,C5234,P1028,Electronics,Samsung,64.0,0.04,1,Jun 01 2025,42,0.26,West,Social,3.0,2,Yes,East DC,4.0,no
+A10043,C5584,P1009,Clothing,levi's,82.38,0.21,1,05/21/2025,14,0.09,Northeast,Referral,20.0,3,Y,East DC,3.0,yes
+A10044,C5093,P1048,Home,Cuisinart,309.67,26.0,2,Jan 17 2025,46,0.19,South,Paid Search,6.0,5,Yes,East DC,4.0,no
+A10045,C5071,P1013,Clothing,LEVI'S,118.0,11.0,1,2025-08-29,21,0.36, South ,Referral,1.0,5,No,Central DC,5.0,no
+A10046,C5574,P1017,Electronics,Anker,848.5,22.0,2,2025-05-24,38,0.4,Northeast,Paid Search,5.0,3,Yes,West DC,4.0,no
+A10047,C5025,P1054,Beauty,L'Oreal,17.26,0.0,1,04/28/2025,46,0.09,Midwest,Paid Search,4.0,2,Y,West DC,4.0,no
+A10048,C5199,P1078,Sports,Under Armour,186.0,21.0,1,Jan 30 2025,6,0.21,Midwest,Paid Search,5.0,4,Yes,West DC,3.0,no
+A10049,C5057,P1018,Electronics,JBL,757.65,0.11,2,2025-08-08,3,, West ,Organic,8.0,5,Yes,East DC,3.0,no
+A10050,C5116,P1057,Beauty,Sephora,38.58,0.0,3,07/25/2025,17,0.05,West,Organic,3.0,4,No,Central DC,4.0,no
+A10051,C5040,P1059,Beauty,Sephora,27.94,0.02,1,2025-04-06,8,0.33,South,paid search,5.0,4,yes,West DC,5.0,no
+A10052,C5414,P1002,clothing,Levi's,132.0,16.0,1,Jul 26 2025,14,0.03,South, Email ,6.0,4,Y,West DC,4.0,no
+A10053,C5048,P1025,Electronics,Samsung,222.64,0.0,1,Jul 30 2025,6,,Northeast,Referral,1.0,4,No,Central DC,4.0,yes
+A10054,C5044,P1029,Electronics,JBL,591.03,0.0,1,08/03/2025,3,,Midwest,Organic,5.0,2,Yes,West DC,4.0,no
+A10055,C5576,P1036,Home,HomeBasics,217.39,15.0,2,Sep 24 2025,65,0.2,Northeast,Organic,4.0,4,No,Central DC,4.0,no
+A10056,C5054,P1016,Clothing,Levi's,34.89,0.08,1,2025-07-23,6,0.09,Midwest,Paid Search,3.0,3,No,East DC,4.0,no
+A10057,C5300,P1011,Clothing, Levi's ,18.2,16.0,1,2025-05-26,29,0.07,Northeast,Social,5.0,4,Yes,West DC,,yes
+A10058,C5318,P1062,Beauty,Maybelline,32.7,0.1,1,2025-06-22,41,0.33,south ,Social,2.0,3,No,West DC,4.0,no
+A10059,C5156,P1021,Electronics,Sony,291.0,0.0,1,2025-07-26,0,0.04,West,Organic,4.0,3,Yes,West DC,4.0,no
+A10060,C5388,P1023,Electronics,Samsung,446.64,13.0,3,09/14/2025,33,0.14,West,Social,6.0,4,Yes,East DC,5.0,no
+A10061,C5575,P1022,Electronics,Anker,336.37,0.13,1,2025-06-27,8,0.27,West,Paid Search,6.0,5,Yes,East DC,4.0,no
+A10062,C5217,P1056,Beauty,Dove,13.58,0.13,1,2025-07-01,6,0.4,Northeast,Paid Search,7.0,4,yes,Central DC,,yes
+A10063,C5550,P1048,Home,Cuisinart,301.21,0.14,2,May 23 2025,36,0.17,Midwest,Social,5.0,3,Yes,Central DC,,no
+A10064,C5400,P1013,Clothing,LEVI'S,117.74,16.0,1,Mar 27 2025,42,0.09,Midwest,Paid Search,,3,Yes,West DC,4.0,no
+A10065,C5166,P1031,Electronics,Apple,91.3,13.0,2,Jul 27 2025,12,0.34,West,Organic,6.0,5,Yes,Central DC,3.0,yes
+A10066,C5125,P1010,Sports,nike,106.0,0.08,1,2025-03-02,3,,West,Referral,5.0,2,yes,East DC,3.0,no
+A10067,C5276,P1048,Home,Cuisinart,319.86,0.0,1,2025-01-14,0,0.09,West,Organic,6.0,5,Yes,Central DC,,no
+A10068,C5288,P1011,Clothing, Levi's ,22.05,0.14,2,07/01/2025,17,0.12,South,Paid Search,4.0,4,no,West DC,3.0,yes
+A10069,C5458,P1022,Electronics,Anker,347.06,15.0,1,2025-08-02,16,0.21,Northeast,Referral,8.0,3,Yes,West DC,4.0,no
+A10070,C5093,P1046,Home,Dyson,169.0,0.23,1,Aug 10 2025,46,0.19,South,Paid Search,,3,Yes,West DC,5.0,no
+A10071,C5166,P1003,clothing,H&M,111.28,0.18,1,Mar 16 2025,12,0.34,West,Organic,5.0,5,No,West DC,4.0,no
+A10072,C5150,P1020,Electronics,JBL,149.64,0.0,1,May 24 2025,42,0.11,West,Organic,4.0,4,No,Central DC,3.0,no
+A10073,C5519,P1080,Sports,Adidas,82.52,9.0,2,2025-03-14,42,0.15,Midwest,Social,5.0,4,Yes,East DC,,no
+A10074,C5179,P1037,Home,KitchenAid,161.14,0.0,2,08/10/2025,15,0.12,Northeast,Organic,3.0,3,No,East DC,4.0,no
+A10075,C5366,P1020,Electronics,JBL,145.65,0.0,1,01/11/2025,33,0.21,South,Organic,1.0,3,No,Central DC,5.0,no
+A10076,C5098,P1050,Beauty,Nivea,92.0,0.05,1,Mar 25 2025,62,0.12,South,Referral,0.0,2,No,Central DC,4.0,no
+A10077,C5584,P1040,Home,KitchenAid,23.92,5.0,1,02/25/2025,14,0.09,Northeast,Referral,1.0,2,Yes,Central DC,3.0,no
+A10078,C5060,P1010,Sports,nike,109.27,0.28,1,06/15/2025,35,0.17,South,Email,3.0,5,No,Central DC,5.0,no
+A10079,C5383,P1022,Electronics,Anker,355.0,8.0,1,Sep 23 2025,20,0.3,South,Organic,0.0,2,No,West DC,5.0,no
+A10080,C5424,P1024,Electronics,Samsung,729.18,0.03,1,2025-04-16,2,0.09,South,Organic,0.0,2,no,Central DC,,no
+A10081,C5181,P1056,Beauty,Dove,11.0,0.0,1,Apr 16 2025,14,0.17,South,Organic,1.0,3,No,Central DC,3.0,no
+A10082,C5271,P1079,Sports,Under Armour,141.89,12.0,1,07/27/2025,20,0.19,West,Email,7.0,4,Yes,East DC,4.0,no
+A10083,C5201,P1063,Beauty,Sephora,49.0,0.16,1,Jul 15 2025,28,0.09,South,Social,8.0,5,Yes,West DC,,no
+A10084,C5187,P1062,Beauty,Maybelline,31.76,0.16,2,2025-05-12,52,0.14,South,Organic,2.0,2,No,Central DC,5.0,no
+A10085,C5551,P1072,Sports,Puma,159.52,4.0,1,08/10/2025,37,0.18,South,Social,6.0,4,No,East DC,4.0,no
+A10086,C5451,P1028,Electronics,Samsung,67.17,0.18,1,2025-09-04,5,,Northeast, Email ,4.0,4,no,Central DC,,no
+A10087,C5072,P1062,Beauty,Maybelline,37.0,0.19,1,06/26/2025,41,0.4,West,Social,5.0,4,Yes,East DC,,no
+A10088,C5349,P1069,Sports,Adidas,,0.0,1,01/13/2025,28,0.27,South,Organic,7.0,5,Yes,West DC,3.0,no
+A10089,C5557,P1042,Home,Cuisinart,92.0,0.17,2,02/27/2025,4,0.08,Midwest,Referral,4.0,2,Yes,East DC,5.0,no
+A10090,C5328,P1023,Electronics,Samsung,384.0,0.0,1,06/05/2025,21,0.07,West,organic,3.0,4,N,Central DC,4.0,no
+A10091,C5473,P1061,Beauty,Sephora,42.0,0.0,1,Apr 04 2025,37,0.12,West,Referral,6.0,5,N,East DC,5.0,no
+A10092,C5338,P1013,Clothing,LEVI'S,133.0,0.0,1,02/22/2025,9,0.37,midwest,Paid Search,6.0,5,Yes,Central DC,,yes
+A10093,C5471,P1052,Beauty,L'Oreal,56.29,0.15,1,Aug 25 2025,40,0.39,Northeast,social,3.0,4,No,Central DC,5.0,no
+A10094,C5072,P1027,Electronics,Anker,596.45,5.0,1,08/09/2025,41,0.4,West,Social,4.0,2,Yes,Central DC,2.0,yes
+A10095,C5424,P1023,Electronics,Samsung,408.92,0.0,2,2025-07-19,2,0.09,South,Organic,4.0,5,No,West DC,5.0,yes
+A10096,C5233,P1049,Beauty,Maybelline,74.26,0.1,1,06/05/2025,20,0.46,Northeast,Social,0.0,5,Yes,East DC,,no
+A10097,C5273,P1006, Sports ,Adidas,39.6,11.0,1,Mar 24 2025,46,0.27,West,social,4.0,3,Yes,East DC,,yes
+A10098,C5186,P1056,Beauty,Dove,13.34,0.0,1,2025-05-17,28,0.25,South,Organic,3.0,5,No,Central DC,,no
+A10099,C5367,P1016,Clothing,Levi's,36.65,0.12,1,Mar 08 2025,7,0.08,northEast,Email,0.0,5,No,West DC,4.0,no
+A10100,C5250,P1024,Electronics,Samsung,706.04,18.0,1,Jun 01 2025,23,0.36,Midwest,Paid Search,5.0,3,Yes,East DC,4.0,no
+A10101,C5005,P1067,Sports,Puma,244.0,18.0,2,May 20 2025,19,0.64,West,Email,5.0,5,No,East DC,5.0,no
+A10102,C5471,P1004, Clothing ,H&M,79.72,6.0,1,May 29 2025,40,0.39,Northeast, Social ,4.0,3,Yes,Central DC,5.0,no
+A10103,C5433,P1062,Beauty,Maybelline,31.16,0.14,1,Mar 11 2025,11,0.25,Midwest,Paid Search,4.0,4,no,East DC,3.0,no
+A10104,C5112,P1047,Home,KitchenAid,79.0,0.0,1,07/11/2025,16,0.44,South,Organic,3.0,2,Yes,West DC,3.0,no
+A10105,C5552,P1010,Sports,nike,113.37,0.13,1,2025-02-25,51,0.17,West,Paid Search,5.0,5,No,West DC,,yes
+A10106,C5443,P1069,Sports,Adidas,59.8,0.12,1,2025-04-18,7,0.06,Northeast,Referral,3.0,3,no,Central DC,4.0,no
+A10107,C5602,P1077,Sports,Puma,37.0,9.0,1,2025-09-04,62,0.08,South,Paid Search,1.0,3,No,East DC,4.0,no
+A10108,C5543,P1052,Beauty,L'Oreal,52.79,15.0,1,Sep 06 2025,2,,Northeast,Email,2.0,2,no,Central DC,,yes
+A10109,C5191,P1054,Beauty,L'Oreal,15.38,7.0,2,07/09/2025,3,,south , Organic ,3.0,2,Yes,East DC,5.0,no
+A10110,C5529,P1013,Clothing,LEVI'S,105.03,0.0,1,2025-09-26,42,0.42,South,Email,4.0,5,no,Central DC,3.0,yes
+A10111,C5415,P1035,Home,HomeBasics,43.13,6.0,1,01/05/2025,64,0.02,South,Paid Search,4.0,3,yes,East DC,,yes
+A10112,C5532,P1006, Sports ,Adidas,37.51,0.16,1,Jan 19 2025,17,0.36,Northeast,Paid Search,7.0,4,Yes,East DC,2.0,yes
+A10113,C5575,P1035,Home,HomeBasics,,17.0,1,May 25 2025,8,0.27,West,Paid Search,1.0,2,No,East DC,4.0,no
+A10114,C5327,P1050,Beauty,Nivea,87.33,0.05,1,2025-08-27,20,0.06,South,Paid Search,3.0,5,no,West DC,,no
+A10115,C5187,P1080,Sports,Adidas,89.15,0.0,2,Jun 20 2025,52,0.14,South,Organic,4.0,4,No,West DC,,no
+A10116,C5159,P1073,Sports,Wilson,167.84,0.0,1,Aug 18 2025,47,0.04,Northeast,Organic,3.0,4,No,Central DC,3.0,no
+A10117,C5197,P1039,Home,Ikea,152.96,12.0,2,May 02 2025,24,0.2,West,Email,4.0,2,yes,East DC,4.0,yes
+A10118,C5494,P1004, Clothing ,H&M,70.33,0.08,2,01/06/2025,52,0.08,South,Organic,3.0,3,No,Central DC,,yes
+A10119,C5376,P1063,Beauty,Sephora,53.97,13.0,1,08/02/2025,6,0.1,Northeast,Email,6.0,3,Yes,West DC,3.0,no
+A10120,C5504,P1070,Sports,Puma,14.0,8.0,1,2025-01-03,7,0.16,South,Social,1.0,2,No,Central DC,4.0,no
+A10121,C5393,P1060,Beauty,Sephora,94.08,0.0,1,2025-07-21,4,,South,Paid Search,0.0,2,N,Central DC,,no
+A10122,C5083,P1047,Home,KitchenAid,68.0,0.16,1,09/05/2025,1,,South,Social,4.0,3,Yes,West DC,3.0,yes
+A10123,C5368,P1025,Electronics,Samsung,214.77,0.18,2,Jan 25 2025,28,0.27,west,Paid Search,4.0,2,Yes,Central DC,4.0,no
+A10124,C5334,P1048,Home,Cuisinart,301.43,4.0,1,Jan 18 2025,30,0.09,West,referral ,30.0,2,Yes,Central DC,4.0,no
+A10125,C5483,P1059,Beauty,Sephora,30.3,7.0,1,09/03/2025,6,,Midwest,Referral,4.0,3,Yes,West DC,5.0,no
+A10126,C5474,P1059,Beauty,Sephora,35.0,25.0,1,03/04/2025,19,0.1,South,Email,3.0,2,yes,Central DC,4.0,no
+A10127,C5012,P1013,Clothing,LEVI'S,109.0,6.0,2,03/31/2025,38,0.41,Northeast,organic,3.0,2,Yes,East DC,,no
+A10128,C5175,P1076,Sports,Puma,83.0,0.0,1,07/14/2025,42,0.16,Northeast,Paid Search,2.0,4,No,East DC,4.0,no
+A10129,C5228,P1047,Home,KitchenAid,73.49,0.14,1,2025-05-28,22,0.13,South,Paid Search,1.0,2,No,West DC,4.0,no
+A10130,C5281,P1070,Sports,Puma,13.9,7.0,1,Jan 30 2025,15,0.11,Northeast,Email,6.0,4,Y,West DC,3.0,yes
+A10131,C5045,P1019,Electronics,Apple,584.0,0.0,1,Aug 19 2025,12,0.37,South,Referral,6.0,4,Yes,West DC,4.0,no
+A10132,C5550,P1070,Sports,Puma,13.0,0.12,2,2025-01-05,36,0.17,Mid-West,Social,1.0,2,no,Central DC,4.0,no
+A10133,C5587,P1037,Home,KitchenAid,148.59,3.0,1,06/08/2025,3,0.12,Northeast,Organic,3.0,3,Yes,West DC,5.0,no
+A10134,C5384,P1035,Home,HomeBasics,43.32,0.13,1,05/18/2025,25,0.04,South,Social,8.0,4,Yes,East DC,4.0,no
+A10135,C5130,P1066,Sports,Puma,30.03,0.13,1,2025-01-04,11,0.21,South,Paid Search,6.0,4,yes,West DC,4.0,no
+A10136,C5327,P1026,Electronics,JBL,467.51,0.0,1,Feb 16 2025,20,0.06,South,Paid Search,1.0,2,no,West DC,,no
+A10137,C5181,P1071,Sports,Adidas,195.0,7.0,1,2025-07-01,14,0.17,South,Organic,8.0,5,Yes,East DC,,no
+A10138,C5316,P1054,Beauty,L'Oreal,16.85,7.0,1,Aug 13 2025,14,0.15,South,Email,4.0,2,Yes,West DC,,no
+A10139,C5361,P1042,Home,Cuisinart,,10.0,1,2025-01-12,0,,Midwest,Organic,7.0,5,Yes,West DC,,yes
+A10140,C5424,P1073,Sports,Wilson,147.47,0.0,1,Jun 08 2025,2,0.09,South,Organic,6.0,3,Y,Central DC,5.0,no
+A10141,C5569,P1078,Sports,Under Armour,194.0,13.0,1,2025-05-26,14,0.12,South,Social,,5,Yes,Central DC,4.0,no
+A10142,C5128,P1058,Beauty,L'Oreal,35.0,13.0,1,08/05/2025,29,0.11,Midwest,Paid Search,5.0,5,No,West DC,5.0,no
+A10143,C5096,P1033,Home,HomeBasics,222.68,19.0,2,Jul 06 2025,4,0.1,south ,Social,25.0,4,Yes,Central DC,3.0,yes
+A10144,C5452,P1021,Electronics,Sony,275.0,0.1,1,Mar 28 2025,30,0.04,Northeast,Email,1.0,2,Yes,East DC,,no
+A10145,C5142,P1061,Beauty,Sephora,36.67,8.0,1,2025-07-25,9,0.1,Northeast,Organic,4.0,2,Yes,East DC,4.0,no
+A10146,C5043,P1031,Electronics,Apple,74.37,0.09,1,2025-04-05,34,0.24,South, Social ,6.0,5,Yes,East DC,4.0,no
+A10147,C5508,P1072,Sports,Puma,151.0,0.06,1,Feb 27 2025,2,0.2,Northeast,Referral,6.0,4,Yes,East DC,,yes
+A10148,C5437,P1001,clothing,Levi's,65.41,20.0,1,May 11 2025,1,0.07, South ,Referral,7.0,5,Yes,Central DC,,yes
+A10149,C5188,P1035,Home,HomeBasics,45.0,0.03,1,2025-08-31,28,0.32,Northeast,Social,3.0,2,Y,Central DC,4.0,no
+A10150,C5102,P1045,Home,Ikea,189.24,11.0,2,Feb 12 2025,8,0.36,west,Organic,3.0,3,No,Central DC,4.0,no
+A10151,C5211,P1072,Sports,Puma,191.53,4.0,1,2025-07-30,0,,Northeast,Referral,3.0,4,no,East DC,4.0,no
+A10152,C5551,P1051,Beauty,L'Oreal,75.21,12.0,1,2025-04-08,37,0.18,South,Social,6.0,4,Yes,Central DC,4.0,no
+A10153,C5427,P1019,Electronics,Apple,523.0,0.0,1,Aug 20 2025,2,,Midwest,social,4.0,2,yes,West DC,4.0,no
+A10154,C5328,P1059,Beauty,Sephora,34.0,11.0,1,2025-02-15,21,0.07, West ,organic,6.0,5,No,West DC,,no
+A10155,C5600,P1080,Sports,Adidas,86.0,0.13,1,Mar 16 2025,31,0.48,West,Organic,4.0,2,Yes,West DC,5.0,no
+A10156,C5480,P1049,Beauty,Maybelline,69.53,0.0,1,Jan 28 2025,44,0.08,Midwest,PaidSearch,6.0,3,Yes,West DC,5.0,no
+A10157,C5367,P1057,Beauty,Sephora,35.77,0.11,1,07/27/2025,7,0.08,Northeast,Email,3.0,5,no,Central DC,5.0,no
+A10158,C5414,P1045,Home,Ikea,170.66,19.0,1,03/05/2025,14,0.03,South,Email,5.0,3,Yes,Central DC,4.0,no
+A10159,C5246,P1038,Home,Cuisinart,59.0,2.0,1,2025-05-18,27,0.1,Midwest, Organic ,3.0,2,Yes,West DC,4.0,no
+A10160,C5441,P1007,CLOTHING,Levi's,23.41,0.0,1,2025-09-17,1,,West,email,7.0,5,Yes,East DC,2.0,yes
+A10161,C5513,P1071,Sports,Adidas,194.82,0.07,1,09/01/2025,36,0.44,South,Organic,6.0,4,Yes,Central DC,,no
+A10162,C5283,P1032,Electronics,Anker,1126.17,0.0,2,Jul 06 2025,3,,West,Social,2.0,3,No,West DC,5.0,no
+A10163,C5031,P1004, Clothing ,H&M,90.49,0.0,1,2025-01-30,0,0.19,Midwest,Social,4.0,3,Yes,East DC,,no
+A10164,C5278,P1075,Sports,Nike,20.08,0.0,2,2025-09-10,5,,West,Paid Search,3.0,2,Yes,Central DC,4.0,no
+A10165,C5257,P1058,Beauty,L'Oreal,39.77,0.03,3,01/19/2025,30,0.18,Midwest,Social,0.0,2,N,Central DC,,no
+A10166,C5101,P1018,Electronics,JBL,801.68,13.0,1,Apr 28 2025,18,0.27,South,Email,7.0,5,Y,East DC,5.0,no
+A10167,C5155,P1039,Home,Ikea,164.92,7.0,3,Jun 21 2025,31,0.29,West,Paid Search,4.0,4,Yes,West DC,3.0,no
+A10168,C5274,P1003,clothing,H&M,100.16,27.0,1,2025-07-29,12,0.18,Northeast,Paid Search,4.0,4,N,Central DC,4.0,no
+A10169,C5196,P1022,Electronics,Anker,307.89,4.0,1,2025-09-08,39,0.4,Northeast,organic,6.0,3,No,West DC,4.0,no
+A10170,C5144,P1014,Sports,NIKE,43.79,0.1,1,05/30/2025,20,0.25,West,Referral,3.0,3,No,Central DC,3.0,yes
+A10171,C5416,P1069,Sports,Adidas,53.93,0.17,1,05/03/2025,48,0.12,South,Referral,7.0,5,Yes,East DC,3.0,no
+A10172,C5387,P1010,Sports,nike,99.89,15.0,1,05/27/2025,45,0.22,midwest,Paid Search,5.0,5,No,Central DC,4.0,no
+A10173,C5067,P1008,CLOTHING,Levi's,122.52,2.0,1,2025-01-15,1,,South,Referral,8.0,5,Yes,West DC,,yes
+A10174,C5614,P1041,Home,Dyson,284.8,0.0,2,Jul 19 2025,6,0.06,Northeast,Paid Search,4.0,2,Yes,Central DC,,no
+A10175,C5369,P1050,Beauty,Nivea,77.3,0.0,1,Jan 18 2025,26,0.33,Northeast,Organic,6.0,4,Yes,West DC,4.0,no
+A10176,C5190,P1013,Clothing,LEVI'S,120.81,0.17,1,May 17 2025,22,0.3,Northeast,Organic,0.0,2,No,Central DC,3.0,yes
+A10177,C5232,P1068,Sports,Under Armour,193.76,0.15,1,04/28/2025,3,,Midwest,Social,3.0,3,No,West DC,4.0,yes
+A10178,C5367,P1066,Sports,Puma,27.04,12.0,1,04/21/2025,7,0.08,Northeast,Email,1.0,2,No,East DC,5.0,no
+A10179,C5439,P1075,Sports,Nike,30.57,0.16,2,2025-08-02,25,0.32,South,Referral,4.0,5,No,West DC,4.0,no
+A10180,C5440,P1019,Electronics,Apple,552.36,0.04,1,2025-06-29,45,0.32,South,Social,5.0,2,no,East DC,4.0,no
+A10181,C5253,P1049,Beauty,Maybelline,77.0,0.14,3,2025-05-06,18,0.17,Mid-West,Paid Search,6.0,4,Yes,Central DC,4.0,no
+A10182,C5343,P1054,Beauty,L'Oreal,15.0,0.21,1,08/20/2025,25,0.42,Midwest,Paid Search,4.0,3,Y,Central DC,4.0,no
+A10183,C5085,P1025,Electronics,Samsung,225.76,0.0,1,2025-06-07,2,0.22,West,Referral,2.0,4,No,Central DC,5.0,no
+A10184,C5589,P1018,Electronics,JBL,840.31,5.0,1,Mar 29 2025,31,0.19,Midwest,Referral,3.0,5,No,Central DC,,no
+A10185,C5303,P1040,Home,KitchenAid,28.74,0.08,1,2025-09-02,27,0.4,South,Paid Search,5.0,5,No,Central DC,5.0,no
+A10186,C5109,P1057,Beauty,Sephora,39.86,0.19,2,Apr 11 2025,39,0.28,West,Email,7.0,3,Yes,East DC,,no
+A10187,C5604,P1017,Electronics,Anker,912.23,0.0,1,02/07/2025,41,0.13,Northeast,Organic,4.0,5,No,Central DC,5.0,no
+A10188,C5075,P1014,Sports,NIKE,43.0,0.19,1,Aug 25 2025,22,0.08,Midwest,email,0.0,2,Yes,Central DC,5.0,no
+A10189,C5035,P1062,Beauty,Maybelline,36.0,0.0,1,08/14/2025,35,0.29,South,Social,1.0,3,No,East DC,,no
+A10190,C5221,P1019,Electronics,Apple,516.49,0.0,2,2025-08-24,23,0.04,Northeast,PaidSearch,6.0,5,Y,East DC,,no
+A10191,C5439,P1018,Electronics,JBL,702.16,21.0,1,Feb 17 2025,25,0.32,South,Referral,5.0,3,Yes,Central DC,5.0,no
+A10192,C5491,P1039,Home,Ikea,149.79,17.0,1,01/15/2025,18,0.33,South,Paid Search,6.0,5,Yes,Central DC,,no
+A10193,C5516,P1063,Beauty,Sephora,55.0,0.0,2,Mar 10 2025,37,0.14,West,Paid Search,1.0,3,No,Central DC,3.0,no
+A10194,C5247,P1005, Sports ,Nike,33.45,0.0,1,Jan 08 2025,0,,South,Organic,6.0,4,Yes,Central DC,5.0,no
+A10195,C5067,P1063,Beauty,Sephora,60.0,0.0,1,Jun 13 2025,1,,South,Referral,7.0,5,Yes,West DC,3.0,no
+A10196,C5376,P1013,Clothing,LEVI'S,116.0,0.23,1,Mar 01 2025,6,0.1,Northeast,Email,6.0,5,Yes,West DC,3.0,no
+A10197,C5615,P1040,Home,KitchenAid,27.7,5.0,2,2025-08-11,0,,Northeast,Organic,3.0,4,Yes,Central DC,4.0,no
+A10198,C5089,P1031,Electronics,Apple,80.07,0.0,3,Aug 08 2025,46,0.24,Northeast,Organic,5.0,3,Yes,West DC,5.0,no
+A10199,C5106,P1070,Sports,Puma,14.0,9.0,1,Aug 02 2025,1,0.12,Midwest,Paid Search,4.0,5,No,Central DC,,no
+A10200,C5467,P1062,Beauty,Maybelline,28.75,10.0,2,Jul 02 2025,28,0.23,South,Paid Search,5.0,3,Yes,East DC,4.0,no
+A10201,C5270,P1049,Beauty,Maybelline,77.0,9.0,1,Aug 20 2025,18,0.24,South,Social,5.0,4,Y,East DC,4.0,no
+A10202,C5584,P1080,Sports,Adidas,81.54,5.0,2,Aug 03 2025,14,0.09,Northeast,Referral,4.0,3,Yes,East DC,4.0,no
+A10203,C5134,P1029,Electronics,JBL,575.0,9.0,1,2025-03-16,15,0.2,Midwest,Paid Search,4.0,4,No,West DC,4.0,no
+A10204,C5166,P1061,Beauty,Sephora,36.58,5.0,1,2025-06-28,12,0.34,West,Organic,7.0,4,Yes,East DC,3.0,yes
+A10205,C5112,P1059,Beauty,Sephora,31.7,0.0,2,Feb 04 2025,16,0.44,South,Organic,4.0,3,Yes,East DC,3.0,no
+A10206,C5379,P1003,clothing,H&M,107.93,15.0,1,2025-06-27,8,0.31,South,Paid Search,6.0,4,Yes,Central DC,3.0,yes
+A10207,C5575,P1037,Home,KitchenAid,145.0,0.0,1,Jun 24 2025,8,0.27,West,Paid Search,7.0,4,Yes,West DC,4.0,no
+A10208,C5446,P1014,Sports,NIKE,45.24,3.0,1,2025-05-31,3,0.05,Northeast,Organic,4.0,2,Yes,East DC,3.0,yes
+A10209,C5050,P1078,Sports,Under Armour,188.41,0.0,1,2025-03-20,9,0.16,Midwest,Email,1.0,2,Y,Central DC,,no
+A10210,C5387,P1062,Beauty,Maybelline,35.0,7.0,2,08/10/2025,45,0.22,Midwest,Paid Search,4.0,5,No,East DC,5.0,no
+A10211,C5001,P1034,Home,Ikea,96.1,0.0,1,07/11/2025,6,,South,Organic,2.0,5,No,West DC,,no
+A10212,C5550,P1014,Sports,NIKE,43.27,13.0,3,2025-09-02,36,0.17,Mid-West, Social ,7.0,4,Yes,West DC,,yes
+A10213,C5022,P1035,Home,HomeBasics,38.39,13.0,2,2025-05-10,39,0.17,Northeast,Social,3.0,2,yes,East DC,,no
+A10214,C5132,P1039,Home,Ikea,157.0,0.14,1,Jul 20 2025,35,0.2,South,Referral,3.0,3,No,Central DC,5.0,no
+A10215,C5426,P1057,Beauty,Sephora,35.84,11.0,1,2025-06-06,4,,Northeast,Organic,6.0,2,Yes,East DC,4.0,no
+A10216,C5422,P1018,Electronics,JBL,740.0,13.0,1,Jun 20 2025,55,0.19,West,Paid Search,4.0,3,Yes,East DC,4.0,no
+A10217,C5059,P1032,Electronics,Anker,1104.0,15.0,1,02/25/2025,21,0.27,Northeast,Paid Search,4.0,5,No,East DC,2.0,yes
+A10218,C5013,P1056,Beauty,Dove,11.0,0.0,2,03/20/2025,2,,Northeast,Organic,6.0,4,Yes,West DC,,no
+A10219,C5182,P1030,Electronics,Apple,178.08,2.0,2,2025-03-11,41,0.03,Northeast,Organic,3.0,3,No,East DC,3.0,no
+A10220,C5470,P1065,Sports,Under Armour,193.52,4.0,2,2025-01-09,32,0.13,Midwest,Organic,3.0,3,No,Central DC,4.0,no
+A10221,C5431,P1076,Sports,Puma,87.36,4.0,3,2025-07-31,0,,South,Paid Search,3.0,2,Yes,West DC,4.0,no
+A10222,C5126,P1029,Electronics,JBL,467.41,13.0,2,2025-05-02,0,0.1,Northeast,Organic,2.0,2,No,East DC,5.0,no
+A10223,C5273,P1038,Home,Cuisinart,48.0,13.0,1,Feb 26 2025,46,0.27,West,Social,1.0,2,No,Central DC,3.0,no
+A10224,C5482,P1035,Home,HomeBasics,42.0,20.0,2,02/23/2025,35,0.06,Northeast,Social,4.0,4,No,Central DC,4.0,no
+A10225,C5538,P1080,Sports,Adidas,73.7,0.12,1,2025-04-18,13,0.29,Northeast,PaidSearch,9.0,5,Yes,West DC,3.0,yes
+A10226,C5162,P1046,Home,Dyson,176.83,0.17,3,May 20 2025,23,0.22,Northeast,Organic,7.0,2,Yes,West DC,3.0,yes
+A10227,C5150,P1032,Electronics,Anker,1051.0,0.0,1,02/14/2025,42,0.11,West,Organic,7.0,4,Yes,East DC,5.0,no
+A10228,C5097,P1023,Electronics,Samsung,409.08,3.0,3,08/07/2025,33,0.17,South,Social,3.0,4,No,Central DC,4.0,no
+A10229,C5185,P1069,Sports,Adidas,55.25,9.0,1,06/03/2025,27,0.29,Northeast,Paid Search,2.0,2,No,Central DC,,yes
+A10230,C5547,P1079,Sports,Under Armour,132.77,27.0,1,02/01/2025,40,0.27,South,Paid Search,8.0,5,Yes,East DC,4.0,no
+A10231,C5287,P1043,Home,HomeBasics,195.37,0.0,1,Mar 12 2025,5,,Northeast,Organic,5.0,5,No,West DC,4.0,no
+A10232,C5090,P1030,Electronics,Apple,160.72,6.0,2,2025-06-19,30,0.16,Midwest,Social,3.0,4,no,Central DC,3.0,no
+A10233,C5056,P1080,Sports,Adidas,88.0,3.0,1,2025-05-10,17,0.1,South,Organic,3.0,2,Yes,West DC,4.0,no
+A10234,C5292,P1071,Sports,Adidas,176.0,3.0,1,2025-06-25,41,0.19,Midwest,Paid Search,2.0,2,No,Central DC,4.0,yes
+A10235,C5427,P1038,Home,Cuisinart,55.18,0.0,1,2025-05-10,2,,Midwest,Social,3.0,2,Yes,East DC,,yes
+A10236,C5352,P1062,Beauty,Maybelline,,0.1,2,2025-07-22,20,0.15,West,Paid Search,6.0,3,Yes,West DC,,no
+A10237,C5341,P1021,Electronics,Sony,271.0,2.0,1,01/17/2025,4,0.03,Midwest,Organic,4.0,3,Yes,Central DC,,yes
+A10238,C5073,P1014,Sports,NIKE,38.25,17.0,2,2025-04-17,4,,South,Social,6.0,5,Yes,East DC,3.0,yes
+A10239,C5620,P1009,Clothing,levi's,80.0,16.0,1,Jun 23 2025,62,0.22,Northeast,Email,5.0,2,Yes,Central DC,,no
+A10240,C5092,P1049,Beauty,Maybelline,62.19,13.0,1,2025-03-17,26,0.18,Northeast,email,4.0,4,No,East DC,5.0,no
+A10241,C5177,P1056,Beauty,Dove,13.03,0.06,1,Jul 08 2025,3,,Midwest,Referral,6.0,3,Yes,East DC,4.0,yes
+A10242,C5129,P1049,Beauty,Maybelline,78.89,7.0,1,May 14 2025,24,0.28,South,Referral,2.0,2,Yes,West DC,5.0,no
+A10243,C5148,P1080,Sports,Adidas,96.35,10.0,1,05/01/2025,44,0.14,Northeast,Email,5.0,3,Yes,West DC,3.0,yes
+A10244,C5301,P1063,Beauty,Sephora,44.76,13.0,1,2025-02-18,43,0.42,Mid-West,Referral,6.0,3,no,West DC,4.0,no
+A10245,C5140,P1044,Home,Ikea,123.57,15.0,1,03/07/2025,40,0.2, West ,Referral,5.0,5,No,Central DC,,no
+A10246,C5457,P1079,Sports,Under Armour,130.24,0.0,1,02/15/2025,33,0.23,South,Referral,5.0,3,N,West DC,5.0,no
+A10247,C5183,P1012,Clothing, H&M ,133.59,18.0,1,2025-08-26,29,0.25,Midwest,Organic,6.0,4,Yes,West DC,,no
+A10248,C5134,P1077,Sports,Puma,35.09,5.0,2,2025-02-20,15,0.2,Midwest,Paid Search,,4,Yes,Central DC,,no
+A10249,C5071,P1048,Home,Cuisinart,322.1,3.0,1,2025-03-10,21,0.36,South,Referral,2.0,2,Yes,Central DC,4.0,yes
+A10250,C5535,P1053,Beauty,Dove,94.72,0.0,1,Apr 16 2025,16,0.24,Northeast,Referral,5.0,2,Yes,West DC,,no
+A10251,C5472,P1035,Home,HomeBasics,38.07,20.0,1,May 25 2025,5,,Northeast,Email,3.0,5,No,Central DC,5.0,no
+A10252,C5516,P1042,Home,Cuisinart,94.92,0.2,1,09/19/2025,37,0.14,West,Paid Search,2.0,2,No,East DC,3.0,no
+A10253,C5392,P1051,Beauty,L'Oreal,86.7,0.03,1,07/31/2025,42,0.14,Northeast,Email,2.0,3,No,Central DC,3.0,no
+A10254,C5112,P1008,CLOTHING,Levi's,117.0,0.11,2,2025-05-29,16,0.44,South,Organic,1.0,4,No,East DC,5.0,no
+A10255,C5236,P1050,Beauty,Nivea,94.0,0.12,1,Sep 03 2025,45,0.33,Midwest, Email ,6.0,4,Yes,East DC,4.0,yes
+A10256,C5556,P1044,Home,Ikea,104.81,0.07,2,Feb 26 2025,4,,West,Organic,9.0,5,Yes,East DC,4.0,yes
+A10257,C5382,P1039,Home,Ikea,159.0,9.0,1,2025-04-20,37,0.26,Northeast,Email,2.0,2,No,Central DC,4.0,no
+A10258,C5180,P1042,Home,Cuisinart,89.35,1.0,1,Aug 01 2025,13,0.05,Northeast,social,5.0,5,No,East DC,5.0,no
+A10259,C5258,P1018,Electronics,JBL,738.85,17.0,1,2025-04-20,30,0.23,Midwest,Referral,4.0,5,No,East DC,4.0,no
+A10260,C5088,P1072,Sports,Puma,171.0,1.0,1,2025-02-11,61,0.06,Midwest,Referral,20.0,5,Yes,East DC,3.0,yes
+A10261,C5210,P1019,Electronics,Apple,527.0,2.0,1,01/18/2025,28,0.19,West,Referral,3.0,3,No,Central DC,3.0,no
+A10262,C5057,P1005, Sports ,Nike,36.0,0.07,1,Apr 18 2025,3,,West,Organic,2.0,2,No,West DC,,yes
+A10263,C5594,P1077,Sports,Puma,35.0,13.0,2,2025-09-11,1,0.07,South,Organic,5.0,5,N,Central DC,5.0,no
+A10264,C5188,P1073,Sports,Wilson,162.44,0.12,1,06/30/2025,28,0.32,Northeast,Social,5.0,2,Yes,West DC,5.0,no
+A10265,C5366,P1050,Beauty,Nivea,95.55,0.0,2,May 23 2025,33,0.21,South,Organic,3.0,2,Yes,West DC,5.0,no
+A10266,C5577,P1004, Clothing ,H&M,85.37,0.07,1,2025-08-25,15,0.39,Northeast,Organic,3.0,3,No,East DC,3.0,yes
+A10267,C5219,P1040,Home,KitchenAid,25.21,9.0,1,Mar 31 2025,1,,Midwest,Organic,3.0,3,No,East DC,4.0,no
+A10268,C5357,P1009,Clothing,levi's,90.0,0.21,1,2025-03-19,18,0.24,South,PaidSearch,3.0,3,No,Central DC,,yes
+A10269,C5075,P1042,Home,Cuisinart,97.0,0.05,1,2025-03-15,22,0.08,Midwest,Email,6.0,4,Yes,East DC,5.0,no
+A10270,C5377,P1015,Sports,Adidas,40.83,0.09,2,2025-01-04,20,0.2,West,Organic,25.0,3,Y,Central DC,3.0,yes
+A10271,C5281,P1076,Sports,Puma,97.0,0.23,1,2025-03-04,15,0.11,Northeast,Email,8.0,5,Yes,West DC,3.0,no
+A10272,C5226,P1078,Sports,Under Armour,174.92,0.23,1,2025-03-17,5,0.16,South,Referral,2.0,3,No,Central DC,4.0,no
+A10273,C5069,P1001,clothing,Levi's,57.79,0.06,1,Jun 19 2025,39,0.33,Midwest,Email,4.0,4,No,Central DC,,no
+A10274,C5090,P1049,Beauty,Maybelline,79.28,0.0,1,Aug 20 2025,30,0.16,Midwest,Social,6.0,5,Yes,West DC,4.0,no
+A10275,C5247,P1031,Electronics,Apple,83.0,0.0,2,03/21/2025,0,,South,Organic,5.0,5,No,Central DC,5.0,no
+A10276,C5367,P1077,Sports,Puma,,0.0,2,08/02/2025,7,0.08,Northeast,Email,7.0,4,Yes,West DC,4.0,no
+A10277,C5369,P1049,Beauty,Maybelline,74.0,9.0,1,May 25 2025,26,0.33,Northeast,Organic,1.0,2,No,Central DC,5.0,no
+A10278,C5037,P1077,Sports,Puma,32.77,0.09,1,02/24/2025,4,,Midwest,Organic,8.0,5,Yes,Central DC,3.0,yes
+A10279,C5042,P1041,Home,Dyson,282.0,9.0,1,Mar 26 2025,31,0.25, West ,Social,5.0,4,Yes,West DC,3.0,no
+A10280,C5030,P1049,Beauty,Maybelline,81.37,7.0,1,Jun 15 2025,29,0.22,West,Social,4.0,3,Yes,Central DC,,no
+A10281,C5171,P1063,Beauty,Sephora,52.0,3.0,1,Feb 12 2025,38,0.16,northEast,Social,4.0,4,No,Central DC,,no
+A10282,C5378,P1010,Sports,nike,121.0,14.0,1,2025-03-21,19,0.22,West,Paid Search,7.0,5,Y,East DC,,yes
+A10283,C5238,P1020,Electronics,JBL,143.0,0.14,1,Feb 26 2025,18,0.13,South,Paid Search,0.0,2,No,Central DC,5.0,no
+A10284,C5605,P1019,Electronics,Apple,524.78,0.07,1,Jun 21 2025,29,0.32,West,Referral,5.0,3,Yes,East DC,3.0,yes
+A10285,C5109,P1056,Beauty,Dove,12.0,0.13,3,07/30/2025,39,0.28,West,Email,4.0,3,Y,Central DC,5.0,no
+A10286,C5504,P1007,CLOTHING,Levi's,25.38,18.0,1,Jan 19 2025,7,0.16,South,Social,3.0,2,Yes,East DC,4.0,no
+A10287,C5529,P1069,Sports,Adidas,55.0,0.16,4,2025-07-16,42,0.42,South,Email,3.0,4,No,West DC,4.0,no
+A10288,C5204,P1068,Sports,Under Armour,184.0,16.0,1,2025-02-26,31,0.08,Northeast,Email,2.0,2,No,West DC,4.0,no
+A10289,C5210,P1017,Electronics,Anker,1056.0,0.07,2,2025-05-28,28,0.19,West,Referral,0.0,3,No,West DC,5.0,no
+A10290,C5321,P1049,Beauty,Maybelline,82.07,0.02,2,2025-05-26,3,0.08,South,Organic,2.0,2,No,West DC,4.0,no
+A10291,C5027,P1018,Electronics,JBL,745.63,0.03,1,Jun 11 2025,12,0.29,West, Referral ,6.0,5,Yes,West DC,3.0,no
+A10292,C5402,P1038,Home,Cuisinart,52.0,21.0,1,03/23/2025,4,,Northeast,Social,6.0,3,Yes,West DC,3.0,yes
+A10293,C5389,P1014,Sports,NIKE,37.28,0.1,1,06/15/2025,32,0.28,Midwest,Social,6.0,2,Yes,East DC,5.0,no
+A10294,C5311,P1068,Sports,Under Armour,178.33,0.06,2,2025-03-15,43,0.45,West,Social,3.0,3,No,West DC,3.0,no
+A10295,C5463,P1017,Electronics,Anker,1000.0,15.0,1,2025-04-29,16,0.25,Northeast,Social,4.0,3,Yes,West DC,5.0,no
+A10296,C5498,P1045,Home,Ikea,180.68,0.07,2,Jan 04 2025,31,0.34,Midwest,Social,2.0,3,No,West DC,4.0,yes
+A10297,C5138,P1017,Electronics,Anker,803.08,14.0,1,2025-01-24,42,0.12,Midwest,Social,4.0,2,Yes,East DC,4.0,no
+A10298,C5486,P1004, Clothing ,H&M,89.27,0.0,2,Feb 25 2025,39,0.19,South,Email,2.0,4,No,West DC,,no
+A10299,C5620,P1040,Home,KitchenAid,23.0,4.0,1,Sep 15 2025,62,0.22,Northeast,Email,3.0,2,Yes,Central DC,4.0,no
+A10300,C5589,P1052,Beauty,L'Oreal,54.0,0.1,1,08/15/2025,31,0.19,Midwest,Referral,4.0,3,Yes,West DC,3.0,no
+A10301,C5444,P1058,Beauty,L'Oreal,41.25,20.0,3,May 08 2025,40,0.16,Midwest,Paid Search,6.0,2,yes,Central DC,,no
+A10302,C5173,P1035,Home,HomeBasics,41.48,16.0,1,2025-04-26,0,0.06,Northeast,Social,3.0,4,Y,West DC,4.0,no
+A10303,C5162,P1067,Sports,Puma,234.0,6.0,1,Jan 20 2025,23,0.22,Northeast,Organic,1.0,3,No,Central DC,,yes
+A10304,C5441,P1050,Beauty,Nivea,76.79,17.0,1,Apr 01 2025,1,,West,Email,3.0,3,No,East DC,5.0,no
+A10305,C5070,P1038,Home,Cuisinart,,0.12,2,06/14/2025,16,0.22,Midwest,Social,8.0,5,No,East DC,3.0,no
+A10306,C5049,P1052,Beauty,L'Oreal,57.08,0.17,1,2025-05-18,42,0.38,Northeast,Paid Search,3.0,3,No,East DC,,no
+A10307,C5591,P1042,Home,Cuisinart,95.0,0.02,1,06/18/2025,60,0.03,Midwest,Social,9.0,3,Yes,West DC,4.0,no
+A10308,C5464,P1059,Beauty,Sephora,29.0,0.13,2,2025-05-08,16,0.14, West ,Email,5.0,4,Y,West DC,3.0,yes
+A10309,C5519,P1042,Home,Cuisinart,82.58,8.0,2,2025-05-27,42,0.15,Mid-West,Social,4.0,4,No,East DC,5.0,no
+A10310,C5576,P1054,Beauty,L'Oreal,11.87,0.0,1,Jan 21 2025,65,0.2,Northeast,Organic,2.0,3,No,East DC,5.0,no
+A10311,C5551,P1046,Home,Dyson,195.46,12.0,1,06/08/2025,37,0.18,South,Social,3.0,3,No,East DC,3.0,yes
+A10312,C5412,P1001,clothing,Levi's,61.0,15.0,2,2025-03-10,3,,Midwest,Paid Search,5.0,2,Yes,West DC,3.0,yes
+A10313,C5258,P1034,Home,Ikea,123.87,9.0,1,Feb 18 2025,30,0.23,midwest,Referral,22.0,3,Yes,Central DC,2.0,yes
+A10314,C5495,P1070,Sports,Puma,13.75,17.0,2,Jan 26 2025,44,0.25,Northeast,Paid Search,2.0,2,No,West DC,5.0,no
+A10315,C5584,P1005, Sports ,Nike,36.0,13.0,1,2025-08-23,14,0.09,Northeast,Referral,5.0,3,Yes,Central DC,3.0,yes
+A10316,C5149,P1066,Sports,Puma,29.64,8.0,1,2025-09-21,13,0.14,Midwest,Email,3.0,2,Yes,Central DC,4.0,yes
+A10317,C5609,P1071,Sports,Adidas,189.64,11.0,1,Sep 22 2025,4,0.16,West,organic,2.0,5,Yes,West DC,3.0,no
+A10318,C5271,P1026,Electronics,JBL,499.31,0.15,2,Aug 20 2025,20,0.19,West,Email,4.0,5,No,Central DC,4.0,no
+A10319,C5093,P1080,Sports,Adidas,79.76,10.0,1,Aug 08 2025,46,0.19,South,Paid Search,4.0,3,Yes,West DC,4.0,no
+A10320,C5221,P1005, Sports ,Nike,33.71,0.21,2,Mar 14 2025,23,0.04,Northeast,Paid Search,5.0,5,No,West DC,,no
+A10321,C5129,P1074,Sports,Nike,154.59,0.0,1,02/22/2025,24,0.28,South,Referral,3.0,5,No,Central DC,4.0,no
+A10322,C5578,P1058,Beauty,L'Oreal,43.94,0.0,1,Jul 28 2025,41,0.09,South,Social,5.0,4,Y,Central DC,5.0,no
+A10323,C5117,P1003,clothing,H&M,102.72,0.09,1,2025-02-04,19,0.23,Midwest,Social,3.0,2,Yes,Central DC,,yes
+A10324,C5536,P1028,Electronics,Samsung,63.68,15.0,1,Sep 06 2025,22,0.37,Midwest,Paid Search,2.0,2,No,East DC,4.0,no
+A10325,C5115,P1068,Sports,Under Armour,168.73,12.0,1,06/27/2025,24,0.3,midwest,Social,4.0,3,Yes,West DC,3.0,yes
+A10326,C5215,P1071,Sports,Adidas,179.0,13.0,1,05/12/2025,3,0.09,south ,social,6.0,4,Y,East DC,,no
+A10327,C5276,P1036,Home,HomeBasics,175.91,19.0,1,Mar 21 2025,0,0.09,West,Organic,6.0,3,Y,East DC,,no
+A10328,C5595,P1065,Sports,Under Armour,159.06,0.0,1,Jun 13 2025,5,,Northeast,Referral,6.0,3,Yes,West DC,5.0,no
+A10329,C5068,P1036,Home,HomeBasics,200.92,6.0,1,Jul 07 2025,5,,Midwest,Social,,5,Y,East DC,4.0,no
+A10330,C5243,P1073,Sports,Wilson,149.86,4.0,1,Apr 09 2025,42,0.12,South,Social,5.0,4,Y,East DC,,no
+A10331,C5495,P1051,Beauty,L'Oreal,87.34,10.0,2,2025-05-20,44,0.25,Northeast,Paid Search,4.0,4,No,Central DC,4.0,no
+A10332,C5541,P1007,CLOTHING,Levi's,25.36,0.05,1,2025-06-20,8,0.33,Northeast,Organic,2.0,2,No,East DC,4.0,no
+A10333,C5069,P1045,Home,Ikea,166.97,0.0,1,2025-01-29,39,0.33,Midwest,Email,3.0,3,No,West DC,3.0,no
+A10334,C5114,P1078,Sports,Under Armour,207.32,0.01,1,08/30/2025,2,,West,Organic,3.0,5,No,West DC,4.0,no
+A10335,C5441,P1049,Beauty,Maybelline,79.66,5.0,2,2025-04-12,1,,West,Email,4.0,2,Yes,Central DC,3.0,no
+A10336,C5429,P1058,Beauty,L'Oreal,39.51,2.0,1,Jan 08 2025,23,0.37,West,Social,25.0,4,yes,Central DC,4.0,no
+A10337,C5098,P1005, Sports ,Nike,35.53,0.0,1,May 11 2025,62,0.12,South,Referral,5.0,4,Yes,East DC,3.0,no
+A10338,C5474,P1057,Beauty,Sephora,35.72,8.0,1,Jun 28 2025,19,0.1,South,Email,6.0,5,No,Central DC,5.0,no
+A10339,C5141,P1044,Home,Ikea,114.0,2.0,1,Apr 20 2025,35,0.31,South,Referral,7.0,5,Yes,East DC,,no
+A10340,C5581,P1058,Beauty,L'Oreal,42.37,12.0,1,03/12/2025,3,0.08,South,Paid Search,7.0,4,Y,West DC,4.0,no
+A10341,C5454,P1055,Beauty,L'Oreal,25.25,0.02,1,07/07/2025,56,0.15,Midwest,Organic,2.0,2,No,West DC,,no
+A10342,C5484,P1066,Sports,Puma,26.85,0.09,1,01/30/2025,52,0.05,Northeast,Social,1.0,3,No,East DC,2.0,yes
+A10343,C5264,P1057,Beauty,Sephora,34.4,16.0,3,2025-07-30,1,,west,Paid Search,4.0,5,No,West DC,,no
+A10344,C5552,P1026,Electronics,JBL,523.84,0.0,1,08/17/2025,51,0.17,West,paid search,2.0,2,No,Central DC,5.0,no
+A10345,C5609,P1016,Clothing,Levi's,43.12,1.0,2,2025-06-26,4,0.16,West,Organic,5.0,2,Yes,East DC,4.0,no
+A10346,C5282,P1005, Sports ,Nike,33.13,15.0,1,Aug 30 2025,18,0.2,Midwest,Social,5.0,4,Yes,Central DC,4.0,no
+A10347,C5117,P1030,Electronics,Apple,133.59,8.0,2,2025-05-14,19,0.23,Midwest,Social,8.0,4,Yes,West DC,3.0,no
+A10348,C5558,P1050,Beauty,Nivea,88.53,0.18,1,Sep 04 2025,22,0.1,Midwest,Email,8.0,5,No,West DC,,yes
+A10349,C5446,P1029,Electronics,JBL,550.36,13.0,1,02/20/2025,3,0.05,Northeast,Organic,7.0,4,Y,West DC,2.0,no
+A10350,C5455,P1050,Beauty,Nivea,80.26,11.0,2,02/21/2025,42,0.05,South,Email,3.0,2,Yes,East DC,4.0,no
+A10351,C5226,P1051,Beauty,L'Oreal,83.83,1.0,2,2025-07-29,5,0.16,south ,Referral,4.0,2,Yes,Central DC,5.0,no
+A10352,C5615,P1073,Sports,Wilson,147.16,11.0,1,Jul 29 2025,0,,Northeast,Organic,7.0,4,Yes,West DC,3.0,yes
+A10353,C5524,P1077,Sports,Puma,41.0,8.0,1,05/19/2025,28,0.55,West,Referral,4.0,5,No,Central DC,4.0,no
+A10354,C5503,P1058,Beauty,L'Oreal,36.77,0.0,1,Jul 27 2025,1,0.28,West,Social,20.0,5,Y,East DC,,yes
+A10355,C5192,P1032,Electronics,Anker,1269.0,8.0,1,Sep 13 2025,5,,Mid-West,Organic,4.0,3,Yes,West DC,4.0,no
+A10356,C5304,P1065,Sports,Under Armour,190.15,8.0,1,2025-07-17,5,,West,Organic,6.0,5,Yes,East DC,,no
+A10357,C5556,P1028,Electronics,Samsung,62.45,8.0,2,Mar 26 2025,4,,West,Organic,6.0,3,yes,East DC,4.0,no
+A10358,C5267,P1069,Sports,Adidas,54.0,2.0,1,2025-06-14,29,0.18,South,social,6.0,2,Yes,East DC,4.0,no
+A10359,C5115,P1060,Beauty,Sephora,84.73,11.0,1,2025-06-29,24,0.3,Midwest,Social,7.0,5,Yes,Central DC,4.0,no
+A10360,C5341,P1020,Electronics,JBL,149.54,0.01,1,08/13/2025,4,0.03,Midwest,Organic,22.0,4,Y,Central DC,2.0,yes
+A10361,C5513,P1051,Beauty,L'Oreal,85.51,0.09,2,04/04/2025,36,0.44,South,Organic,3.0,5,No,Central DC,5.0,no
+A10362,C5261,P1022,Electronics,Anker,326.89,0.12,1,Jun 10 2025,55,0.19,South,Paid Search,5.0,4,Yes,East DC,3.0,no
+A10363,C5200,P1050,Beauty,Nivea,83.76,8.0,1,2025-06-21,8,0.34,Northeast,Paid Search,,4,Yes,East DC,5.0,no
+A10364,C5498,P1050,Beauty,Nivea,90.32,0.18,1,Aug 02 2025,31,0.34,Midwest,Social,4.0,4,N,East DC,,no
+A10365,C5208,P1041,Home,Dyson,262.76,7.0,2,01/16/2025,2,0.12,Northeast,Social,5.0,3,Yes,Central DC,3.0,yes
+A10366,C5227,P1029,Electronics,JBL,557.28,0.0,2,2025-06-30,25,0.3,South,Organic,6.0,5,Yes,Central DC,3.0,yes
+A10367,C5359,P1056,Beauty,Dove,12.68,18.0,1,Jul 08 2025,7,0.3, South ,Social,2.0,2,No,Central DC,4.0,no
+A10368,C5017,P1019,Electronics,Apple,612.68,6.0,1,2025-07-21,17,0.33,West,Referral,9.0,5,Yes,East DC,,no
+A10369,C5344,P1011,Clothing, Levi's ,20.0,15.0,1,2025-01-12,65,0.08,South,Email,1.0,2,no,West DC,5.0,no
+A10370,C5021,P1050,Beauty,Nivea,75.75,2.0,1,06/02/2025,16,0.12,northEast, Referral ,4.0,5,No,East DC,2.0,no
+A10371,C5066,P1009,Clothing,levi's,91.19,0.0,1,2025-09-14,34,0.16,Northeast,Paid Search,5.0,4,Yes,West DC,5.0,no
+A10372,C5101,P1070,Sports,Puma,14.37,0.07,2,07/18/2025,18,0.27,South,Email,9.0,4,Yes,West DC,,no
+A10373,C5543,P1059,Beauty,Sephora,34.04,13.0,2,2025-01-24,2,,Northeast,Email,2.0,2,No,East DC,5.0,no
+A10374,C5109,P1063,Beauty,Sephora,55.15,0.0,3,05/17/2025,39,0.28,West,Email,6.0,4,Yes,East DC,3.0,yes
+A10375,C5508,P1064,Beauty,Nivea,20.61,0.2,1,Aug 23 2025,2,0.2,Northeast,Referral,3.0,3,No,East DC,4.0,no
+A10376,C5433,P1019,Electronics,Apple,522.95,0.0,1,05/10/2025,11,0.25,Midwest,Paid Search,4.0,4,No,Central DC,4.0,no
+A10377,C5084,P1015,Sports,Adidas,38.07,14.0,1,Jul 13 2025,20,0.12,South,social,5.0,4,Yes,East DC,5.0,no
+A10378,C5123,P1008,CLOTHING,Levi's,118.11,13.0,2,Jul 10 2025,42,0.18,south ,Organic,0.0,3,No,East DC,5.0,no
+A10379,C5460,P1067,Sports,Puma,206.0,13.0,1,May 21 2025,1,,South,Social,4.0,3,Yes,East DC,4.0,yes
+A10380,C5069,P1004, Clothing ,H&M,85.0,0.0,1,2025-05-26,39,0.33,Midwest,Email,5.0,5,No,Central DC,5.0,no
+A10381,C5243,P1043,Home,HomeBasics,232.0,9.0,1,05/15/2025,42,0.12,South, Social ,4.0,2,yes,West DC,3.0,yes
+A10382,C5222,P1028,Electronics,Samsung,61.88,0.02,1,Jun 17 2025,50,0.17,West,Referral,2.0,3,no,Central DC,,no
+A10383,C5047,P1079,Sports,Under Armour,136.36,8.0,1,2025-06-11,30,0.22, South ,Paid Search,1.0,2,N,Central DC,,yes
+A10384,C5470,P1035,Home,HomeBasics,43.28,0.0,2,2025-05-16,32,0.13,Midwest, Organic ,4.0,3,Yes,Central DC,4.0,no
+A10385,C5618,P1053,Beauty,Dove,83.53,22.0,1,Apr 13 2025,6,0.14,Northeast,Email,3.0,2,Yes,West DC,5.0,no
+A10386,C5063,P1047,Home,KitchenAid,74.0,0.0,1,2025-02-22,56,0.09,West,Organic,8.0,4,Y,East DC,5.0,no
+A10387,C5486,P1004, Clothing ,H&M,88.25,16.0,1,2025-08-11,39,0.19, South ,Email,1.0,4,No,Central DC,4.0,yes
+A10388,C5367,P1020,Electronics,JBL,135.14,0.0,1,2025-02-27,7,0.08, Northeast ,Email,4.0,2,Yes,East DC,,no
+A10389,C5521,P1048,Home,Cuisinart,300.24,1.0,1,2025-01-27,20,0.12,West,Organic,8.0,5,Yes,East DC,4.0,no
+A10390,C5616,P1074,Sports,Nike,202.01,16.0,1,Aug 28 2025,4,,South,Social,6.0,4,yes,West DC,4.0,no
+A10391,C5394,P1030,Electronics,Apple,171.88,0.0,1,08/09/2025,8,0.23,South, Social ,5.0,5,No,East DC,4.0,no
+A10392,C5379,P1002,clothing,Levi's,135.0,11.0,2,09/03/2025,8,0.31,South,Paid Search,6.0,3,Yes,Central DC,,no
+A10393,C5444,P1006, Sports ,Adidas,37.74,0.25,1,2025-02-09,40,0.16,Midwest,Paid Search,0.0,3,No,West DC,4.0,no
+A10394,C5569,P1042,Home,Cuisinart,91.53,0.03,1,03/25/2025,14,0.12,South,Social,5.0,4,Yes,East DC,4.0,no
+A10395,C5281,P1067,Sports,Puma,221.13,0.11,1,2025-02-18,15,0.11,Northeast,Email,30.0,2,Yes,East DC,3.0,yes
+A10396,C5302,P1038,Home,Cuisinart,40.0,8.0,1,2025-06-10,26,0.29,Northeast,Social,5.0,3,Yes,West DC,3.0,no
+A10397,C5308,P1080,Sports,Adidas,70.03,2.0,1,2025-07-16,1,,West,Social,1.0,2,No,West DC,3.0,yes
+A10398,C5115,P1013,Clothing,LEVI'S,113.0,12.0,1,2025-02-08,24,0.3,Midwest,Social,3.0,3,No,West DC,4.0,yes
+A10399,C5053,P1078,Sports,Under Armour,219.0,11.0,2,06/29/2025,31,0.22,South,Email,2.0,2,No,West DC,5.0,no
+A10400,C5415,P1068,Sports,Under Armour,168.0,8.0,2,2025-07-11,64,0.02,South,Paid Search,,3,Yes,West DC,5.0,no
+A10401,C5103,P1012,Clothing, H&M ,146.3,0.13,1,Aug 21 2025,0,0.08,West,Organic,2.0,3,N,West DC,3.0,no
+A10402,C5354,P1077,Sports,Puma,30.43,8.0,1,Apr 03 2025,38,0.17,South,Referral,2.0,2,Yes,East DC,3.0,yes
+A10403,C5284,P1060,Beauty,Sephora,80.0,3.0,1,2025-07-20,4,0.03,South,Paid Search,6.0,5,Yes,Central DC,5.0,no
+A10404,C5023,P1072,Sports,Puma,162.73,0.0,1,2025-08-17,71,0.27,Northeast,Paid Search,6.0,5,yes,East DC,4.0,no
+A10405,C5240,P1054,Beauty,L'Oreal,15.11,0.0,1,Mar 08 2025,3,0.26, Northeast ,Email,4.0,2,Yes,West DC,4.0,no
+A10406,C5062,P1039,Home,Ikea,155.0,0.07,1,Jul 23 2025,4,,South, Organic ,8.0,5,Yes,East DC,4.0,no
+A10407,C5238,P1027,Electronics,Anker,592.13,0.09,1,2025-04-24,18,0.13,South,Paid Search,5.0,3,Y,West DC,4.0,no
+A10408,C5020,P1016,Clothing,Levi's,39.33,0.19,1,Apr 15 2025,7,0.02,Northeast,Social,4.0,4,No,East DC,4.0,no
+A10409,C5612,P1031,Electronics,Apple,79.92,15.0,1,04/06/2025,35,0.18,South,Social,3.0,3,No,East DC,4.0,no
+A10410,C5103,P1018,Electronics,JBL,809.0,2.0,2,07/01/2025,0,0.08,West,Organic,1.0,2,No,Central DC,4.0,no
+A10411,C5249,P1062,Beauty,Maybelline,35.82,4.0,2,07/03/2025,2,,South,Referral,2.0,4,No,Central DC,5.0,no
+A10412,C5501,P1070,Sports,Puma,12.1,15.0,1,04/14/2025,3,0.16,South,Email,6.0,5,yes,East DC,3.0,yes
+A10413,C5161,P1031,Electronics,Apple,97.15,6.0,1,2025-04-28,40,0.12,Midwest,Paid Search,5.0,5,No,Central DC,3.0,no
+A10414,C5212,P1034,Home,Ikea,,15.0,3,2025-02-14,18,0.05,South,Social,6.0,4,yes,West DC,4.0,no
+A10415,C5108,P1059,Beauty,Sephora,33.28,4.0,1,Jun 24 2025,39,0.43,West,Organic,5.0,5,No,East DC,1.0,yes
+A10416,C5290,P1017,Electronics,Anker,836.27,0.11,1,03/24/2025,19,0.14,South,Paid Search,4.0,5,No,Central DC,5.0,no
+A10417,C5303,P1006, Sports ,Adidas,37.0,4.0,1,05/09/2025,27,0.4,South,Paid Search,3.0,3,no,Central DC,4.0,yes
+A10418,C5049,P1036,Home,HomeBasics,221.0,11.0,1,Apr 03 2025,42,0.38,northEast,Paid Search,8.0,5,N,West DC,3.0,no
+A10419,C5094,P1071,Sports,Adidas,164.7,0.0,1,Jan 23 2025,8,0.16,Midwest,Paid Search,3.0,2,yes,West DC,5.0,no
+A10420,C5595,P1039,Home,Ikea,167.33,17.0,1,Feb 03 2025,5,,Northeast,Referral,6.0,5,Yes,East DC,5.0,no
+A10421,C5196,P1075,Sports,Nike,24.0,7.0,1,May 04 2025,39,0.4,Northeast,Organic,4.0,2,Yes,West DC,,yes
+A10422,C5531,P1071,Sports,Adidas,184.0,14.0,1,Jun 06 2025,24,0.14,West,Organic,6.0,3,yes,East DC,5.0,no
+A10423,C5359,P1066,Sports,Puma,28.65,0.06,1,05/07/2025,7,0.3,South,Social,4.0,4,No,East DC,4.0,no
+A10424,C5193,P1006, Sports ,Adidas,31.31,0.09,1,2025-02-21,2,0.01,Northeast,Social,10.0,4,Yes,West DC,,no
+A10425,C5466,P1078,Sports,Under Armour,201.0,9.0,1,Jan 02 2025,7,0.11,Mid-West,Paid Search,8.0,4,Yes,West DC,4.0,no
+A10426,C5503,P1005, Sports ,Nike,36.78,0.14,1,06/10/2025,1,0.28,West,Social,1.0,3,No,West DC,3.0,yes
+A10427,C5270,P1056,Beauty,Dove,13.48,0.12,2,08/08/2025,18,0.24,South,Social,3.0,3,No,East DC,5.0,no
+A10428,C5520,P1003,clothing,H&M,110.45,18.0,2,Aug 06 2025,3,,Northeast,Paid Search,5.0,4,Yes,West DC,4.0,no
+A10429,C5589,P1027,Electronics,Anker,437.0,10.0,1,Feb 17 2025,31,0.19,Midwest,Referral,3.0,3,No,East DC,5.0,no
+A10430,C5462,P1012,Clothing, H&M ,162.3,0.19,1,2025-07-22,1,,South,email,,2,Yes,Central DC,4.0,no
+A10431,C5202,P1074,Sports,Nike,183.83,0.15,1,07/05/2025,29,0.14,West,Social,6.0,4,Y,East DC,3.0,no
+A10432,C5249,P1037,Home,KitchenAid,145.0,0.0,1,02/20/2025,2,,South,Referral,4.0,4,No,East DC,,no
+A10433,C5176,P1070,Sports,Puma,11.89,0.15,1,2025-09-24,37,0.22,South,Organic,6.0,5,Yes,West DC,4.0,no
+A10434,C5268,P1042,Home,Cuisinart,90.37,0.0,2,2025-07-03,0,,South,Social,4.0,4,No,Central DC,3.0,no
+A10435,C5128,P1031,Electronics,Apple,82.49,7.0,1,07/17/2025,29,0.11,Midwest,Paid Search,5.0,5,Yes,East DC,4.0,no
+A10436,C5323,P1056,Beauty,Dove,12.55,0.0,1,2025-02-19,24,0.05,South,Social,5.0,4,Yes,East DC,4.0,no
+A10437,C5071,P1015,Sports,Adidas,42.0,3.0,2,2025-06-03,21,0.36, South ,Referral,5.0,5,No,East DC,5.0,no
+A10438,C5606,P1042,Home,Cuisinart,83.0,0.0,1,2025-03-02,3,,West,Social,3.0,2,Yes,West DC,2.0,no
+A10439,C5471,P1021,Electronics,Sony,308.03,0.16,2,07/22/2025,40,0.39,Northeast,Social,5.0,4,Yes,West DC,4.0,no
+A10440,C5024,P1060,Beauty,Sephora,76.59,17.0,1,2025-08-26,41,0.24,Midwest, Email ,22.0,3,Yes,Central DC,3.0,yes
+A10441,C5321,P1075,Sports,Nike,30.0,0.0,2,05/18/2025,3,0.08,South,Organic,5.0,3,Yes,East DC,5.0,no
+A10442,C5187,P1014,Sports,NIKE,40.43,0.01,1,Apr 16 2025,52,0.14,South,Organic,6.0,2,Yes,East DC,3.0,yes
+A10443,C5130,P1030,Electronics,Apple,152.0,18.0,1,2025-06-17,11,0.21,South,Paid Search,6.0,5,Y,West DC,4.0,no
+A10444,C5557,P1068,Sports,Under Armour,184.12,0.0,1,Aug 27 2025,4,0.08,Mid-West,Referral,5.0,5,No,Central DC,2.0,yes
+A10445,C5007,P1080,Sports,Adidas,79.07,21.0,1,Mar 03 2025,9,0.18,Northeast,Paid Search,3.0,4,No,East DC,2.0,no
+A10446,C5328,P1061,Beauty,Sephora,38.78,14.0,1,Feb 06 2025,21,0.07,West,Organic,1.0,3,No,West DC,4.0,no
+A10447,C5589,P1077,Sports,Puma,39.23,0.09,1,2025-03-26,31,0.19,Midwest,Referral,4.0,4,No,Central DC,4.0,no
+A10448,C5393,P1060,Beauty,Sephora,80.41,5.0,2,08/24/2025,4,,South,Paid Search,1.0,2,No,West DC,5.0,no
+A10449,C5281,P1006, Sports ,Adidas,34.74,15.0,1,2025-06-18,15,0.11,Northeast,Email,2.0,3,No,East DC,3.0,no
+A10450,C5062,P1058,Beauty,L'Oreal,43.27,0.04,3,01/28/2025,4,,South,organic,1.0,2,No,Central DC,4.0,no
+A10451,C5446,P1080,Sports,Adidas,69.82,0.02,1,01/10/2025,3,0.05,Northeast,Organic,7.0,5,Yes,West DC,4.0,no
+A10452,C5106,P1039,Home,Ikea,174.0,0.0,1,2025-05-18,1,0.12,Midwest,Paid Search,7.0,5,Yes,Central DC,,no
+A10453,C5343,P1034,Home,Ikea,109.36,20.0,2,Mar 21 2025,25,0.42,Midwest,Paid Search,2.0,3,No,Central DC,5.0,yes
+A10454,C5540,P1023,Electronics,Samsung,393.36,0.06,1,May 03 2025,5,,South, Referral ,,3,no,East DC,3.0,no
+A10455,C5320,P1031,Electronics,Apple,72.11,0.01,2,05/10/2025,20,0.3,West,Paid Search,6.0,4,yes,East DC,4.0,no
+A10456,C5293,P1001,clothing,Levi's,66.59,9.0,1,2025-08-30,25,0.11,Northeast,Referral,8.0,5,Yes,East DC,,no
+A10457,C5130,P1066,Sports,Puma,27.55,17.0,1,Feb 15 2025,11,0.21,South,Paid Search,1.0,2,No,Central DC,4.0,no
+A10458,C5325,P1019,Electronics,Apple,515.51,2.0,1,Mar 09 2025,47,0.16,South,Paid Search,6.0,5,Yes,Central DC,5.0,no
+A10459,C5445,P1061,Beauty,Sephora,34.98,10.0,1,2025-06-28,24,0.31,South,Paid Search,7.0,4,Yes,West DC,5.0,no
+A10460,C5477,P1075,Sports,Nike,25.36,0.0,2,Jun 18 2025,19,0.22,West,Organic,3.0,4,No,Central DC,,no
+A10461,C5023,P1047,Home,KitchenAid,72.75,12.0,1,2025-03-26,71,0.27,Northeast,PaidSearch,4.0,4,No,West DC,,no
+A10462,C5416,P1054,Beauty,L'Oreal,16.0,5.0,1,Jun 05 2025,48,0.12,South,Referral,0.0,2,No,East DC,4.0,no
+A10463,C5421,P1065,Sports,Under Armour,159.74,11.0,1,2025-06-12,15,0.15,West,Email,4.0,5,No,East DC,5.0,no
+A10464,C5450,P1075,Sports,Nike,,0.07,1,Jan 19 2025,37,0.24,Midwest,Referral,0.0,2,No,West DC,4.0,no
+A10465,C5136,P1003,clothing,H&M,103.68,21.0,1,2025-06-14,4,0.06,South,Email,,5,Yes,West DC,3.0,yes
+A10466,C5139,P1020,Electronics,JBL,137.05,0.04,1,02/16/2025,40,0.11,Midwest,Social,5.0,3,No,East DC,4.0,no
+A10467,C5094,P1044,Home,Ikea,112.67,0.0,2,03/14/2025,8,0.16,Midwest,Paid Search,4.0,3,yes,West DC,5.0,no
+A10468,C5516,P1076,Sports,Puma,91.34,0.0,1,2025-03-29,37,0.14,West,Paid Search,5.0,5,No,Central DC,5.0,no
+A10469,C5077,P1077,Sports,Puma,36.06,23.0,1,08/13/2025,6,,South,Paid Search,5.0,3,Y,East DC,4.0,no
+A10470,C5142,P1015,Sports,Adidas,,13.0,1,Apr 22 2025,9,0.1,Northeast,Organic,4.0,3,Yes,East DC,5.0,no
+A10471,C5450,P1043,Home,HomeBasics,228.0,0.0,1,02/18/2025,37,0.24,Midwest,Referral,7.0,4,Y,East DC,4.0,no
+A10472,C5307,P1033,Home,HomeBasics,297.97,0.01,3,2025-08-22,21,0.21,West,Organic,5.0,4,Yes,East DC,5.0,no
+A10473,C5558,P1064,Beauty,Nivea,22.22,0.0,1,Feb 21 2025,22,0.1,Midwest,Email,5.0,2,Yes,West DC,4.0,no
+A10474,C5088,P1057,Beauty,Sephora,41.54,0.06,1,May 13 2025,61,0.06,Midwest,referral ,,5,N,East DC,3.0,no
+A10475,C5055,P1061,Beauty,Sephora,38.0,11.0,1,03/08/2025,56,0.09,South,Email,3.0,3,No,Central DC,3.0,no
+A10476,C5010,P1049,Beauty,Maybelline,79.81,0.0,2,Mar 24 2025,25,0.18,Northeast,referral ,2.0,4,N,Central DC,4.0,no
+A10477,C5057,P1015,Sports,Adidas,38.0,0.05,1,01/09/2025,3,,West,Organic,4.0,5,No,West DC,2.0,yes
+A10478,C5013,P1028,Electronics,Samsung,58.0,2.0,1,Feb 20 2025,2,,Northeast,Organic,5.0,4,Yes,Central DC,,no
+A10479,C5393,P1013,Clothing,LEVI'S,130.05,12.0,1,Aug 31 2025,4,, South ,Paid Search,6.0,5,Yes,East DC,5.0,no
+A10480,C5617,P1010,Sports,nike,105.37,13.0,1,Jan 11 2025,1,,West,Email,8.0,5,Yes,West DC,4.0,no
+A10481,C5320,P1073,Sports,Wilson,172.05,11.0,1,Apr 15 2025,20,0.3,West,paid search,6.0,5,Yes,West DC,5.0,no
+A10482,C5483,P1019,Electronics,Apple,495.33,0.0,1,2025-09-14,6,,Midwest,Referral,4.0,3,Yes,East DC,4.0,no
+A10483,C5346,P1058,Beauty,L'Oreal,44.31,20.0,1,03/13/2025,25,0.29,Midwest, Organic ,4.0,4,No,West DC,4.0,no
+A10484,C5418,P1002,clothing,Levi's,127.43,15.0,1,04/03/2025,41,0.38,midwest,Email,1.0,2,no,East DC,4.0,no
+A10485,C5321,P1068,Sports,Under Armour,157.66,12.0,1,06/09/2025,3,0.08,South,Organic,6.0,3,Yes,Central DC,5.0,no
+A10486,C5194,P1019,Electronics,Apple,614.93,0.16,1,Mar 14 2025,2,,Midwest,Social,6.0,3,Yes,West DC,3.0,yes
+A10487,C5052,P1028,Electronics,Samsung,65.23,9.0,1,Aug 19 2025,3,,Northeast,Paid Search,6.0,5,Yes,Central DC,5.0,no
+A10488,C5582,P1076,Sports,Puma,87.35,15.0,1,Feb 27 2025,4,0.18,West,Paid Search,3.0,3,No,West DC,3.0,no
+A10489,C5105,P1010,Sports,nike,102.34,9.0,1,Apr 11 2025,6,0.24,South,Organic,3.0,3,N,East DC,4.0,no
+A10490,C5056,P1076,Sports,Puma,87.83,3.0,2,06/17/2025,17,0.1,south ,Organic,7.0,5,Yes,West DC,4.0,no
+A10491,C5435,P1058,Beauty,L'Oreal,37.48,0.0,1,Mar 13 2025,4,,South,Organic,6.0,5,Yes,East DC,4.0,no
+A10492,C5030,P1023,Electronics,Samsung,444.83,11.0,1,2025-09-26,29,0.22,West,Social,5.0,3,Yes,West DC,5.0,no
+A10493,C5131,P1035,Home,HomeBasics,42.14,0.1,1,Apr 06 2025,66,0.07,Northeast,Organic,7.0,5,Yes,West DC,4.0,no
+A10494,C5510,P1032,Electronics,Anker,1149.0,16.0,2,09/01/2025,38,0.11,West,Email,4.0,4,No,West DC,4.0,no
+A10495,C5585,P1038,Home,Cuisinart,58.27,0.17,1,07/03/2025,4,0.26,South,social,6.0,5,Yes,West DC,4.0,no
+A10496,C5590,P1058,Beauty,L'Oreal,45.19,6.0,1,2025-07-30,13,0.08,Midwest,organic,8.0,5,yes,West DC,5.0,no
+A10497,C5280,P1026,Electronics,JBL,452.46,0.0,3,2025-03-09,3,,South,Email,1.0,3,No,Central DC,5.0,no
+A10498,C5044,P1061,Beauty,Sephora,30.0,0.0,1,Jul 19 2025,3,,midwest, Organic ,,4,Yes,Central DC,3.0,yes
+A10499,C5099,P1027,Electronics,Anker,515.91,0.0,1,06/14/2025,10,0.22,West,organic,7.0,5,yes,East DC,4.0,no
+A10500,C5271,P1008,CLOTHING,Levi's,136.98,0.24,1,09/18/2025,20,0.19,West,Email,6.0,4,yes,Central DC,5.0,no
+A10501,C5199,P1031,Electronics,Apple,85.14,13.0,1,01/13/2025,6,0.21,Midwest,Paid Search,5.0,4,Yes,Central DC,,no
+A10502,C5380,P1024,Electronics,Samsung,714.62,20.0,2,04/13/2025,1,,South,Organic,6.0,4,Yes,Central DC,4.0,yes
+A10503,C5124,P1010,Sports,nike,101.51,0.0,1,2025-08-05,5,,Midwest,Social,6.0,5,Yes,Central DC,4.0,no
+A10504,C5002,P1024,Electronics,Samsung,715.68,0.04,2,Jul 26 2025,6,,West,Referral,3.0,2,Yes,Central DC,3.0,yes
+A10505,C5282,P1065,Sports,Under Armour,169.05,11.0,2,06/13/2025,18,0.2,Midwest,Social,4.0,3,yes,West DC,5.0,no
+A10506,C5568,P1021,Electronics,Sony,237.86,7.0,1,2025-05-08,38,0.12,Northeast,Email,4.0,5,No,East DC,4.0,no
+A10507,C5431,P1069,Sports,Adidas,48.0,6.0,1,2025-02-28,0,,South,paid search,9.0,5,Yes,East DC,3.0,no
+A10508,C5417,P1041,Home,Dyson,296.0,0.0,1,03/30/2025,37,0.1,Northeast,Referral,3.0,2,Yes,Central DC,3.0,no
+A10509,C5449,P1025,Electronics,Samsung,203.0,0.1,1,01/02/2025,45,0.39,Midwest,Organic,4.0,3,Yes,West DC,,no
+A10510,C5145,P1060,Beauty,Sephora,88.48,0.2,1,Feb 12 2025,64,0.03, West ,Paid Search,0.0,2,No,West DC,4.0,no
+A10511,C5057,P1050,Beauty,Nivea,88.0,0.0,2,May 05 2025,3,,West,Organic,3.0,3,No,Central DC,4.0,no
+A10512,C5374,P1080,Sports,Adidas,79.63,10.0,1,2025-03-30,2,0.03,Northeast,Organic,2.0,2,Yes,East DC,5.0,no
+A10513,C5476,P1061,Beauty,Sephora,34.0,16.0,1,2025-01-12,22,0.07, South ,Paid Search,5.0,4,Yes,Central DC,3.0,no
+A10514,C5415,P1032,Electronics,Anker,1247.73,0.0,1,2025-01-17,64,0.02,South,Paid Search,1.0,2,No,West DC,3.0,no
+A10515,C5493,P1075,Sports,Nike,29.66,0.0,1,02/06/2025,53,0.14,South,Social,0.0,3,No,East DC,5.0,no
+A10516,C5547,P1004, Clothing ,H&M,92.06,0.09,1,2025-03-04,40,0.27,South,Paid Search,4.0,3,Yes,Central DC,3.0,yes
+A10517,C5504,P1028,Electronics,Samsung,72.0,0.09,1,Jul 08 2025,7,0.16,South,Social,2.0,4,No,East DC,4.0,yes
+A10518,C5464,P1016,Clothing,Levi's,40.0,5.0,1,2025-07-14,16,0.14,West,Email,2.0,2,No,Central DC,4.0,no
+A10519,C5275,P1007,CLOTHING,Levi's,23.77,3.0,1,06/27/2025,8,0.44,West,Referral,5.0,5,No,Central DC,4.0,no
+A10520,C5242,P1075,Sports,Nike,28.0,0.19,1,Apr 17 2025,7,0.24,Midwest,Social,3.0,3,N,East DC,5.0,no
+A10521,C5464,P1019,Electronics,Apple,652.62,19.0,1,2025-09-11,16,0.14,West,Email,3.0,3,No,East DC,4.0,no
+A10522,C5235,P1059,Beauty,Sephora,28.61,0.0,1,01/21/2025,45,0.19,West,Referral,7.0,2,Yes,East DC,4.0,no
+A10523,C5533,P1052,Beauty,L'Oreal,58.0,0.0,1,08/20/2025,67,0.25,South,Organic,3.0,3,No,West DC,,no
+A10524,C5068,P1028,Electronics,Samsung,,0.0,1,Jun 24 2025,5,,Midwest,Social,4.0,4,no,West DC,,no
+A10525,C5184,P1023,Electronics,Samsung,403.0,0.0,1,2025-03-30,43,0.07,Northeast,paid search,6.0,4,No,West DC,4.0,no
+A10526,C5417,P1061,Beauty,Sephora,39.72,4.0,2,Aug 21 2025,37,0.1,Northeast,Referral,7.0,5,Yes,Central DC,3.0,no
+A10527,C5452,P1021,Electronics,Sony,290.85,11.0,2,2025-09-24,30,0.04,Northeast,Email,4.0,4,Y,Central DC,5.0,no
+A10528,C5541,P1060,Beauty,Sephora,77.0,5.0,3,Feb 13 2025,8,0.33,Northeast, Organic ,6.0,5,Yes,East DC,4.0,no
+A10529,C5144,P1077,Sports,Puma,36.0,10.0,2,2025-07-17,20,0.25,West,Referral,5.0,2,Yes,East DC,4.0,no
+A10530,C5080,P1031,Electronics,Apple,88.63,4.0,1,02/21/2025,6,,West,Organic,0.0,4,No,West DC,4.0,no
+A10531,C5433,P1028,Electronics,Samsung,71.21,3.0,1,04/30/2025,11,0.25,Midwest,Paid Search,3.0,2,Yes,Central DC,,no
+A10532,C5067,P1061,Beauty,Sephora,39.7,0.06,2,04/06/2025,1,,South,Referral,1.0,2,N,Central DC,5.0,no
+A10533,C5312,P1053,Beauty,Dove,,5.0,1,May 01 2025,0,0.22,West,Referral,6.0,3,No,East DC,,yes
+A10534,C5197,P1038,Home,Cuisinart,51.74,0.0,1,Mar 03 2025,24,0.2,West, Email ,6.0,5,yes,Central DC,4.0,yes
+A10535,C5500,P1042,Home,Cuisinart,87.19,0.11,1,08/14/2025,38,0.34,Northeast,Social,1.0,2,No,West DC,,no
+A10536,C5481,P1024,Electronics,Samsung,,0.01,2,Jul 22 2025,1,,Midwest,Email,4.0,4,N,East DC,,yes
+A10537,C5417,P1032,Electronics,Anker,1143.0,0.07,1,Aug 26 2025,37,0.1,Northeast,Referral,6.0,5,Yes,Central DC,3.0,no
+A10538,C5020,P1070,Sports,Puma,12.75,4.0,1,09/21/2025,7,0.02,Northeast,Social,6.0,4,Yes,West DC,4.0,no
+A10539,C5421,P1027,Electronics,Anker,664.09,22.0,1,Mar 12 2025,15,0.15,West,Email,7.0,5,Yes,East DC,,yes
+A10540,C5031,P1055,Beauty,L'Oreal,27.06,7.0,1,Jan 19 2025,0,0.19,Midwest,Social,7.0,5,Yes,East DC,4.0,no
+A10541,C5184,P1014,Sports,NIKE,41.37,0.02,1,2025-09-22,43,0.07,Northeast,PaidSearch,9.0,4,Yes,West DC,4.0,no
+A10542,C5009,P1073,Sports,Wilson,181.78,0.0,1,Feb 02 2025,47,0.21,South,Paid Search,5.0,5,No,Central DC,4.0,no
+A10543,C5513,P1076,Sports,Puma,83.0,9.0,1,2025-06-27,36,0.44,south ,Organic,3.0,2,Yes,Central DC,4.0,no
+A10544,C5095,P1033,Home,HomeBasics,235.97,0.06,2,05/15/2025,39,0.02, West ,Organic,4.0,2,Yes,East DC,3.0,no
+A10545,C5437,P1063,Beauty,Sephora,57.0,7.0,2,03/17/2025,1,0.07,South,Referral,6.0,4,Yes,Central DC,4.0,no
+A10546,C5576,P1013,Clothing,LEVI'S,116.0,0.0,2,02/19/2025,65,0.2,northEast,Organic,2.0,2,Yes,East DC,4.0,no
+A10547,C5440,P1009,Clothing,levi's,105.64,0.16,1,08/14/2025,45,0.32,South,Social,5.0,4,Yes,Central DC,,yes
+A10548,C5558,P1067,Sports,Puma,,0.15,2,Mar 27 2025,22,0.1,Midwest,Email,2.0,3,no,East DC,5.0,no
+A10549,C5612,P1049,Beauty,Maybelline,71.13,0.11,1,2025-09-25,35,0.18,South,Social,4.0,2,Yes,East DC,5.0,no
+A10550,C5260,P1077,Sports,Puma,36.67,11.0,1,2025-03-10,8,0.28,Northeast,Paid Search,6.0,5,Yes,East DC,5.0,no
+A10551,C5081,P1030,Electronics,Apple,186.22,1.0,1,07/26/2025,19,0.03,West,Paid Search,5.0,4,No,Central DC,5.0,no
+A10552,C5333,P1077,Sports,Puma,36.12,12.0,1,09/18/2025,0,,West,Social,5.0,5,No,Central DC,5.0,no
+A10553,C5077,P1001,clothing,Levi's,63.94,21.0,1,01/30/2025,6,,South,Paid Search,3.0,4,No,Central DC,4.0,no
+A10554,C5359,P1075,Sports,Nike,30.59,16.0,1,May 27 2025,7,0.3,South,Social,5.0,3,Yes,Central DC,3.0,no
+A10555,C5259,P1036,Home,HomeBasics,221.74,0.0,1,01/05/2025,12,0.12,South,Organic,,5,Yes,Central DC,5.0,no
+A10556,C5485,P1078,Sports,Under Armour,184.72,0.05,1,2025-07-30,43,0.34,Midwest,Organic,5.0,5,no,Central DC,5.0,no
+A10557,C5607,P1009,Clothing,levi's,82.0,0.0,1,06/14/2025,42,0.25,West,Paid Search,3.0,4,No,West DC,4.0,no
+A10558,C5279,P1027,Electronics,Anker,559.6,0.0,1,2025-09-14,23,0.07,South,Paid Search,4.0,3,Yes,East DC,4.0,no
+A10559,C5296,P1032,Electronics,Anker,1164.0,2.0,2,09/21/2025,60,0.12,South,PaidSearch,3.0,2,Yes,West DC,4.0,no
+A10560,C5086,P1068,Sports,Under Armour,150.97,0.0,3,03/31/2025,12,0.16,South,Organic,6.0,4,Yes,East DC,,no
+A10561,C5571,P1019,Electronics,Apple,568.44,0.0,1,04/30/2025,1,,South,Referral,3.0,2,Yes,Central DC,4.0,no
+A10562,C5179,P1032,Electronics,Anker,1123.15,3.0,1,Jun 13 2025,15,0.12,Northeast,Organic,5.0,5,No,Central DC,4.0,no
+A10563,C5255,P1038,Home,Cuisinart,49.0,20.0,1,2025-09-26,22,0.25,Midwest,Email,3.0,2,Yes,Central DC,4.0,no
+A10564,C5188,P1057,Beauty,Sephora,40.58,11.0,3,2025-03-28,28,0.32,Northeast,Social,7.0,4,No,West DC,5.0,no
+A10565,C5438,P1029,Electronics,JBL,576.88,6.0,2,Jun 22 2025,4,,Northeast,Social,6.0,5,No,East DC,,yes
+A10566,C5141,P1010,Sports,nike,110.24,0.0,1,02/02/2025,35,0.31,South,Referral,5.0,4,Yes,West DC,4.0,no
+A10567,C5260,P1003,clothing,H&M,126.26,13.0,2,Sep 11 2025,8,0.28,Northeast,Paid Search,4.0,3,Yes,West DC,5.0,no
+A10568,C5481,P1016,Clothing,Levi's,43.11,0.32,2,06/08/2025,1,,Midwest,Email,2.0,3,No,Central DC,5.0,no
+A10569,C5348,P1030,Electronics,Apple,152.9,0.07,1,08/13/2025,0,0.09,Midwest,Paid Search,6.0,4,Yes,East DC,4.0,no
+A10570,C5217,P1056,Beauty,Dove,10.66,0.25,1,Jul 10 2025,6,0.4,Northeast,Paid Search,6.0,2,Yes,West DC,4.0,no
+A10571,C5530,P1017,Electronics,Anker,929.75,0.07,1,2025-01-25,5,,West, Organic ,10.0,5,Yes,East DC,,yes
+A10572,C5432,P1032,Electronics,Anker,1375.48,15.0,1,Jan 13 2025,1,,West,Email,3.0,3,No,West DC,4.0,yes
+A10573,C5555,P1002,clothing,Levi's,128.74,9.0,1,03/01/2025,5,0.14,South,Referral,6.0,4,Yes,West DC,,yes
+A10574,C5296,P1037,Home,KitchenAid,132.0,0.07,1,08/11/2025,60,0.12,South,paid search,3.0,3,No,Central DC,,no
+A10575,C5592,P1056,Beauty,Dove,11.4,0.0,1,2025-01-04,36,0.18,South,Referral,8.0,4,Yes,West DC,5.0,no
+A10576,C5244,P1006, Sports ,Adidas,43.43,0.0,1,Apr 17 2025,46,0.11,South,Organic,4.0,5,N,Central DC,5.0,no
+A10577,C5146,P1062,Beauty,Maybelline,36.13,0.0,1,Jan 21 2025,18,0.15, South ,Social,2.0,2,no,West DC,4.0,no
+A10578,C5163,P1051,Beauty,L'Oreal,85.0,0.23,2,Aug 03 2025,29,0.24,West,Paid Search,3.0,3,No,Central DC,5.0,no
+A10579,C5604,P1047,Home,KitchenAid,78.25,12.0,2,01/26/2025,41,0.13,Northeast,Organic,5.0,2,Yes,East DC,4.0,yes
+A10580,C5429,P1071,Sports,Adidas,189.67,0.04,1,Apr 19 2025,23,0.37,West,Social,6.0,5,Yes,Central DC,3.0,no
+A10581,C5591,P1006, Sports ,Adidas,38.93,0.1,1,Jul 01 2025,60,0.03,Midwest,Social,3.0,3,No,East DC,4.0,no
+A10582,C5105,P1041,Home,Dyson,278.29,0.0,1,06/06/2025,6,0.24,South,Organic,5.0,4,Yes,East DC,3.0,no
+A10583,C5463,P1038,Home,Cuisinart,55.45,0.0,2,09/07/2025,16,0.25,Northeast,Social,5.0,4,Yes,Central DC,,yes
+A10584,C5190,P1071,Sports,Adidas,191.0,0.07,1,Jun 07 2025,22,0.3,Northeast,Organic,4.0,2,Yes,West DC,5.0,no
+A10585,C5259,P1043,Home,HomeBasics,198.59,0.0,2,2025-04-01,12,0.12,south , Organic ,6.0,4,Y,West DC,,no
+A10586,C5411,P1008,CLOTHING,Levi's,104.0,11.0,1,05/29/2025,16,0.12,South,Referral,4.0,4,No,East DC,,yes
+A10587,C5514,P1050,Beauty,Nivea,92.52,6.0,1,2025-07-31,13,0.15,West,Paid Search,1.0,2,no,West DC,4.0,no
+A10588,C5466,P1011,Clothing, Levi's ,20.35,0.17,1,Jan 02 2025,7,0.11,Midwest,Paid Search,4.0,2,yes,West DC,3.0,no
+A10589,C5088,P1031,Electronics,Apple,77.39,3.0,1,2025-05-08,61,0.06,Mid-West,Referral,5.0,2,Yes,West DC,,no
+A10590,C5503,P1072,Sports,Puma,166.76,0.04,1,05/11/2025,1,0.28,West,Social,7.0,4,Yes,West DC,4.0,no
+A10591,C5416,P1020,Electronics,JBL,159.0,0.15,1,08/31/2025,48,0.12,South,referral ,3.0,2,Yes,West DC,4.0,no
+A10592,C5490,P1063,Beauty,Sephora,57.55,1.0,2,09/20/2025,40,0.36,West,Organic,3.0,2,Yes,Central DC,4.0,no
+A10593,C5449,P1064,Beauty,Nivea,22.46,11.0,2,2025-03-17,45,0.39,midwest,organic,6.0,4,Yes,West DC,3.0,yes
+A10594,C5502,P1025,Electronics,Samsung,203.71,0.15,1,2025-05-16,7,0.18,Midwest,Paid Search,3.0,3,No,East DC,4.0,no
+A10595,C5196,P1005, Sports ,Nike,43.22,16.0,1,2025-09-07,39,0.4,Northeast,Organic,5.0,5,No,East DC,3.0,yes
+A10596,C5354,P1075,Sports,Nike,23.0,14.0,1,2025-09-23,38,0.17,South,Referral,6.0,4,Yes,Central DC,5.0,no
+A10597,C5042,P1057,Beauty,Sephora,38.0,7.0,1,02/17/2025,31,0.25,west,Social,1.0,2,No,Central DC,,no
+A10598,C5097,P1070,Sports,Puma,12.44,0.25,1,Sep 16 2025,33,0.17,South,Social,3.0,5,No,Central DC,3.0,yes
+A10599,C5074,P1060,Beauty,Sephora,88.0,0.0,1,2025-08-16,17,0.42,South,Paid Search,4.0,5,No,East DC,3.0,no
+A10600,C5245,P1050,Beauty,Nivea,82.77,26.0,1,Apr 22 2025,4,,Northeast,Email,5.0,4,Yes,Central DC,4.0,no
+A10601,C5274,P1023,Electronics,Samsung,435.26,4.0,1,2025-01-05,12,0.18,Northeast,Paid Search,2.0,3,Yes,Central DC,4.0,yes
+A10602,C5446,P1069,Sports,Adidas,59.03,0.03,2,2025-05-18,3,0.05,Northeast,Organic,3.0,4,No,East DC,4.0,no
+A10603,C5208,P1061,Beauty,Sephora,42.0,13.0,1,2025-03-30,2,0.12,Northeast,Social,2.0,2,Yes,East DC,4.0,no
+A10604,C5187,P1051,Beauty,L'Oreal,89.61,5.0,1,2025-04-09,52,0.14,South, Organic ,5.0,4,yes,West DC,3.0,no
+A10605,C5034,P1036,Home,HomeBasics,212.89,11.0,1,2025-03-22,27,0.33,South,Organic,8.0,4,Yes,West DC,5.0,no
+A10606,C5175,P1054,Beauty,L'Oreal,11.61,8.0,1,04/29/2025,42,0.16,Northeast,Paid Search,6.0,3,Yes,East DC,4.0,no
+A10607,C5008,P1051,Beauty,L'Oreal,82.42,0.01,1,01/17/2025,41,0.2,Northeast,Organic,1.0,3,No,Central DC,4.0,no
+A10608,C5253,P1061,Beauty,Sephora,40.0,0.18,1,08/06/2025,18,0.17,Midwest,PaidSearch,5.0,5,Yes,Central DC,2.0,no
+A10609,C5464,P1072,Sports,Puma,145.79,18.0,1,Jan 13 2025,16,0.14, West ,Email,0.0,2,No,Central DC,,no
+A10610,C5202,P1064,Beauty,Nivea,20.0,17.0,2,Apr 22 2025,29,0.14,West,Social,4.0,4,N,Central DC,4.0,yes
+A10611,C5378,P1012,Clothing, H&M ,130.89,9.0,1,Jan 25 2025,19,0.22,West,Paid Search,0.0,2,No,West DC,5.0,no
+A10612,C5234,P1059,Beauty,Sephora,33.0,0.0,1,05/01/2025,42,0.26,West,Social,2.0,2,No,West DC,5.0,no
+A10613,C5605,P1032,Electronics,Anker,1291.0,0.0,1,Jul 16 2025,29,0.32,west,Referral,3.0,2,Yes,East DC,4.0,no
+A10614,C5293,P1037,Home,KitchenAid,161.97,4.0,1,02/25/2025,25,0.11,Northeast,Referral,6.0,4,Yes,Central DC,4.0,no
+A10615,C5159,P1059,Beauty,Sephora,34.91,0.0,2,Jul 22 2025,47,0.04,Northeast,Organic,1.0,3,No,East DC,,no
+A10616,C5029,P1074,Sports,Nike,158.46,9.0,2,09/22/2025,24,0.25,South,Organic,1.0,3,No,Central DC,3.0,no
+A10617,C5019,P1006, Sports ,Adidas,36.45,0.22,1,02/19/2025,5,,Northeast,Social,4.0,3,Yes,Central DC,4.0,no
+A10618,C5092,P1069,Sports,Adidas,54.78,16.0,1,06/27/2025,26,0.18,Northeast,Email,4.0,4,No,East DC,4.0,no
+A10619,C5618,P1009,Clothing,levi's,87.71,0.16,1,2025-08-31,6,0.14,Northeast,Email,7.0,3,Yes,West DC,4.0,no
+A10620,C5415,P1067,Sports,Puma,214.0,15.0,1,2025-01-09,64,0.02,South,PaidSearch,4.0,4,No,West DC,,no
+A10621,C5366,P1037,Home,KitchenAid,147.58,7.0,1,Jun 19 2025,33,0.21,South,Organic,6.0,3,Yes,East DC,2.0,yes
+A10622,C5511,P1004, Clothing ,H&M,94.54,0.0,2,Jun 22 2025,4,,Northeast,Paid Search,2.0,2,no,West DC,,yes
+A10623,C5464,P1033,Home,HomeBasics,306.4,11.0,2,2025-09-25,16,0.14,West,Email,3.0,3,No,Central DC,5.0,no
+A10624,C5128,P1070,Sports,Puma,13.0,17.0,1,Mar 21 2025,29,0.11,Mid-West,Paid Search,3.0,3,No,West DC,3.0,no
+A10625,C5134,P1037,Home,KitchenAid,145.56,0.21,1,Aug 02 2025,15,0.2,Midwest,Paid Search,6.0,4,Yes,East DC,3.0,no
+A10626,C5435,P1065,Sports,Under Armour,191.77,0.17,1,2025-08-15,4,,South,Organic,0.0,2,No,Central DC,,yes
+A10627,C5423,P1072,Sports,Puma,146.81,0.2,1,2025-04-02,38,0.45,Northeast,Email,2.0,3,No,West DC,,no
+A10628,C5192,P1077,Sports,Puma,38.0,7.0,1,2025-09-08,5,,Midwest,Organic,3.0,4,No,Central DC,,yes
+A10629,C5221,P1024,Electronics,Samsung,630.0,1.0,2,01/14/2025,23,0.04,Northeast,Paid Search,7.0,5,Yes,West DC,4.0,no
+A10630,C5500,P1006, Sports ,Adidas,37.21,3.0,1,Aug 31 2025,38,0.34,Northeast,Social,3.0,4,N,Central DC,5.0,no
+A10631,C5300,P1047,Home,KitchenAid,69.47,15.0,2,2025-08-12,29,0.07,Northeast,Social,3.0,2,no,Central DC,5.0,no
+A10632,C5608,P1026,Electronics,JBL,460.0,7.0,1,Sep 12 2025,47,0.21,South,Email,,3,No,West DC,4.0,no
+A10633,C5011,P1053,Beauty,Dove,85.98,0.01,1,Aug 27 2025,6,,Midwest,Paid Search,3.0,3,Yes,Central DC,4.0,no
+A10634,C5207,P1062,Beauty,Maybelline,33.0,1.0,2,2025-08-13,6,0.11,Mid-West,Organic,4.0,2,Yes,East DC,,no
+A10635,C5142,P1008,CLOTHING,Levi's,115.67,3.0,1,Aug 31 2025,9,0.1, Northeast ,Organic,4.0,2,Yes,West DC,5.0,no
+A10636,C5567,P1013,Clothing,LEVI'S,123.17,3.0,2,2025-08-11,6,0.12,Midwest,Organic,6.0,4,Yes,East DC,3.0,yes
+A10637,C5552,P1054,Beauty,L'Oreal,15.59,0.16,2,2025-01-12,51,0.17,West,Paid Search,1.0,5,No,West DC,4.0,no
+A10638,C5404,P1045,Home,Ikea,161.0,0.19,2,2025-01-29,12,0.19,South,Paid Search,7.0,4,Yes,East DC,3.0,yes
+A10639,C5470,P1045,Home,Ikea,187.0,0.11,1,2025-03-17,32,0.13,Midwest,Organic,0.0,2,No,Central DC,5.0,no
+A10640,C5164,P1061,Beauty,Sephora,41.27,14.0,1,2025-09-16,31,0.2,South,Email,4.0,3,Yes,West DC,4.0,no
+A10641,C5307,P1079,Sports,Under Armour,144.08,0.1,1,Mar 01 2025,21,0.21,West,Organic,5.0,3,Yes,West DC,4.0,no
+A10642,C5406,P1024,Electronics,Samsung,741.69,0.0,1,03/10/2025,24,0.14,West,Social,4.0,3,Yes,West DC,4.0,no
+A10643,C5236,P1048,Home,Cuisinart,268.0,0.13,1,2025-03-03,45,0.33,Midwest,Email,3.0,5,No,Central DC,4.0,no
+A10644,C5119,P1037,Home,KitchenAid,144.31,14.0,1,2025-05-23,40,0.22, West ,Email,7.0,5,Yes,Central DC,4.0,yes
+A10645,C5555,P1041,Home,Dyson,325.75,0.0,1,Jul 16 2025,5,0.14,South,Referral,5.0,4,Yes,East DC,5.0,no
+A10646,C5486,P1030,Electronics,Apple,191.43,0.0,2,Aug 09 2025,39,0.19, South ,Email,5.0,4,Yes,Central DC,4.0,no
+A10647,C5428,P1015,Sports,Adidas,42.0,12.0,3,07/15/2025,28,0.59,West,Paid Search,5.0,5,No,Central DC,3.0,no
+A10648,C5027,P1053,Beauty,Dove,94.32,3.0,1,05/13/2025,12,0.29,West,Referral,6.0,5,Yes,West DC,5.0,no
+A10649,C5255,P1080,Sports,Adidas,75.47,11.0,1,Apr 18 2025,22,0.25,Midwest,Email,4.0,4,No,West DC,3.0,no
+A10650,C5453,P1009,Clothing,levi's,82.61,0.2,1,Feb 18 2025,6,,west,Social,5.0,4,yes,East DC,3.0,no
+A10651,C5063,P1055,Beauty,L'Oreal,25.78,0.05,2,09/16/2025,56,0.09, West , Organic ,6.0,4,Yes,West DC,3.0,no
+A10652,C5614,P1004, Clothing ,H&M,94.29,7.0,1,01/30/2025,6,0.06,Northeast,Paid Search,2.0,5,No,Central DC,5.0,no
+A10653,C5266,P1072,Sports,Puma,157.71,0.24,1,2025-05-28,30,0.23, West ,Paid Search,4.0,3,Yes,East DC,3.0,no
+A10654,C5617,P1047,Home,KitchenAid,63.95,26.0,1,05/20/2025,1,,West,Email,1.0,2,no,East DC,4.0,no
+A10655,C5410,P1027,Electronics,Anker,579.0,5.0,1,Sep 16 2025,0,0.1,midwest,Paid Search,22.0,3,Yes,West DC,4.0,yes
+A10656,C5564,P1060,Beauty,Sephora,84.49,0.07,1,06/15/2025,6,0.27,West,Social,8.0,5,Yes,East DC,4.0,yes
+A10657,C5128,P1035,Home,HomeBasics,47.25,9.0,2,09/08/2025,29,0.11,Midwest,Paid Search,5.0,2,Yes,West DC,4.0,no
+A10658,C5280,P1077,Sports,Puma,40.64,29.0,1,07/18/2025,3,,South,Email,8.0,4,Yes,West DC,4.0,yes
+A10659,C5001,P1060,Beauty,Sephora,88.0,11.0,1,Aug 14 2025,6,,South,Organic,3.0,3,No,Central DC,4.0,no
+A10660,C5162,P1025,Electronics,Samsung,176.96,5.0,1,2025-09-21,23,0.22,Northeast,Organic,1.0,2,No,West DC,4.0,no
+A10661,C5522,P1067,Sports,Puma,208.0,0.0,1,2025-03-08,3,,West,Email,2.0,3,No,West DC,4.0,no
+A10662,C5135,P1055,Beauty,L'Oreal,22.79,0.13,1,2025-01-20,31,0.22,Midwest,Social,4.0,5,No,Central DC,3.0,no
+A10663,C5269,P1077,Sports,Puma,36.42,4.0,3,01/22/2025,15,0.27,South,Organic,5.0,2,Yes,East DC,5.0,no
+A10664,C5101,P1039,Home,Ikea,188.97,0.27,1,2025-03-08,18,0.27,South,email,3.0,3,No,West DC,4.0,no
+A10665,C5455,P1072,Sports,Puma,165.0,0.17,1,08/02/2025,42,0.05,South,Email,5.0,5,No,Central DC,5.0,no
+A10666,C5108,P1037,Home,KitchenAid,160.63,9.0,2,Mar 01 2025,39,0.43,West,Organic,7.0,4,Yes,East DC,3.0,no
+A10667,C5482,P1048,Home,Cuisinart,280.48,22.0,1,08/13/2025,35,0.06,Northeast,Social,5.0,5,No,Central DC,5.0,no
+A10668,C5286,P1076,Sports,Puma,93.7,23.0,2,Jan 13 2025,39,0.47,South,paid search,7.0,4,N,East DC,5.0,no
+A10669,C5603,P1072,Sports,Puma,144.48,15.0,2,2025-05-10,1,0.04,South,PaidSearch,4.0,3,Yes,East DC,5.0,no
+A10670,C5043,P1008,CLOTHING,Levi's,105.77,0.08,1,Mar 02 2025,34,0.24,South,Social,3.0,3,No,East DC,5.0,no
+A10671,C5115,P1076,Sports,Puma,81.21,1.0,1,Feb 23 2025,24,0.3,midwest, Social ,5.0,3,Yes,East DC,4.0,no
+A10672,C5458,P1067,Sports,Puma,207.9,0.0,1,01/21/2025,16,0.21,Northeast,Referral,5.0,4,Yes,West DC,4.0,no
+A10673,C5158,P1031,Electronics,Apple,81.88,0.13,2,02/15/2025,34,0.38,South,Paid Search,4.0,4,No,East DC,5.0,no
+A10674,C5047,P1059,Beauty,Sephora,32.34,0.16,1,Aug 10 2025,30,0.22,South,Paid Search,3.0,2,Y,East DC,,yes
+A10675,C5052,P1026,Electronics,JBL,414.0,0.0,1,07/05/2025,3,,Northeast,Paid Search,2.0,2,No,East DC,5.0,no
+A10676,C5261,P1016,Clothing,Levi's,41.78,9.0,1,Jul 13 2025,55,0.19,South,Paid Search,1.0,4,No,Central DC,4.0,no
+A10677,C5468,P1001,clothing,Levi's,63.0,21.0,1,2025-04-20,6,0.3,Northeast,Organic,1.0,2,No,East DC,4.0,no
+A10678,C5456,P1020,Electronics,JBL,144.12,0.04,1,03/19/2025,15,0.14,South,Social,7.0,4,yes,West DC,5.0,no
+A10679,C5172,P1033,Home,HomeBasics,265.0,0.04,1,Jan 24 2025,0,,West,Organic,4.0,3,Yes,East DC,4.0,no
+A10680,C5070,P1054,Beauty,L'Oreal,13.42,0.01,1,07/03/2025,16,0.22,Midwest,Social,8.0,5,No,West DC,,yes
+A10681,C5027,P1038,Home,Cuisinart,52.75,0.0,1,May 05 2025,12,0.29,West,Referral,5.0,5,No,Central DC,5.0,no
+A10682,C5537,P1066,Sports,Puma,28.0,0.12,1,05/29/2025,6,0.15,Midwest,Social,4.0,3,Yes,East DC,4.0,no
+A10683,C5037,P1049,Beauty,Maybelline,87.17,0.0,1,09/08/2025,4,,Midwest,Organic,5.0,4,Yes,East DC,4.0,no
+A10684,C5046,P1046,Home,Dyson,199.0,3.0,1,06/24/2025,21,0.25,Midwest,organic,4.0,2,Yes,West DC,4.0,yes
+A10685,C5114,P1005, Sports ,Nike,33.56,11.0,2,Apr 19 2025,2,,West,organic,7.0,4,Yes,East DC,5.0,no
+A10686,C5362,P1033,Home,HomeBasics,217.99,0.17,2,Jul 15 2025,40,0.36,South,Paid Search,2.0,4,No,West DC,4.0,no
+A10687,C5478,P1034,Home,Ikea,104.0,14.0,1,05/21/2025,66,0.2,South,Social,6.0,5,Yes,West DC,,yes
+A10688,C5596,P1050,Beauty,Nivea,91.99,24.0,1,Feb 19 2025,27,0.3,Midwest,Email,7.0,5,Yes,Central DC,4.0,no
+A10689,C5258,P1055,Beauty,L'Oreal,29.23,6.0,2,08/05/2025,30,0.23,Midwest,Referral,7.0,5,Yes,East DC,4.0,no
+A10690,C5573,P1012,Clothing, H&M ,127.0,17.0,1,06/15/2025,7,0.11,Midwest,Organic,8.0,4,Yes,Central DC,5.0,no
+A10691,C5087,P1014,Sports,NIKE,,0.0,1,09/11/2025,38,0.07,South,organic,3.0,4,N,Central DC,3.0,no
+A10692,C5180,P1040,Home,KitchenAid,23.49,1.0,1,02/09/2025,13,0.05,Northeast,Social,7.0,5,Yes,Central DC,,yes
+A10693,C5173,P1055,Beauty,L'Oreal,22.0,13.0,1,Mar 09 2025,0,0.06,Northeast,Social,1.0,3,No,Central DC,,yes
+A10694,C5226,P1042,Home,Cuisinart,99.0,0.04,1,Jul 20 2025,5,0.16,south ,Referral,4.0,5,No,East DC,,no
+A10695,C5619,P1053,Beauty,Dove,92.21,0.0,1,Mar 09 2025,10,0.45,West,Email,5.0,2,Yes,West DC,4.0,no
+A10696,C5321,P1054,Beauty,L'Oreal,17.72,17.0,1,May 15 2025,3,0.08,South,Organic,0.0,3,No,Central DC,5.0,no
+A10697,C5392,P1028,Electronics,Samsung,60.72,0.0,1,Jan 12 2025,42,0.14,Northeast,Email,8.0,5,yes,West DC,4.0,no
+A10698,C5590,P1051,Beauty,L'Oreal,79.81,8.0,2,2025-05-12,13,0.08,Midwest,Organic,7.0,4,Yes,East DC,4.0,no
+A10699,C5319,P1076,Sports,Puma,82.05,0.08,3,03/20/2025,26,0.28,West,Paid Search,7.0,5,Yes,Central DC,4.0,no
+A10700,C5460,P1061,Beauty,Sephora,39.3,11.0,1,2025-03-10,1,,South,Social,4.0,2,Yes,Central DC,4.0,no
+A10701,C5161,P1078,Sports,Under Armour,203.57,17.0,1,01/06/2025,40,0.12,Midwest,Paid Search,4.0,3,yes,East DC,5.0,no
+A10702,C5350,P1023,Electronics,Samsung,416.47,4.0,1,08/07/2025,3,0.29,Northeast,Referral,30.0,5,Y,West DC,2.0,yes
+A10703,C5057,P1068,Sports,Under Armour,160.15,4.0,2,01/20/2025,3,,West,Organic,6.0,5,Yes,West DC,4.0,no
+A10704,C5106,P1050,Beauty,Nivea,93.14,17.0,1,09/21/2025,1,0.12,Midwest,PaidSearch,4.0,4,No,West DC,5.0,no
+A10705,C5274,P1066,Sports,Puma,27.22,27.0,1,02/23/2025,12,0.18,Northeast,Paid Search,0.0,4,No,Central DC,3.0,yes
+A10706,C5462,P1040,Home,KitchenAid,24.81,0.09,1,Mar 21 2025,1,,South,Email,5.0,5,no,West DC,5.0,no
+A10707,C5016,P1070,Sports,Puma,13.7,2.0,1,2025-06-01,0,,West,Organic,5.0,5,No,West DC,,no
+A10708,C5290,P1048,Home,Cuisinart,348.79,0.19,1,Apr 28 2025,19,0.14,South,Paid Search,3.0,2,yes,Central DC,4.0,no
+A10709,C5005,P1060,Beauty,Sephora,85.0,6.0,1,2025-06-01,19,0.64,West,Email,8.0,5,Yes,Central DC,5.0,no
+A10710,C5360,P1060,Beauty,Sephora,75.0,15.0,2,2025-04-09,16,0.51,West,Email,7.0,5,Yes,West DC,,no
+A10711,C5167,P1042,Home,Cuisinart,105.6,16.0,1,2025-05-01,24,0.12,Northeast,Paid Search,7.0,5,Yes,West DC,3.0,yes
+A10712,C5247,P1050,Beauty,Nivea,74.91,0.21,1,03/03/2025,0,,South,Organic,3.0,2,No,West DC,5.0,no
+A10713,C5300,P1019,Electronics,Apple,488.16,10.0,1,2025-06-16,29,0.07,Northeast,Social,5.0,5,No,West DC,4.0,no
+A10714,C5160,P1065,Sports,Under Armour,187.85,0.25,2,2025-07-28,14,0.24,Midwest,Email,5.0,3,Yes,East DC,5.0,no
+A10715,C5017,P1068,Sports,Under Armour,148.55,9.0,2,2025-06-03,17,0.33,West,referral ,,4,Yes,East DC,5.0,no
+A10716,C5242,P1048,Home,Cuisinart,276.0,22.0,1,04/05/2025,7,0.24,Midwest,Social,8.0,4,Yes,West DC,3.0,no
+A10717,C5446,P1002,clothing,Levi's,132.0,32.0,1,06/22/2025,3,0.05,Northeast,Organic,2.0,2,No,Central DC,,no
+A10718,C5559,P1005, Sports ,Nike,38.0,0.0,1,04/03/2025,25,0.28,Midwest,Organic,2.0,4,No,Central DC,4.0,no
+A10719,C5042,P1072,Sports,Puma,146.35,3.0,1,01/03/2025,31,0.25,West,Social,2.0,2,No,Central DC,3.0,no
+A10720,C5421,P1015,Sports,Adidas,39.8,0.18,2,2025-04-28,15,0.15,West,Email,0.0,3,No,Central DC,4.0,no
+A10721,C5209,P1056,Beauty,Dove,,0.13,1,Jun 25 2025,1,,South,Organic,5.0,3,Yes,East DC,4.0,yes
+A10722,C5586,P1015,Sports,Adidas,39.0,0.12,1,08/15/2025,1,0.13,West,Paid Search,9.0,5,Y,West DC,,no
+A10723,C5460,P1054,Beauty,L'Oreal,15.71,8.0,2,Jun 17 2025,1,,South,Social,5.0,4,Yes,East DC,4.0,no
+A10724,C5428,P1062,Beauty,Maybelline,27.0,1.0,1,Sep 25 2025,28,0.59,West,Paid Search,,5,Yes,East DC,5.0,no
+A10725,C5011,P1070,Sports,Puma,15.0,8.0,1,May 31 2025,6,,Midwest,Paid Search,3.0,3,N,West DC,4.0,no
+A10726,C5176,P1067,Sports,Puma,211.0,5.0,2,Aug 24 2025,37,0.22,South,Organic,3.0,2,Yes,East DC,4.0,no
+A10727,C5013,P1035,Home,HomeBasics,41.0,3.0,1,Feb 06 2025,2,,Northeast,Organic,2.0,3,N,East DC,4.0,no
+A10728,C5526,P1060,Beauty,Sephora,78.67,0.04,1,Jul 31 2025,4,,South,Social,1.0,3,Y,Central DC,5.0,no
+A10729,C5550,P1027,Electronics,Anker,592.0,7.0,2,2025-04-30,36,0.17,Midwest,Social,0.0,2,No,Central DC,5.0,no
+A10730,C5128,P1011,Clothing, Levi's ,20.63,13.0,1,Jan 16 2025,29,0.11,Midwest,Paid Search,4.0,3,Yes,East DC,,no
+A10731,C5439,P1078,Sports,Under Armour,174.95,0.0,1,2025-02-07,25,0.32,South,Referral,2.0,3,No,Central DC,4.0,no
+A10732,C5357,P1062,Beauty,Maybelline,32.53,15.0,1,Feb 11 2025,18,0.24,South,Paid Search,5.0,4,Yes,Central DC,4.0,no
+A10733,C5255,P1013,Clothing,LEVI'S,123.46,35.0,1,2025-02-05,22,0.25,Mid-West,Email,5.0,2,Yes,East DC,5.0,no
+A10734,C5417,P1031,Electronics,Apple,84.0,0.0,1,2025-01-17,37,0.1,Northeast,Referral,4.0,2,Yes,West DC,,no
+A10735,C5263,P1068,Sports,Under Armour,163.52,0.0,1,06/30/2025,7,0.12,West,Email,1.0,2,Yes,Central DC,3.0,no
+A10736,C5235,P1056,Beauty,Dove,9.96,7.0,2,2025-01-05,45,0.19,west,Referral,7.0,4,Yes,East DC,5.0,no
+A10737,C5594,P1003,clothing,H&M,95.29,0.06,1,2025-04-22,1,0.07,South,Organic,2.0,3,No,East DC,2.0,yes
+A10738,C5417,P1043,Home,HomeBasics,211.04,0.0,1,2025-03-11,37,0.1,Northeast,Referral,2.0,3,No,East DC,4.0,no
+A10739,C5070,P1043,Home,HomeBasics,238.0,0.11,1,May 24 2025,16,0.22,Mid-West,Social,7.0,5,Yes,East DC,4.0,no
+A10740,C5051,P1075,Sports,Nike,27.0,0.0,1,2025-09-21,45,0.05,South,Paid Search,6.0,5,Yes,West DC,5.0,no
+A10741,C5025,P1038,Home,Cuisinart,54.49,0.0,1,2025-06-25,46,0.09,Midwest,Paid Search,3.0,2,Yes,Central DC,,no
+A10742,C5551,P1040,Home,KitchenAid,31.29,8.0,2,Aug 25 2025,37,0.18,South,Social,3.0,2,Yes,Central DC,4.0,no
+A10743,C5049,P1027,Electronics,Anker,578.02,20.0,3,Aug 30 2025,42,0.38,Northeast,Paid Search,7.0,4,Yes,West DC,,no
+A10744,C5213,P1053,Beauty,Dove,84.68,14.0,1,May 06 2025,40,0.27, South ,Paid Search,2.0,3,no,West DC,4.0,no
+A10745,C5516,P1023,Electronics,Samsung,386.0,0.15,1,05/18/2025,37,0.14,West,Paid Search,2.0,3,No,East DC,4.0,no
+A10746,C5433,P1021,Electronics,Sony,263.0,0.11,1,2025-02-18,11,0.25,Midwest,Paid Search,4.0,3,Y,West DC,4.0,no
+A10747,C5541,P1048,Home,Cuisinart,273.09,0.1,1,2025-05-13,8,0.33,Northeast,Organic,6.0,3,Yes,Central DC,3.0,no
+A10748,C5312,P1071,Sports,Adidas,195.81,0.22,1,2025-02-26,0,0.22,West,Referral,4.0,4,No,West DC,4.0,no
+A10749,C5566,P1045,Home,Ikea,,10.0,1,2025-01-06,23,0.08,South,Referral,3.0,3,No,Central DC,4.0,no
+A10750,C5279,P1013,Clothing,LEVI'S,108.26,0.08,1,09/10/2025,23,0.07, South ,Paid Search,8.0,4,No,West DC,2.0,yes
+A10751,C5060,P1010,Sports,nike,101.31,0.21,1,Feb 05 2025,35,0.17,South,Email,3.0,2,Yes,Central DC,4.0,no
+A10752,C5132,P1068,Sports,Under Armour,157.0,0.14,1,Aug 25 2025,35,0.2,South,Referral,2.0,2,No,West DC,3.0,yes
+A10753,C5535,P1016,Clothing,Levi's,43.0,0.14,1,Jun 24 2025,16,0.24,Northeast,Referral,5.0,4,Yes,West DC,,no
+A10754,C5152,P1010,Sports,nike,100.76,16.0,1,08/27/2025,36,0.08,Midwest,Social,4.0,3,Yes,East DC,3.0,no
+A10755,C5581,P1045,Home,Ikea,166.45,0.0,1,04/28/2025,3,0.08,South,Paid Search,1.0,4,No,East DC,5.0,no
+A10756,C5405,P1040,Home,KitchenAid,26.3,26.0,1,2025-01-07,9,0.13,South,Email,5.0,4,Yes,East DC,5.0,no
+A10757,C5078,P1050,Beauty,Nivea,85.0,0.09,1,2025-03-25,4,0.18,West,Referral,3.0,2,Yes,West DC,4.0,no
+A10758,C5522,P1029,Electronics,JBL,450.67,0.17,1,2025-04-01,3,,West,Email,3.0,2,yes,Central DC,4.0,no
+A10759,C5053,P1077,Sports,Puma,35.56,18.0,2,2025-03-16,31,0.22,South,Email,6.0,5,Yes,West DC,5.0,no
+A10760,C5329,P1078,Sports,Under Armour,192.88,7.0,2,2025-07-29,47,0.31,South,Paid Search,3.0,3,No,West DC,2.0,yes
+A10761,C5188,P1063,Beauty,Sephora,45.85,0.0,1,2025-03-07,28,0.32,Northeast,Social,0.0,3,no,Central DC,2.0,no
+A10762,C5517,P1042,Home,Cuisinart,103.43,0.22,1,Apr 01 2025,11,0.29,Midwest,Paid Search,4.0,3,Yes,East DC,4.0,no
+A10763,C5474,P1033,Home,HomeBasics,271.95,14.0,1,Feb 24 2025,19,0.1,South,Email,8.0,5,Yes,West DC,4.0,no
+A10764,C5065,P1044,Home,Ikea,106.67,19.0,1,2025-05-14,54,0.08,Northeast,Paid Search,4.0,5,No,Central DC,5.0,no
+A10765,C5171,P1077,Sports,Puma,33.51,6.0,2,2025-02-09,38,0.16,Northeast,Social,5.0,2,Yes,West DC,4.0,no
+A10766,C5109,P1074,Sports,Nike,156.94,19.0,1,May 29 2025,39,0.28,West, Email ,2.0,3,No,Central DC,5.0,no
+A10767,C5376,P1013,Clothing,LEVI'S,124.0,28.0,2,Feb 20 2025,6,0.1,Northeast, Email ,2.0,2,No,Central DC,,yes
+A10768,C5564,P1039,Home,Ikea,152.23,0.16,2,05/01/2025,6,0.27, West ,Social,5.0,4,Yes,Central DC,5.0,no
+A10769,C5551,P1021,Electronics,Sony,299.0,8.0,1,2025-06-25,37,0.18,south ,Social,7.0,5,No,Central DC,3.0,no
+A10770,C5337,P1068,Sports,Under Armour,179.33,4.0,1,Mar 28 2025,41,0.21,South,Social,5.0,5,No,Central DC,5.0,no
+A10771,C5458,P1067,Sports,Puma,220.48,13.0,2,01/17/2025,16,0.21,Northeast, Referral ,6.0,5,Yes,Central DC,5.0,no
+A10772,C5296,P1074,Sports,Nike,155.0,10.0,1,Mar 17 2025,60,0.12,South,paid search,6.0,3,Yes,East DC,4.0,no
+A10773,C5494,P1048,Home,Cuisinart,388.0,0.23,1,2025-01-21,52,0.08,South,Organic,6.0,5,Yes,Central DC,5.0,no
+A10774,C5073,P1074,Sports,Nike,179.21,0.0,2,2025-04-03,4,,South,Social,3.0,5,N,West DC,3.0,no
+A10775,C5467,P1070,Sports,Puma,11.27,4.0,1,06/24/2025,28,0.23,South,Paid Search,4.0,5,No,Central DC,5.0,no
+A10776,C5620,P1030,Electronics,Apple,149.0,0.0,1,Jan 13 2025,62,0.22,Northeast,Email,6.0,4,Y,West DC,3.0,no
+A10777,C5003,P1078,Sports,Under Armour,194.42,12.0,1,01/03/2025,29,0.22,West,Social,4.0,3,Yes,East DC,4.0,no
+A10778,C5552,P1068,Sports,Under Armour,162.38,20.0,2,02/21/2025,51,0.17,West,Paid Search,7.0,5,Yes,East DC,,yes
+A10779,C5376,P1011,Clothing, Levi's ,21.38,18.0,2,May 08 2025,6,0.1,Northeast,Email,5.0,5,No,West DC,,yes
+A10780,C5616,P1058,Beauty,L'Oreal,37.83,0.0,1,2025-01-14,4,,South,Social,4.0,4,No,Central DC,4.0,no
+A10781,C5285,P1074,Sports,Nike,165.07,4.0,1,03/01/2025,4,,West,Referral,3.0,2,Yes,West DC,,yes
+A10782,C5075,P1003,clothing,H&M,115.0,0.15,2,05/06/2025,22,0.08,Mid-West,Email,8.0,5,Yes,West DC,3.0,yes
+A10783,C5584,P1038,Home,Cuisinart,53.0,11.0,1,2025-07-01,14,0.09,Northeast,Referral,6.0,3,Yes,West DC,4.0,no
+A10784,C5334,P1077,Sports,Puma,,11.0,2,2025-07-15,30,0.09,West,Referral,6.0,3,yes,East DC,4.0,yes
+A10785,C5204,P1074,Sports,Nike,175.0,0.1,1,2025-01-08,31,0.08,Northeast,Email,25.0,4,No,West DC,,yes
+A10786,C5480,P1006, Sports ,Adidas,41.0,13.0,2,Apr 27 2025,44,0.08,Mid-West,Paid Search,1.0,3,No,East DC,4.0,no
+A10787,C5147,P1071,Sports,Adidas,193.0,13.0,1,07/28/2025,38,0.26,South,Paid Search,2.0,2,No,Central DC,4.0,no
+A10788,C5428,P1009,Clothing,levi's,81.0,16.0,1,2025-01-27,28,0.59,West,Paid Search,7.0,4,Yes,East DC,3.0,no
+A10789,C5273,P1009,Clothing,levi's,92.44,11.0,2,2025-01-01,46,0.27,west,Social,4.0,4,no,West DC,,no
+A10790,C5261,P1063,Beauty,Sephora,54.75,15.0,1,Aug 05 2025,55,0.19,South,Paid Search,5.0,5,No,West DC,4.0,yes
+A10791,C5196,P1025,Electronics,Samsung,211.37,14.0,2,2025-04-16,39,0.4,Northeast,Organic,6.0,4,Yes,West DC,,yes
+A10792,C5165,P1071,Sports,Adidas,171.09,0.0,1,2025-09-03,60,0.14,Northeast,Social,6.0,5,Yes,West DC,4.0,no
+A10793,C5272,P1019,Electronics,Apple,497.54,0.0,3,Feb 25 2025,8,0.19,South,Organic,6.0,3,yes,East DC,3.0,no
+A10794,C5591,P1028,Electronics,Samsung,59.08,12.0,1,Jul 05 2025,60,0.03,Midwest,Social,4.0,4,no,East DC,4.0,no
+A10795,C5174,P1052,Beauty,L'Oreal,61.0,0.0,2,02/15/2025,5,,South,Paid Search,7.0,5,Yes,East DC,3.0,no
+A10796,C5047,P1079,Sports,Under Armour,144.0,13.0,1,Sep 19 2025,30,0.22,South,Paid Search,1.0,2,No,Central DC,3.0,yes
+A10797,C5244,P1037,Home,KitchenAid,143.0,0.0,1,07/13/2025,46,0.11,South,Organic,1.0,4,No,Central DC,4.0,no
+A10798,C5461,P1025,Electronics,Samsung,211.3,14.0,1,04/12/2025,38,0.18,South,Social,5.0,2,Yes,East DC,5.0,no
+A10799,C5325,P1048,Home,Cuisinart,328.65,14.0,1,2025-03-21,47,0.16,South,Paid Search,3.0,3,Yes,East DC,4.0,no
+A10800,C5077,P1058,Beauty,L'Oreal,38.51,0.15,1,2025-03-17,6,,South,Paid Search,2.0,2,No,East DC,4.0,no
+A10801,C5245,P1057,Beauty,Sephora,40.76,22.0,1,Jun 15 2025,4,,Northeast,email,5.0,2,Yes,East DC,,yes
+A10802,C5456,P1030,Electronics,Apple,150.78,3.0,1,Sep 10 2025,15,0.14,South,Social,3.0,3,No,Central DC,,no
+A10803,C5441,P1058,Beauty,L'Oreal,47.98,0.21,1,04/18/2025,1,,West,Email,7.0,3,Yes,East DC,,no
+A10804,C5161,P1033,Home,HomeBasics,288.57,8.0,3,2025-08-28,40,0.12,Midwest,Paid Search,3.0,3,No,East DC,5.0,no
+A10805,C5557,P1078,Sports,Under Armour,,15.0,2,2025-07-01,4,0.08,Midwest,Referral,1.0,2,No,Central DC,4.0,no
+A10806,C5034,P1028,Electronics,Samsung,69.55,5.0,1,04/02/2025,27,0.33,South,Organic,2.0,5,No,Central DC,,no
+A10807,C5376,P1075,Sports,Nike,29.0,22.0,2,May 14 2025,6,0.1,Northeast,Email,3.0,2,Yes,East DC,4.0,no
+A10808,C5066,P1024,Electronics,Samsung,809.38,14.0,1,2025-04-24,34,0.16,Northeast,Paid Search,5.0,3,Yes,West DC,,no
+A10809,C5075,P1074,Sports,Nike,154.0,12.0,3,Jan 19 2025,22,0.08,Midwest,Email,5.0,2,Yes,West DC,4.0,no
+A10810,C5423,P1054,Beauty,L'Oreal,16.0,0.0,2,2025-09-13,38,0.45,Northeast,Email,2.0,4,No,East DC,4.0,no
+A10811,C5103,P1035,Home,HomeBasics,49.56,5.0,1,07/02/2025,0,0.08,West,Organic,2.0,4,No,Central DC,4.0,no
+A10812,C5548,P1037,Home,KitchenAid,154.15,7.0,2,09/24/2025,3,,Midwest,Referral,5.0,5,No,West DC,3.0,yes
+A10813,C5395,P1056,Beauty,Dove,12.89,0.06,1,Mar 28 2025,54,0.04,West,Social,1.0,2,No,Central DC,5.0,no
+A10814,C5219,P1022,Electronics,Anker,358.5,0.0,1,08/08/2025,1,,Midwest,Organic,3.0,3,No,Central DC,4.0,no
+A10815,C5595,P1069,Sports,Adidas,54.0,2.0,1,2025-02-12,5,,Northeast,Referral,3.0,3,No,East DC,,no
+A10816,C5302,P1072,Sports,Puma,140.14,0.1,1,06/01/2025,26,0.29,Northeast,Social,5.0,5,No,East DC,3.0,no
+A10817,C5164,P1034,Home,Ikea,124.09,17.0,1,May 26 2025,31,0.2,South,Email,2.0,2,No,East DC,3.0,yes
+A10818,C5183,P1053,Beauty,Dove,85.2,0.19,1,2025-01-20,29,0.25,Midwest,Organic,6.0,4,Yes,West DC,5.0,no
+A10819,C5578,P1047,Home,KitchenAid,70.0,6.0,2,2025-06-11,41,0.09,South, Social ,3.0,2,Yes,East DC,4.0,no
+A10820,C5263,P1003,clothing,H&M,118.49,12.0,1,2025-03-22,7,0.12,West,Email,4.0,3,Yes,East DC,,no
+A10821,C5274,P1020,Electronics,JBL,139.0,0.05,2,2025-06-29,12,0.18,Northeast,Paid Search,4.0,3,Y,West DC,4.0,no
+A10822,C5097,P1063,Beauty,Sephora,51.04,0.16,1,2025-01-23,33,0.17,South,social,3.0,2,Y,East DC,5.0,yes
+A10823,C5105,P1035,Home,HomeBasics,41.0,2.0,1,08/29/2025,6,0.24,South,Organic,4.0,5,No,Central DC,4.0,no
+A10824,C5018,P1070,Sports,Puma,13.0,6.0,2,Feb 10 2025,22,0.18,West,Paid Search,5.0,2,Yes,Central DC,5.0,no
+A10825,C5484,P1004, Clothing ,H&M,90.03,16.0,1,May 16 2025,52,0.05,Northeast,Social,6.0,5,Yes,East DC,4.0,no
+A10826,C5183,P1069,Sports,Adidas,51.58,15.0,1,Jul 15 2025,29,0.25,Midwest,Organic,4.0,3,Yes,Central DC,5.0,no
+A10827,C5277,P1018,Electronics,JBL,867.59,0.06,1,09/09/2025,13,0.15,South,Email,0.0,2,No,East DC,4.0,no
+A10828,C5547,P1017,Electronics,Anker,856.4,0.0,1,Sep 05 2025,40,0.27,South,Paid Search,4.0,3,Yes,West DC,,no
+A10829,C5177,P1052,Beauty,L'Oreal,65.78,15.0,1,Jul 17 2025,3,,Midwest,Referral,,4,yes,East DC,,yes
+A10830,C5094,P1079,Sports,Under Armour,163.16,15.0,2,04/25/2025,8,0.16,Midwest,Paid Search,1.0,4,No,West DC,,no
+A10831,C5039,P1074,Sports,Nike,193.0,0.05,1,Feb 05 2025,38,0.22,South, Email ,5.0,2,No,East DC,5.0,no
+A10832,C5095,P1013,Clothing,LEVI'S,117.07,11.0,1,2025-03-26,39,0.02,West,Organic,4.0,4,No,West DC,5.0,no
+A10833,C5155,P1019,Electronics,Apple,592.23,21.0,1,2025-04-22,31,0.29,West,Paid Search,6.0,5,Yes,West DC,4.0,no
+A10834,C5453,P1041,Home,Dyson,323.34,16.0,1,Feb 18 2025,6,,West,Social,5.0,4,yes,Central DC,4.0,no
+A10835,C5422,P1047,Home,KitchenAid,76.32,0.11,1,Aug 17 2025,55,0.19,West,Paid Search,5.0,4,Yes,Central DC,4.0,no
+A10836,C5161,P1029,Electronics,JBL,608.0,16.0,1,Aug 21 2025,40,0.12,Midwest,Paid Search,3.0,3,No,Central DC,3.0,no
+A10837,C5369,P1050,Beauty,Nivea,90.0,0.0,1,2025-05-03,26,0.33,Northeast,Organic,3.0,2,Yes,Central DC,4.0,no
+A10838,C5227,P1006, Sports ,Adidas,36.32,5.0,3,04/16/2025,25,0.3,South,Organic,5.0,5,No,Central DC,3.0,no
+A10839,C5107,P1036,Home,HomeBasics,204.09,10.0,1,03/26/2025,42,0.57,northEast,Social,2.0,3,No,Central DC,5.0,no
+A10840,C5245,P1044,Home,Ikea,110.44,0.32,1,Feb 14 2025,4,,Northeast,Email,6.0,4,Yes,East DC,4.0,no
+A10841,C5321,P1011,Clothing, Levi's ,20.45,6.0,2,Apr 04 2025,3,0.08,South,Organic,4.0,5,no,West DC,3.0,no
+A10842,C5220,P1042,Home,Cuisinart,93.73,23.0,2,2025-08-28,48,0.09,West,Paid Search,7.0,5,Yes,East DC,4.0,yes
+A10843,C5570,P1079,Sports,Under Armour,136.0,16.0,1,05/14/2025,48,0.17,South,Paid Search,5.0,2,Yes,East DC,4.0,no
+A10844,C5267,P1077,Sports,Puma,36.6,18.0,1,08/08/2025,29,0.18,South,Social,2.0,2,No,West DC,4.0,no
+A10845,C5406,P1007,CLOTHING,Levi's,24.0,20.0,2,03/19/2025,24,0.14,West,Social,5.0,4,yes,East DC,5.0,no
+A10846,C5297,P1051,Beauty,L'Oreal,83.97,0.14,1,2025-08-14,25,0.21,South,social,2.0,2,No,Central DC,3.0,no
+A10847,C5108,P1033,Home,HomeBasics,227.72,0.08,1,07/12/2025,39,0.43,West,Organic,4.0,3,Yes,East DC,3.0,no
+A10848,C5416,P1079,Sports,Under Armour,150.92,0.0,1,2025-04-21,48,0.12,South,Referral,4.0,5,Yes,East DC,4.0,no
+A10849,C5620,P1025,Electronics,Samsung,170.77,3.0,1,Jun 13 2025,62,0.22,Northeast,Email,0.0,2,No,Central DC,5.0,no
+A10850,C5497,P1016,Clothing,Levi's,41.0,20.0,1,Jun 17 2025,0,,South,Social,8.0,4,Yes,Central DC,,yes
+A10851,C5409,P1025,Electronics,Samsung,204.83,0.04,1,04/30/2025,6,,West, Social ,4.0,2,Yes,Central DC,4.0,no
+A10852,C5291,P1033,Home,HomeBasics,245.15,20.0,1,2025-05-04,30,0.4,Midwest,Paid Search,2.0,2,No,East DC,2.0,yes
+A10853,C5092,P1006, Sports ,Adidas,37.32,18.0,1,2025-06-06,26,0.18,Northeast,Email,0.0,2,No,Central DC,5.0,no
+A10854,C5115,P1012,Clothing, H&M ,140.78,20.0,1,2025-06-21,24,0.3,Midwest,Social,0.0,2,No,West DC,,yes
+A10855,C5005,P1073,Sports,Wilson,153.0,19.0,2,2025-09-06,19,0.64,West,Email,4.0,2,yes,East DC,5.0,no
+A10856,C5152,P1038,Home,Cuisinart,56.06,7.0,1,Feb 09 2025,36,0.08,Midwest,Social,3.0,3,No,West DC,2.0,yes
+A10857,C5303,P1041,Home,Dyson,276.0,17.0,2,2025-02-05,27,0.4,South,Paid Search,6.0,5,No,East DC,4.0,no
+A10858,C5557,P1002,clothing,Levi's,138.49,5.0,1,2025-08-16,4,0.08,Midwest,Referral,0.0,2,Yes,Central DC,,no
+A10859,C5202,P1053,Beauty,Dove,84.86,0.0,2,2025-06-22,29,0.14,West,Social,5.0,3,Yes,East DC,4.0,no
+A10860,C5336,P1025,Electronics,Samsung,189.0,20.0,1,2025-07-08,5,,West,paid search,4.0,4,No,East DC,4.0,no
+A10861,C5230,P1059,Beauty,Sephora,30.0,19.0,2,2025-01-25,14,0.13,South,Social,4.0,4,No,Central DC,4.0,no
+A10862,C5146,P1012,Clothing, H&M ,134.43,0.21,3,05/17/2025,18,0.15,South,Social,5.0,5,No,West DC,5.0,no
+A10863,C5191,P1077,Sports,Puma,41.64,7.0,1,2025-07-03,3,,South,Organic,6.0,3,Yes,Central DC,,no
+A10864,C5185,P1051,Beauty,L'Oreal,84.03,16.0,1,2025-09-06,27,0.29,Northeast,Paid Search,6.0,5,Yes,Central DC,4.0,no
+A10865,C5147,P1051,Beauty,L'Oreal,80.0,11.0,1,Jan 13 2025,38,0.26,South,PaidSearch,5.0,5,No,West DC,,yes
+A10866,C5274,P1042,Home,Cuisinart,97.09,15.0,1,2025-09-13,12,0.18,Northeast,Paid Search,7.0,5,Y,Central DC,3.0,yes
+A10867,C5610,P1045,Home,Ikea,192.0,7.0,1,08/04/2025,47,0.07,South,Organic,5.0,5,No,East DC,3.0,no
+A10868,C5469,P1055,Beauty,L'Oreal,25.0,0.0,1,Mar 14 2025,6,0.13,Midwest,Organic,2.0,2,N,East DC,4.0,no
+A10869,C5167,P1065,Sports,Under Armour,194.65,13.0,1,Jul 09 2025,24,0.12,Northeast,Paid Search,4.0,2,Y,West DC,,no
+A10870,C5012,P1030,Electronics,Apple,185.8,0.1,1,May 25 2025,38,0.41,Northeast,Organic,20.0,5,yes,Central DC,,no
+A10871,C5499,P1018,Electronics,JBL,714.96,6.0,1,Sep 16 2025,6,0.15,West,Referral,9.0,5,Yes,East DC,,yes
+A10872,C5255,P1063,Beauty,Sephora,56.04,0.04,1,2025-03-28,22,0.25,Midwest,Email,3.0,2,Yes,East DC,4.0,no
+A10873,C5219,P1039,Home,Ikea,137.0,16.0,1,Jun 27 2025,1,,Midwest,Organic,5.0,5,No,East DC,4.0,no
+A10874,C5148,P1040,Home,KitchenAid,24.79,11.0,3,Jul 10 2025,44,0.14,Northeast,Email,20.0,2,Yes,Central DC,,yes
+A10875,C5079,P1077,Sports,Puma,41.19,0.17,2,Feb 12 2025,64,0.13,West,Social,4.0,3,No,East DC,4.0,yes
+A10876,C5046,P1048,Home,Cuisinart,304.0,0.03,1,2025-02-07,21,0.25,Midwest,Organic,1.0,3,No,Central DC,4.0,no
+A10877,C5380,P1006, Sports ,Adidas,43.0,22.0,1,2025-08-02,1,,South,Organic,6.0,4,Yes,Central DC,,yes
+A10878,C5286,P1002,clothing,Levi's,119.0,18.0,1,02/19/2025,39,0.47,south ,Paid Search,3.0,2,Yes,West DC,5.0,no
+A10879,C5032,P1043,Home,HomeBasics,223.56,0.14,1,03/04/2025,46,0.1,South,Social,4.0,4,N,Central DC,5.0,no
+A10880,C5019,P1009,Clothing,levi's,93.0,0.0,1,Sep 21 2025,5,,Northeast,Social,5.0,5,N,Central DC,4.0,yes
+A10881,C5472,P1080,Sports,Adidas,74.83,0.03,1,2025-01-12,5,,Northeast,Email,2.0,3,No,East DC,3.0,no
+A10882,C5312,P1046,Home,Dyson,183.0,0.0,1,Sep 06 2025,0,0.22,West,Referral,3.0,4,No,Central DC,3.0,no
+A10883,C5105,P1054,Beauty,L'Oreal,16.27,0.0,2,2025-07-19,6,0.24,South, Organic ,6.0,5,Yes,Central DC,4.0,yes
+A10884,C5441,P1016,Clothing,Levi's,43.65,10.0,1,2025-06-16,1,,West,Email,0.0,3,No,Central DC,,no
+A10885,C5586,P1007,CLOTHING,Levi's,22.66,0.19,1,Aug 06 2025,1,0.13, West ,Paid Search,2.0,3,No,East DC,5.0,no
+A10886,C5346,P1010,Sports,nike,119.8,11.0,2,Mar 27 2025,25,0.29,Midwest,Organic,6.0,2,Yes,East DC,3.0,yes
+A10887,C5023,P1071,Sports,Adidas,179.95,6.0,2,2025-03-25,71,0.27,Northeast,Paid Search,3.0,2,Yes,West DC,5.0,no
+A10888,C5300,P1039,Home,Ikea,170.34,0.0,3,2025-08-29,29,0.07,Northeast,Social,8.0,5,Yes,West DC,,yes
+A10889,C5465,P1062,Beauty,Maybelline,31.23,18.0,1,04/13/2025,1,,Northeast,Paid Search,5.0,5,N,East DC,4.0,no
+A10890,C5245,P1056,Beauty,Dove,,13.0,3,2025-06-27,4,,Northeast,Email,3.0,4,No,East DC,4.0,no
+A10891,C5387,P1001,clothing,Levi's,63.0,12.0,1,2025-08-15,45,0.22,Midwest,Paid Search,2.0,2,No,East DC,,no
+A10892,C5488,P1047,Home,KitchenAid,68.05,0.13,1,Sep 27 2025,33,0.08,South,Paid Search,3.0,2,Yes,East DC,3.0,no
+A10893,C5206,P1025,Electronics,Samsung,182.11,9.0,1,05/03/2025,12,0.23,South,Organic,5.0,3,Y,Central DC,5.0,no
+A10894,C5216,P1034,Home,Ikea,109.5,0.24,1,2025-05-24,4,,Midwest,Paid Search,2.0,2,No,Central DC,4.0,no
+A10895,C5389,P1023,Electronics,Samsung,383.05,0.04,1,2025-01-17,32,0.28,Midwest,Social,4.0,4,No,Central DC,,no
+A10896,C5013,P1062,Beauty,Maybelline,33.03,2.0,1,Sep 13 2025,2,,Northeast,Organic,5.0,5,Yes,East DC,4.0,yes
+A10897,C5042,P1074,Sports,Nike,159.03,13.0,1,08/26/2025,31,0.25,West,Social,2.0,4,N,Central DC,4.0,no
+A10898,C5531,P1053,Beauty,Dove,82.22,0.0,1,Jun 03 2025,24,0.14,West,Organic,3.0,4,No,West DC,3.0,no
+A10899,C5571,P1005, Sports ,Nike,35.23,8.0,1,02/15/2025,1,,South,Referral,5.0,3,Yes,West DC,,no
+A10900,C5095,P1034,Home,Ikea,109.96,0.07,1,2025-06-23,39,0.02,West,Organic,2.0,3,yes,West DC,4.0,no
+A10901,C5073,P1059,Beauty,Sephora,,6.0,1,07/22/2025,4,,South,Social,5.0,2,Y,West DC,,no
+A10902,C5106,P1065,Sports,Under Armour,193.02,22.0,1,01/11/2025,1,0.12,Midwest,Paid Search,4.0,2,Yes,East DC,4.0,no
+A10903,C5138,P1039,Home,Ikea,171.0,0.0,1,Jun 12 2025,42,0.12,Midwest,Social,4.0,4,No,West DC,3.0,no
+A10904,C5439,P1075,Sports,Nike,28.46,0.03,1,2025-01-04,25,0.32,South,Referral,7.0,5,Y,East DC,,no
+A10905,C5530,P1051,Beauty,L'Oreal,88.53,1.0,3,2025-02-28,5,,West, Organic ,3.0,3,No,West DC,5.0,no
+A10906,C5301,P1041,Home,Dyson,325.25,0.1,1,05/14/2025,43,0.42,Midwest,Referral,3.0,2,Yes,West DC,,no
+A10907,C5527,P1052,Beauty,L'Oreal,66.23,0.03,1,Sep 27 2025,40,0.33,West,Organic,7.0,3,Y,West DC,,yes
+A10908,C5287,P1050,Beauty,Nivea,98.27,0.0,1,02/05/2025,5,,Northeast,Organic,2.0,3,N,East DC,4.0,no
+A10909,C5079,P1019,Electronics,Apple,543.52,0.05,1,2025-07-29,64,0.13,West,Social,4.0,3,Yes,Central DC,5.0,no
+A10910,C5499,P1018,Electronics,JBL,713.57,0.0,2,05/15/2025,6,0.15,West,Referral,6.0,3,Yes,East DC,,no
+A10911,C5522,P1069,Sports,Adidas,50.69,27.0,1,2025-05-28,3,,West,Email,3.0,4,No,East DC,4.0,no
+A10912,C5472,P1044,Home,Ikea,108.23,5.0,2,Jun 07 2025,5,,Northeast,email,5.0,4,Yes,Central DC,3.0,yes
+A10913,C5610,P1030,Electronics,Apple,213.0,0.0,2,2025-03-12,47,0.07,South,Organic,5.0,4,Yes,West DC,4.0,no
+A10914,C5313,P1019,Electronics,Apple,621.01,0.11,1,01/05/2025,12,0.17,Northeast,Social,4.0,2,Yes,Central DC,5.0,no
+A10915,C5297,P1061,Beauty,Sephora,39.72,9.0,1,02/19/2025,25,0.21,South,Social,3.0,3,No,Central DC,,no
+A10916,C5142,P1015,Sports,Adidas,34.76,16.0,1,Apr 16 2025,9,0.1,Northeast,Organic,3.0,2,Yes,East DC,5.0,no
+A10917,C5097,P1061,Beauty,Sephora,41.21,0.0,1,Sep 15 2025,33,0.17,South, Social ,5.0,3,Yes,West DC,4.0,no
+A10918,C5220,P1036,Home,HomeBasics,250.81,18.0,1,2025-06-26,48,0.09,West,Paid Search,2.0,4,No,Central DC,4.0,no
+A10919,C5011,P1050,Beauty,Nivea,80.54,0.06,1,2025-05-09,6,,Midwest,Paid Search,3.0,5,No,Central DC,4.0,no
+A10920,C5554,P1034,Home,Ikea,110.0,0.0,2,03/03/2025,44,0.18,West,Email,0.0,2,N,Central DC,4.0,no
+A10921,C5478,P1032,Electronics,Anker,1352.99,12.0,1,Jan 22 2025,66,0.2,South,Social,3.0,3,No,West DC,4.0,no
+A10922,C5467,P1036,Home,HomeBasics,236.33,11.0,2,2025-05-17,28,0.23,South,Paid Search,2.0,2,No,Central DC,,no
+A10923,C5573,P1040,Home,KitchenAid,25.9,0.0,2,2025-04-25,7,0.11,Midwest,Organic,4.0,3,Yes,Central DC,3.0,no
+A10924,C5008,P1009,Clothing,levi's,99.75,0.12,1,06/14/2025,41,0.2,Northeast,Organic,3.0,2,Yes,Central DC,4.0,no
+A10925,C5083,P1039,Home,Ikea,151.1,0.0,1,2025-06-08,1,,South, Social ,1.0,3,No,East DC,,yes
+A10926,C5335,P1010,Sports,nike,107.0,21.0,1,06/27/2025,16,0.28,South,Paid Search,3.0,2,yes,East DC,,no
+A10927,C5487,P1010,Sports,nike,92.76,0.17,2,02/22/2025,1,0.16,West,Paid Search,3.0,4,No,Central DC,4.0,no
+A10928,C5130,P1068,Sports,Under Armour,190.0,11.0,1,Aug 08 2025,11,0.21,South,Paid Search,4.0,3,Yes,Central DC,4.0,no
+A10929,C5398,P1030,Electronics,Apple,198.52,9.0,1,06/11/2025,1,0.46,South,Organic,6.0,5,Yes,East DC,5.0,no
+A10930,C5041,P1037,Home,KitchenAid,135.31,0.06,1,2025-06-13,51,0.03,Northeast,social,5.0,3,Yes,East DC,4.0,no
+A10931,C5481,P1023,Electronics,Samsung,395.7,10.0,1,05/05/2025,1,,Midwest,Email,,3,No,Central DC,2.0,yes
+A10932,C5271,P1015,Sports,Adidas,39.74,0.15,1,2025-03-24,20,0.19,West,Email,9.0,4,Yes,West DC,5.0,no
+A10933,C5218,P1014,Sports,NIKE,,12.0,2,2025-07-26,3,,Northeast,Social,4.0,5,No,East DC,4.0,no
+A10934,C5265,P1036,Home,HomeBasics,217.41,12.0,1,05/22/2025,35,0.34, Northeast ,Social,5.0,4,Yes,Central DC,4.0,yes
+A10935,C5451,P1015,Sports,Adidas,43.0,0.24,1,Jan 06 2025,5,,Northeast,Email,5.0,2,Yes,West DC,,yes
+A10936,C5119,P1057,Beauty,Sephora,33.84,2.0,3,2025-05-20,40,0.22,West,Email,5.0,5,N,Central DC,4.0,no
+A10937,C5300,P1013,Clothing,LEVI'S,126.0,13.0,2,09/02/2025,29,0.07,Northeast, Social ,2.0,2,No,Central DC,,yes
+A10938,C5073,P1065,Sports,Under Armour,180.21,0.0,2,Jul 09 2025,4,,South,Social,4.0,3,Yes,East DC,3.0,no
+A10939,C5006,P1006, Sports ,Adidas,39.0,1.0,1,Mar 28 2025,18,0.24,Midwest,Referral,4.0,4,No,East DC,4.0,yes
+A10940,C5151,P1030,Electronics,Apple,,0.03,2,2025-06-21,13,0.1,Northeast,Referral,4.0,2,yes,West DC,4.0,no
+A10941,C5047,P1019,Electronics,Apple,576.0,9.0,2,2025-06-13,30,0.22,South,Paid Search,3.0,2,Yes,Central DC,5.0,no
+A10942,C5176,P1015,Sports,Adidas,40.0,0.08,2,03/06/2025,37,0.22,South, Organic ,6.0,4,Yes,East DC,3.0,yes
+A10943,C5344,P1055,Beauty,L'Oreal,28.71,15.0,2,Apr 28 2025,65,0.08,South,Email,6.0,5,Yes,East DC,,no
+A10944,C5201,P1078,Sports,Under Armour,209.0,20.0,1,07/20/2025,28,0.09,South,Social,5.0,3,Yes,West DC,4.0,yes
+A10945,C5446,P1048,Home,Cuisinart,281.4,9.0,1,2025-09-18,3,0.05,Northeast,Organic,7.0,5,Y,Central DC,4.0,no
+A10946,C5024,P1047,Home,KitchenAid,77.97,17.0,1,Jan 16 2025,41,0.24,Midwest,Email,5.0,4,Yes,West DC,4.0,no
+A10947,C5310,P1053,Beauty,Dove,84.57,0.2,1,2025-09-16,18,0.18,South,Email,4.0,3,No,Central DC,3.0,no
+A10948,C5189,P1050,Beauty,Nivea,103.6,8.0,1,04/01/2025,38,0.04,Midwest,Social,30.0,5,Yes,East DC,,yes
+A10949,C5177,P1065,Sports,Under Armour,202.14,0.0,1,Sep 24 2025,3,,Midwest,Referral,6.0,5,Yes,Central DC,4.0,no
+A10950,C5214,P1006, Sports ,Adidas,40.0,9.0,1,09/10/2025,44,0.22,Northeast,Organic,3.0,3,No,East DC,3.0,no
+A10951,C5038,P1043,Home,HomeBasics,211.75,3.0,3,Aug 21 2025,5,0.1,Northeast,Paid Search,3.0,4,No,Central DC,5.0,no
+A10952,C5245,P1039,Home,Ikea,167.0,20.0,1,Feb 05 2025,4,,Northeast,Email,4.0,4,No,Central DC,4.0,no
+A10953,C5311,P1044,Home,Ikea,101.77,5.0,1,Sep 04 2025,43,0.45,West,Social,3.0,4,N,Central DC,4.0,no
+A10954,C5247,P1027,Electronics,Anker,506.25,9.0,1,2025-04-20,0,,South,Organic,3.0,5,No,Central DC,4.0,no
+A10955,C5114,P1051,Beauty,L'Oreal,91.0,0.08,1,Feb 21 2025,2,,West,organic,5.0,4,Yes,West DC,4.0,no
+A10956,C5565,P1066,Sports,Puma,27.79,6.0,1,03/06/2025,23,0.19,West, Organic ,5.0,3,Yes,East DC,4.0,no
+A10957,C5514,P1004, Clothing ,H&M,84.87,7.0,1,Jul 10 2025,13,0.15,West,Paid Search,6.0,5,Yes,West DC,3.0,no
+A10958,C5149,P1032,Electronics,Anker,1168.02,0.08,2,Feb 04 2025,13,0.14,Midwest,Email,3.0,2,Yes,East DC,3.0,no
+A10959,C5113,P1052,Beauty,L'Oreal,59.14,11.0,1,07/11/2025,8,0.24,South,Referral,5.0,4,Y,East DC,4.0,no
+A10960,C5361,P1034,Home,Ikea,124.0,0.09,1,May 25 2025,0,,Mid-West,Organic,3.0,3,Yes,West DC,3.0,no
+A10961,C5018,P1059,Beauty,Sephora,29.0,4.0,1,07/31/2025,22,0.18,West,Paid Search,5.0,4,Yes,East DC,4.0,no
+A10962,C5283,P1067,Sports,Puma,212.0,0.12,1,2025-09-17,3,, West ,Social,0.0,5,No,West DC,4.0,no
+A10963,C5591,P1051,Beauty,L'Oreal,90.0,7.0,1,04/09/2025,60,0.03,Midwest,Social,2.0,2,No,Central DC,4.0,no
+A10964,C5038,P1033,Home,HomeBasics,246.1,8.0,1,2025-06-03,5,0.1,Northeast,Paid Search,3.0,4,No,Central DC,,no
+A10965,C5468,P1049,Beauty,Maybelline,66.9,0.0,1,2025-03-24,6,0.3,Northeast,Organic,3.0,2,Yes,East DC,5.0,no
+A10966,C5058,P1053,Beauty,Dove,95.03,0.16,1,03/07/2025,16,0.1,South,Paid Search,2.0,3,No,East DC,3.0,no
+A10967,C5458,P1022,Electronics,Anker,344.3,0.0,1,2025-02-09,16,0.21,Northeast,Referral,3.0,2,Yes,West DC,5.0,no
+A10968,C5121,P1039,Home,Ikea,143.59,5.0,1,2025-09-18,12,0.22,West,Organic,4.0,3,No,West DC,4.0,no
+A10969,C5231,P1073,Sports,Wilson,178.66,5.0,1,07/12/2025,47,0.18,west,Paid Search,5.0,5,No,West DC,4.0,no
+A10970,C5401,P1024,Electronics,Samsung,703.91,0.25,1,2025-03-26,5,0.06,Northeast,Email,5.0,3,Yes,East DC,3.0,yes
+A10971,C5522,P1033,Home,HomeBasics,288.0,15.0,2,Sep 08 2025,3,,West,Email,2.0,3,No,West DC,4.0,no
+A10972,C5324,P1029,Electronics,JBL,578.38,0.0,1,08/05/2025,15,0.14,South,Organic,4.0,3,Yes,East DC,,no
+A10973,C5246,P1064,Beauty,Nivea,19.14,13.0,1,03/08/2025,27,0.1,Midwest,organic,1.0,3,No,Central DC,3.0,no
+A10974,C5209,P1062,Beauty,Maybelline,30.69,18.0,1,Feb 01 2025,1,,South,Organic,,4,No,Central DC,3.0,no
+A10975,C5087,P1039,Home,Ikea,191.47,0.0,1,08/14/2025,38,0.07,South,Organic,2.0,3,N,East DC,5.0,no
+A10976,C5077,P1039,Home,Ikea,146.34,20.0,1,01/10/2025,6,,South,Paid Search,4.0,3,Yes,East DC,4.0,no
+A10977,C5080,P1006, Sports ,Adidas,34.37,0.14,2,2025-08-08,6,,West,Organic,7.0,5,Yes,West DC,,yes
+A10978,C5015,P1075,Sports,Nike,26.0,12.0,1,06/06/2025,53,0.14, South ,Paid Search,3.0,2,Yes,Central DC,4.0,no
+A10979,C5151,P1057,Beauty,Sephora,32.0,10.0,1,Jun 10 2025,13,0.1,Northeast,Referral,6.0,2,Yes,West DC,4.0,no
+A10980,C5402,P1078,Sports,Under Armour,192.58,11.0,1,2025-07-05,4,,Northeast,Social,3.0,4,No,West DC,4.0,no
+A10981,C5174,P1054,Beauty,L'Oreal,16.77,0.03,1,Jun 15 2025,5,,South,Paid Search,2.0,4,no,Central DC,4.0,no
+A10982,C5110,P1067,Sports,Puma,208.58,9.0,1,01/16/2025,47,0.22,Northeast,Organic,3.0,2,Yes,West DC,4.0,no
+A10983,C5496,P1031,Electronics,Apple,87.39,15.0,1,2025-06-21,3,0.04,Midwest,Organic,7.0,5,Yes,East DC,4.0,no
+A10984,C5532,P1070,Sports,Puma,13.72,10.0,2,Aug 04 2025,17,0.36,Northeast,Paid Search,4.0,5,No,Central DC,4.0,no
+A10985,C5055,P1026,Electronics,JBL,481.59,0.0,1,07/15/2025,56,0.09,South,Email,2.0,2,No,West DC,4.0,no
+A10986,C5262,P1026,Electronics,JBL,479.43,14.0,3,Feb 24 2025,5,,West,Paid Search,5.0,4,Yes,East DC,4.0,no
+A10987,C5393,P1015,Sports,Adidas,43.38,0.15,1,Apr 15 2025,4,,South,Paid Search,0.0,2,No,East DC,5.0,no
+A10988,C5221,P1058,Beauty,L'Oreal,37.62,17.0,1,06/23/2025,23,0.04,Northeast,Paid Search,1.0,4,No,Central DC,4.0,no
+A10989,C5058,P1071,Sports,Adidas,180.41,0.07,1,Jan 14 2025,16,0.1, South ,Paid Search,2.0,2,No,Central DC,4.0,no
+A10990,C5156,P1058,Beauty,L'Oreal,44.0,0.08,1,02/21/2025,0,0.04,west,Organic,5.0,4,Yes,Central DC,5.0,no
+A10991,C5063,P1036,Home,HomeBasics,245.01,0.08,1,2025-03-10,56,0.09,West,Organic,4.0,4,No,Central DC,4.0,no
+A10992,C5116,P1064,Beauty,Nivea,17.0,0.0,2,01/16/2025,17,0.05,West,Organic,2.0,2,No,Central DC,4.0,no
+A10993,C5111,P1073,Sports,Wilson,149.0,11.0,2,Mar 27 2025,29,0.43,West,Email,9.0,5,Yes,East DC,3.0,yes
+A10994,C5259,P1030,Electronics,Apple,171.0,0.06,1,2025-03-28,12,0.12,South,Organic,2.0,2,No,Central DC,,no
+A10995,C5040,P1033,Home,HomeBasics,259.69,0.23,1,2025-01-18,8,0.33,South,Paid Search,2.0,2,Yes,East DC,3.0,no
+A10996,C5136,P1080,Sports,Adidas,78.61,0.19,1,2025-02-14,4,0.06,South,Email,7.0,4,Yes,East DC,4.0,no
+A10997,C5032,P1008,CLOTHING,Levi's,140.0,0.11,2,Mar 15 2025,46,0.1,South, Social ,3.0,4,No,Central DC,5.0,no
+A10998,C5420,P1057,Beauty,Sephora,34.14,7.0,1,2025-09-23,1,0.16,West,Organic,5.0,4,No,West DC,4.0,no
+A10999,C5373,P1015,Sports,Adidas,43.31,13.0,1,2025-05-11,38,0.16,South,Referral,4.0,3,Yes,East DC,,yes
+A11000,C5509,P1014,Sports,NIKE,44.27,0.0,1,09/16/2025,2,0.12,Northeast,Social,3.0,4,No,Central DC,5.0,no
+A11001,C5040,P1066,Sports,Puma,25.24,16.0,2,06/21/2025,8,0.33,South,paid search,4.0,5,yes,Central DC,4.0,no
+A11002,C5025,P1009,Clothing,levi's,87.0,0.0,1,2025-01-20,46,0.09,Midwest,paid search,5.0,3,Yes,East DC,4.0,no
+A11003,C5029,P1031,Electronics,Apple,84.42,0.0,1,Mar 28 2025,24,0.25,South,Organic,8.0,3,Yes,East DC,4.0,no
+A11004,C5399,P1013,Clothing,LEVI'S,122.55,0.19,2,2025-04-22,25,0.32,Midwest,Referral,3.0,2,Yes,West DC,,yes
+A11005,C5097,P1055,Beauty,L'Oreal,28.0,0.11,1,2025-03-25,33,0.17,South,Social,,4,Yes,East DC,5.0,no
+A11006,C5180,P1018,Electronics,JBL,805.47,3.0,3,2025-01-11,13,0.05,Northeast,Social,3.0,5,No,Central DC,5.0,no
+A11007,C5162,P1063,Beauty,Sephora,43.49,0.0,1,01/25/2025,23,0.22,Northeast,Organic,5.0,4,Y,Central DC,4.0,no
+A11008,C5257,P1040,Home,KitchenAid,24.55,8.0,1,2025-09-02,30,0.18,Midwest,Social,7.0,5,Yes,Central DC,5.0,no
+A11009,C5455,P1073,Sports,Wilson,169.0,0.15,1,2025-08-25,42,0.05,South,Email,4.0,3,Yes,East DC,3.0,yes
+A11010,C5171,P1051,Beauty,L'Oreal,88.0,0.0,1,2025-05-23,38,0.16,northEast,Social,1.0,2,No,Central DC,5.0,no
+A11011,C5298,P1034,Home,Ikea,110.68,0.11,1,01/13/2025,34,0.09,West,Social,,3,no,East DC,4.0,no
+A11012,C5276,P1057,Beauty,Sephora,38.76,12.0,1,Aug 29 2025,0,0.09,West,Organic,4.0,3,Yes,West DC,4.0,no
+A11013,C5356,P1014,Sports,NIKE,46.0,3.0,2,2025-06-23,32,0.17,South,Social,6.0,3,Yes,Central DC,3.0,no
+A11014,C5216,P1004, Clothing ,H&M,98.0,7.0,1,03/11/2025,4,,midwest,Paid Search,2.0,2,yes,Central DC,3.0,no
+A11015,C5379,P1023,Electronics,Samsung,459.93,7.0,2,2025-09-06,8,0.31,South,Paid Search,2.0,2,No,East DC,4.0,no
+A11016,C5213,P1031,Electronics,Apple,71.34,14.0,2,2025-03-28,40,0.27,South,Paid Search,5.0,5,No,Central DC,4.0,no
+A11017,C5183,P1013,Clothing,LEVI'S,138.01,14.0,1,Apr 16 2025,29,0.25,Midwest,Organic,6.0,5,Yes,West DC,4.0,no
+A11018,C5402,P1074,Sports,Nike,169.49,0.0,1,Jun 02 2025,4,,Northeast,Social,1.0,2,Yes,Central DC,,no
+A11019,C5074,P1032,Electronics,Anker,1192.0,17.0,1,2025-01-15,17,0.42,South,PaidSearch,0.0,2,N,West DC,5.0,no
+A11020,C5134,P1063,Beauty,Sephora,48.74,14.0,2,09/27/2025,15,0.2,Midwest,Paid Search,2.0,5,No,Central DC,,no
+A11021,C5070,P1062,Beauty,Maybelline,35.92,7.0,2,2025-05-28,16,0.22,Midwest,Social,3.0,2,Yes,West DC,5.0,no
+A11022,C5067,P1049,Beauty,Maybelline,83.97,0.0,1,2025-07-28,1,,South,Referral,6.0,4,Y,East DC,2.0,yes
+A11023,C5186,P1041,Home,Dyson,279.0,8.0,1,04/16/2025,28,0.25, South ,Organic,3.0,4,No,Central DC,3.0,no
+A11024,C5475,P1079,Sports,Under Armour,139.0,0.0,1,Sep 20 2025,58,0.03,Midwest,Social,10.0,5,Yes,East DC,4.0,no
+A11025,C5538,P1075,Sports,Nike,31.1,0.0,1,Aug 02 2025,13,0.29,Northeast,Paid Search,6.0,5,yes,Central DC,4.0,no
+A11026,C5376,P1030,Electronics,Apple,180.36,0.17,1,Apr 18 2025,6,0.1,Northeast,Email,5.0,5,No,East DC,4.0,no
+A11027,C5187,P1048,Home,Cuisinart,330.89,0.0,1,08/10/2025,52,0.14,South,Organic,3.0,4,Yes,East DC,5.0,no
+A11028,C5397,P1042,Home,Cuisinart,100.0,3.0,1,2025-01-07,46,0.19,South,Organic,5.0,3,Yes,East DC,5.0,no
+A11029,C5269,P1069,Sports,Adidas,55.81,0.0,2,2025-04-01,15,0.27,South,Organic,5.0,5,No,Central DC,3.0,no
+A11030,C5481,P1052,Beauty,L'Oreal,59.86,8.0,1,2025-05-24,1,,Midwest,Email,1.0,2,No,Central DC,3.0,no
+A11031,C5110,P1035,Home,HomeBasics,42.0,3.0,2,03/07/2025,47,0.22,Northeast,Organic,3.0,2,Yes,Central DC,4.0,no
+A11032,C5460,P1069,Sports,Adidas,51.13,3.0,2,2025-04-18,1,,South,Social,5.0,5,No,West DC,4.0,no
+A11033,C5240,P1049,Beauty,Maybelline,87.67,20.0,1,2025-06-28,3,0.26,Northeast,Email,2.0,4,No,East DC,4.0,no
+A11034,C5395,P1017,Electronics,Anker,982.0,0.12,2,Sep 10 2025,54,0.04,West,Social,2.0,2,N,West DC,5.0,no
+A11035,C5072,P1020,Electronics,JBL,144.0,0.0,1,2025-08-19,41,0.4,west,Social,0.0,3,No,Central DC,,no
+A11036,C5125,P1015,Sports,Adidas,40.01,15.0,3,Jul 12 2025,3,,West,Referral,7.0,5,Yes,East DC,3.0,no
+A11037,C5399,P1067,Sports,Puma,194.46,18.0,1,2025-02-17,25,0.32,Midwest,Referral,5.0,4,yes,West DC,4.0,yes
+A11038,C5001,P1009,Clothing,levi's,88.74,13.0,1,07/22/2025,6,,South,Organic,3.0,2,Yes,East DC,3.0,yes
+A11039,C5134,P1003,clothing,H&M,109.0,0.13,1,06/10/2025,15,0.2,Midwest,Paid Search,4.0,3,Yes,East DC,4.0,no
+A11040,C5254,P1001,clothing,Levi's,67.98,21.0,3,2025-05-15,37,0.28,West,Social,1.0,2,No,Central DC,3.0,no
+A11041,C5290,P1032,Electronics,Anker,1242.46,9.0,1,09/16/2025,19,0.14,South,Paid Search,5.0,3,Yes,Central DC,5.0,no
+A11042,C5249,P1074,Sports,Nike,176.13,2.0,1,06/15/2025,2,,South,referral ,2.0,3,No,East DC,4.0,no
+A11043,C5538,P1069,Sports,Adidas,56.43,11.0,1,2025-01-03,13,0.29,Northeast,Paid Search,2.0,2,No,East DC,5.0,no
+A11044,C5210,P1007,CLOTHING,Levi's,25.0,0.0,1,Mar 29 2025,28,0.19,west,Referral,1.0,3,N,West DC,4.0,no
+A11045,C5360,P1073,Sports,Wilson,160.36,0.15,1,2025-01-24,16,0.51,West,Email,4.0,5,No,Central DC,4.0,no
+A11046,C5258,P1033,Home,HomeBasics,276.24,15.0,1,2025-08-22,30,0.23,Midwest,Referral,8.0,5,Yes,Central DC,4.0,no
+A11047,C5375,P1035,Home,HomeBasics,41.85,11.0,1,2025-08-11,24,0.16,south ,Email,4.0,5,no,Central DC,4.0,yes
+A11048,C5530,P1060,Beauty,Sephora,,0.0,1,Mar 03 2025,5,,West,Organic,2.0,2,No,East DC,5.0,no
+A11049,C5129,P1042,Home,Cuisinart,96.4,0.04,1,2025-05-01,24,0.28,South,Referral,7.0,5,Yes,West DC,4.0,no
+A11050,C5330,P1072,Sports,Puma,167.57,0.17,2,2025-07-09,44,0.04,South,Email,2.0,3,No,Central DC,4.0,no
+A11051,C5225,P1019,Electronics,Apple,491.0,0.13,1,2025-06-01,15,0.17,West,Email,5.0,2,Yes,West DC,3.0,no
+A11052,C5056,P1062,Beauty,Maybelline,30.0,0.0,1,2025-03-08,17,0.1,South,Organic,7.0,5,Yes,Central DC,4.0,yes
+A11053,C5394,P1012,Clothing, H&M ,138.85,13.0,1,2025-06-26,8,0.23,South,Social,2.0,3,No,East DC,4.0,no
+A11054,C5584,P1017,Electronics,Anker,919.0,0.0,2,07/26/2025,14,0.09,Northeast,Referral,5.0,2,Yes,East DC,4.0,no
+A11055,C5194,P1071,Sports,Adidas,190.7,0.12,2,2025-09-27,2,,Midwest, Social ,,4,Y,Central DC,4.0,no
+A11056,C5061,P1036,Home,HomeBasics,221.41,13.0,1,Feb 07 2025,3,0.37,Midwest,Social,7.0,5,Yes,West DC,3.0,yes
+A11057,C5568,P1063,Beauty,Sephora,59.0,0.13,1,03/26/2025,38,0.12,Northeast,Email,3.0,3,N,Central DC,3.0,yes
+A11058,C5510,P1053,Beauty,Dove,90.0,11.0,1,06/29/2025,38,0.11,West,Email,6.0,3,Yes,East DC,4.0,no
+A11059,C5133,P1071,Sports,Adidas,193.36,0.0,1,Aug 25 2025,13,0.26, West ,Organic,6.0,4,Yes,East DC,4.0,no
+A11060,C5605,P1005, Sports ,Nike,37.57,0.0,2,Jan 03 2025,29,0.32,West,Referral,,5,No,West DC,3.0,yes
+A11061,C5568,P1073,Sports,Wilson,195.07,0.18,1,2025-07-09,38,0.12,Northeast,Email,7.0,2,yes,West DC,3.0,yes
+A11062,C5184,P1067,Sports,Puma,180.0,0.0,1,Feb 10 2025,43,0.07,Northeast,Paid Search,3.0,2,Yes,East DC,4.0,no
+A11063,C5473,P1054,Beauty,L'Oreal,16.0,0.03,1,2025-05-07,37,0.12,West,Referral,6.0,5,Yes,West DC,3.0,yes
+A11064,C5518,P1001,clothing,Levi's,66.0,0.18,1,2025-08-12,4,,South,Organic,6.0,5,No,Central DC,2.0,yes
+A11065,C5278,P1054,Beauty,L'Oreal,17.34,0.0,1,03/15/2025,5,,West,Paid Search,4.0,2,Yes,East DC,,no
+A11066,C5227,P1052,Beauty,L'Oreal,62.86,0.14,1,04/05/2025,25,0.3,South,Organic,1.0,3,No,Central DC,5.0,no
+A11067,C5107,P1006, Sports ,Adidas,39.0,24.0,1,Feb 20 2025,42,0.57,Northeast,Social,3.0,5,No,Central DC,4.0,no
+A11068,C5143,P1035,Home,HomeBasics,,7.0,1,Apr 09 2025,45,0.46, Northeast ,Paid Search,3.0,2,no,Central DC,3.0,yes
+A11069,C5241,P1074,Sports,Nike,169.23,4.0,1,08/07/2025,42,0.04,Midwest,Organic,4.0,3,Yes,East DC,5.0,no
+A11070,C5332,P1069,Sports,Adidas,52.0,0.0,2,2025-03-25,39,0.19,South,Organic,7.0,4,Yes,West DC,3.0,yes
+A11071,C5192,P1041,Home,Dyson,295.24,0.07,1,2025-03-20,5,,Midwest,Organic,4.0,5,No,Central DC,4.0,no
+A11072,C5389,P1067,Sports,Puma,232.79,9.0,1,Apr 04 2025,32,0.28,Midwest,Social,5.0,5,No,West DC,,no
+A11073,C5019,P1053,Beauty,Dove,94.6,14.0,1,2025-06-10,5,,Northeast,Social,6.0,3,Y,East DC,3.0,yes
+A11074,C5255,P1059,Beauty,Sephora,30.54,0.08,1,Jul 18 2025,22,0.25,Midwest,Email,3.0,3,Yes,Central DC,4.0,no
+A11075,C5543,P1052,Beauty,L'Oreal,53.0,24.0,1,04/15/2025,2,,Northeast,Email,2.0,2,N,Central DC,4.0,no
+A11076,C5404,P1020,Electronics,JBL,146.0,0.02,1,Aug 07 2025,12,0.19,South,Paid Search,6.0,4,Yes,East DC,,no
+A11077,C5277,P1005, Sports ,Nike,40.0,0.08,1,Jul 09 2025,13,0.15,South,Email,2.0,2,No,West DC,3.0,no
+A11078,C5419,P1070,Sports,Puma,13.49,10.0,1,09/19/2025,42,0.04,Northeast,Email,5.0,2,Yes,West DC,3.0,yes
+A11079,C5561,P1001,clothing,Levi's,65.53,0.0,2,03/15/2025,23,0.19,South,Referral,4.0,2,Yes,West DC,4.0,no
+A11080,C5460,P1041,Home,Dyson,320.46,0.0,2,Feb 17 2025,1,,South,Social,20.0,2,yes,Central DC,3.0,no
+A11081,C5317,P1035,Home,HomeBasics,46.0,0.0,1,2025-02-08,4,0.07,West,Paid Search,3.0,4,no,Central DC,3.0,yes
+A11082,C5581,P1052,Beauty,L'Oreal,63.52,10.0,1,May 05 2025,3,0.08,South,Paid Search,5.0,3,Yes,East DC,5.0,no
+A11083,C5057,P1005, Sports ,Nike,38.13,0.24,1,08/03/2025,3,,West,Organic,4.0,5,Yes,Central DC,4.0,yes
+A11084,C5267,P1024,Electronics,Samsung,783.64,0.0,3,2025-08-20,29,0.18,South,Social,4.0,3,No,Central DC,4.0,no
+A11085,C5242,P1062,Beauty,Maybelline,34.03,0.0,1,01/16/2025,7,0.24,Midwest,Social,6.0,3,yes,East DC,,no
+A11086,C5297,P1001,clothing,Levi's,64.74,0.0,2,2025-04-18,25,0.21,South,Social,3.0,3,Yes,East DC,3.0,yes
+A11087,C5189,P1050,Beauty,Nivea,86.71,0.04,1,2025-05-11,38,0.04,Midwest,Social,0.0,3,No,West DC,,no
+A11088,C5605,P1005, Sports ,Nike,41.0,0.16,2,2025-07-31,29,0.32,West,Referral,8.0,5,Yes,West DC,4.0,no
+A11089,C5087,P1025,Electronics,Samsung,181.0,5.0,1,May 03 2025,38,0.07,South,organic,1.0,2,N,Central DC,5.0,no
+A11090,C5456,P1015,Sports,Adidas,46.41,1.0,2,02/24/2025,15,0.14,South,Social,2.0,3,No,West DC,4.0,no
+A11091,C5578,P1026,Electronics,JBL,462.26,0.12,1,2025-09-03,41,0.09,South,Social,3.0,2,Yes,Central DC,5.0,no
+A11092,C5568,P1055,Beauty,L'Oreal,22.84,0.2,2,07/23/2025,38,0.12,Northeast,Email,3.0,3,No,West DC,3.0,no
+A11093,C5112,P1069,Sports,Adidas,59.0,7.0,1,06/07/2025,16,0.44,South,Organic,3.0,2,Yes,East DC,4.0,no
+A11094,C5249,P1053,Beauty,Dove,89.0,14.0,1,Sep 08 2025,2,,South,Referral,3.0,2,Yes,West DC,4.0,no
+A11095,C5133,P1018,Electronics,JBL,646.41,0.0,2,2025-08-07,13,0.26,west,Organic,2.0,2,No,East DC,5.0,no
+A11096,C5208,P1030,Electronics,Apple,178.88,21.0,1,2025-03-25,2,0.12,Northeast,Social,6.0,5,Yes,East DC,,yes
+A11097,C5183,P1059,Beauty,Sephora,30.49,4.0,1,08/11/2025,29,0.25,Midwest,Organic,4.0,2,Yes,Central DC,4.0,no
+A11098,C5020,P1072,Sports,Puma,146.12,0.0,1,Jan 11 2025,7,0.02, Northeast ,Social,6.0,4,Y,Central DC,3.0,no
+A11099,C5539,P1034,Home,Ikea,123.0,0.06,1,2025-07-05,24,0.16,South,Paid Search,4.0,2,Yes,West DC,4.0,no
+A11100,C5369,P1015,Sports,Adidas,42.11,24.0,1,Apr 05 2025,26,0.33,Northeast,Organic,1.0,2,no,West DC,4.0,no
+A11101,C5041,P1075,Sports,Nike,22.49,0.14,1,2025-04-06,51,0.03,Northeast,Social,5.0,5,No,Central DC,3.0,yes
+A11102,C5197,P1008,CLOTHING,Levi's,129.47,0.32,1,06/08/2025,24,0.2,West,Email,22.0,3,Yes,East DC,3.0,yes
+A11103,C5509,P1063,Beauty,Sephora,52.7,23.0,1,Apr 25 2025,2,0.12,Northeast,Social,6.0,3,Yes,Central DC,,yes
+A11104,C5003,P1004, Clothing ,H&M,89.6,0.23,1,May 22 2025,29,0.22,West,social,8.0,5,Yes,East DC,4.0,no
+A11105,C5436,P1027,Electronics,Anker,564.0,0.0,1,2025-01-21,50,0.28,Midwest,Organic,5.0,5,No,East DC,4.0,no
+A11106,C5408,P1073,Sports,Wilson,175.32,0.2,1,2025-02-05,41,0.21,South,Organic,2.0,2,No,West DC,5.0,no
+A11107,C5246,P1073,Sports,Wilson,153.94,7.0,1,2025-04-06,27,0.1,midwest, Organic ,2.0,2,No,West DC,5.0,no
+A11108,C5397,P1043,Home,HomeBasics,229.26,0.0,1,Jun 18 2025,46,0.19,South,Organic,5.0,5,No,East DC,4.0,no
+A11109,C5329,P1042,Home,Cuisinart,88.36,0.07,3,06/09/2025,47,0.31,South,Paid Search,5.0,4,yes,West DC,4.0,no
+A11110,C5492,P1057,Beauty,Sephora,37.0,13.0,1,08/27/2025,25,0.23,South,Paid Search,2.0,2,No,Central DC,3.0,no
+A11111,C5308,P1034,Home,Ikea,122.09,17.0,1,07/08/2025,1,,West,Social,1.0,2,No,Central DC,,yes
+A11112,C5043,P1049,Beauty,Maybelline,66.0,9.0,1,Sep 11 2025,34,0.24,South,Social,4.0,2,Yes,Central DC,4.0,no
+A11113,C5524,P1035,Home,HomeBasics,47.59,0.0,1,Feb 17 2025,28,0.55,West,Referral,5.0,2,Y,East DC,4.0,no
+A11114,C5399,P1071,Sports,Adidas,171.5,0.0,2,06/04/2025,25,0.32,Midwest,Referral,5.0,3,Yes,East DC,5.0,no
+A11115,C5110,P1015,Sports,Adidas,45.0,14.0,1,Feb 03 2025,47,0.22,Northeast,organic,6.0,2,Yes,West DC,5.0,no
+A11116,C5228,P1073,Sports,Wilson,160.0,0.0,1,2025-01-16,22,0.13,South,Paid Search,6.0,5,Yes,Central DC,,no
+A11117,C5075,P1008,CLOTHING,Levi's,130.0,0.14,1,08/07/2025,22,0.08,Midwest,Email,2.0,2,N,Central DC,,no
+A11118,C5571,P1028,Electronics,Samsung,64.0,4.0,1,Jul 23 2025,1,,South,Referral,4.0,2,Y,West DC,,yes
+A11119,C5025,P1061,Beauty,Sephora,38.0,0.0,1,Jul 21 2025,46,0.09,Midwest,Paid Search,2.0,2,No,Central DC,4.0,no
+A11120,C5322,P1075,Sports,Nike,28.35,23.0,1,03/26/2025,40,0.13,Midwest,Social,3.0,2,Yes,Central DC,,no
+A11121,C5235,P1027,Electronics,Anker,564.46,0.03,1,2025-06-23,45,0.19,West,Referral,8.0,4,yes,West DC,4.0,no
+A11122,C5335,P1052,Beauty,L'Oreal,59.0,18.0,2,2025-08-14,16,0.28,South,Paid Search,7.0,5,Yes,West DC,4.0,no
+A11123,C5360,P1001,clothing,Levi's,69.87,9.0,1,01/12/2025,16,0.51,West,Email,9.0,4,Yes,East DC,4.0,no
+A11124,C5052,P1001,clothing,Levi's,66.72,18.0,1,2025-01-22,3,,northEast,Paid Search,6.0,5,Yes,West DC,,yes
+A11125,C5166,P1054,Beauty,L'Oreal,14.0,0.04,1,2025-08-01,12,0.34,West,organic,4.0,4,no,Central DC,5.0,no
+A11126,C5376,P1047,Home,KitchenAid,80.32,0.0,1,05/04/2025,6,0.1,Northeast,Email,3.0,4,No,East DC,,no
+A11127,C5262,P1049,Beauty,Maybelline,74.12,0.3,1,Jun 20 2025,5,,West,Paid Search,3.0,2,Yes,West DC,3.0,no
+A11128,C5027,P1071,Sports,Adidas,175.57,0.0,1,2025-09-08,12,0.29,West,Referral,22.0,5,Yes,West DC,,yes
+A11129,C5216,P1029,Electronics,JBL,577.44,28.0,1,01/31/2025,4,,Midwest,Paid Search,4.0,4,no,East DC,,no
+A11130,C5293,P1067,Sports,Puma,189.33,9.0,1,05/25/2025,25,0.11,Northeast,Referral,1.0,3,No,West DC,5.0,no
+A11131,C5110,P1044,Home,Ikea,99.95,0.0,2,2025-05-31,47,0.22,Northeast,Organic,6.0,5,yes,West DC,3.0,no
+A11132,C5428,P1044,Home,Ikea,108.0,0.17,1,03/15/2025,28,0.59,West,Paid Search,0.0,2,No,West DC,,no
+A11133,C5049,P1015,Sports,Adidas,42.0,20.0,2,2025-09-25,42,0.38,Northeast,Paid Search,3.0,3,No,East DC,3.0,yes
+A11134,C5030,P1007,CLOTHING,Levi's,20.95,0.16,2,05/26/2025,29,0.22, West ,Social,6.0,5,Yes,West DC,4.0,no
+A11135,C5573,P1061,Beauty,Sephora,41.0,0.0,1,Jan 21 2025,7,0.11,Midwest,Organic,5.0,5,No,East DC,3.0,no
+A11136,C5031,P1027,Electronics,Anker,530.0,14.0,1,2025-01-04,0,0.19,Midwest,Social,8.0,5,Yes,Central DC,,yes
+A11137,C5328,P1079,Sports,Under Armour,164.0,0.0,1,2025-08-18,21,0.07,West,Organic,0.0,2,No,Central DC,,no
+A11138,C5498,P1050,Beauty,Nivea,104.94,0.0,2,2025-07-25,31,0.34,Midwest,Social,2.0,3,No,West DC,2.0,yes
+A11139,C5202,P1009,Clothing,levi's,101.97,27.0,2,Jun 29 2025,29,0.14,West,Social,3.0,2,Yes,Central DC,5.0,no
+A11140,C5368,P1076,Sports,Puma,96.39,8.0,1,05/27/2025,28,0.27,west,Paid Search,3.0,2,Yes,Central DC,3.0,no
+A11141,C5619,P1038,Home,Cuisinart,56.8,0.24,2,Feb 15 2025,10,0.45,West,Email,7.0,4,Yes,East DC,2.0,yes
+A11142,C5047,P1052,Beauty,L'Oreal,53.27,21.0,2,2025-02-25,30,0.22,South,Paid Search,3.0,2,Yes,East DC,5.0,no
+A11143,C5059,P1005, Sports ,Nike,38.3,12.0,1,04/12/2025,21,0.27,Northeast,Paid Search,1.0,2,No,East DC,,yes
+A11144,C5556,P1015,Sports,Adidas,41.87,0.16,1,Jan 21 2025,4,,West,Organic,3.0,5,No,Central DC,4.0,yes
+A11145,C5108,P1007,CLOTHING,Levi's,25.26,7.0,1,Apr 21 2025,39,0.43,West,Organic,5.0,4,Yes,Central DC,4.0,no
+A11146,C5177,P1001,clothing,Levi's,61.04,0.22,1,Sep 17 2025,3,,Midwest,Referral,3.0,2,Y,Central DC,5.0,no
+A11147,C5131,P1030,Electronics,Apple,160.0,10.0,2,Jul 13 2025,66,0.07,Northeast,Organic,5.0,3,Yes,West DC,,no
+A11148,C5441,P1057,Beauty,Sephora,34.47,8.0,1,2025-02-03,1,,West,Email,4.0,4,No,West DC,5.0,no
+A11149,C5019,P1024,Electronics,Samsung,662.44,8.0,1,2025-03-08,5,,Northeast,Social,5.0,5,N,Central DC,5.0,no
+A11150,C5116,P1020,Electronics,JBL,161.22,0.0,1,01/04/2025,17,0.05,West,Organic,5.0,4,Yes,East DC,4.0,no
+A11151,C5269,P1021,Electronics,Sony,301.73,0.0,1,May 26 2025,15,0.27,South,Organic,3.0,3,No,East DC,,no
+A11152,C5107,P1020,Electronics,JBL,150.22,4.0,1,May 09 2025,42,0.57,Northeast,Social,1.0,2,No,Central DC,3.0,no
+A11153,C5256,P1038,Home,Cuisinart,47.75,0.02,1,2025-05-26,24,0.33,south ,Social,3.0,3,No,East DC,4.0,no
+A11154,C5033,P1004, Clothing ,H&M,101.0,15.0,1,05/09/2025,14,0.11,South,Social,3.0,2,Yes,West DC,5.0,no
+A11155,C5271,P1038,Home,Cuisinart,57.14,20.0,3,Mar 01 2025,20,0.19,West,Email,7.0,4,yes,East DC,5.0,no
+A11156,C5551,P1036,Home,HomeBasics,225.0,2.0,1,Aug 21 2025,37,0.18,South,Social,6.0,5,Yes,West DC,5.0,no
+A11157,C5474,P1021,Electronics,Sony,262.79,20.0,1,Aug 29 2025,19,0.1,South,Email,6.0,2,Yes,West DC,5.0,no
+A11158,C5444,P1050,Beauty,Nivea,94.0,0.2,3,05/15/2025,40,0.16,Midwest,Paid Search,5.0,3,Yes,West DC,5.0,no
+A11159,C5250,P1019,Electronics,Apple,580.42,8.0,2,Feb 19 2025,23,0.36,Midwest,Paid Search,6.0,4,Yes,West DC,4.0,no
+A11160,C5605,P1054,Beauty,L'Oreal,17.06,0.01,1,01/02/2025,29,0.32,West,Referral,2.0,3,No,West DC,5.0,no
+A11161,C5168,P1024,Electronics,Samsung,725.0,0.0,1,2025-02-18,27,0.05,South,Social,2.0,5,No,Central DC,,no
+A11162,C5544,P1061,Beauty,Sephora,41.06,11.0,1,05/11/2025,30,0.2,West,Referral,4.0,4,No,Central DC,5.0,no
+A11163,C5238,P1024,Electronics,Samsung,625.0,0.13,1,2025-04-09,18,0.13,South,Paid Search,5.0,2,Yes,West DC,4.0,no
+A11164,C5355,P1066,Sports,Puma,25.08,0.0,2,2025-06-01,8,0.16,midwest,Organic,3.0,3,No,Central DC,,no
+A11165,C5140,P1023,Electronics,Samsung,418.64,14.0,2,2025-04-17,40,0.2,West,Referral,2.0,5,N,Central DC,5.0,no
+A11166,C5103,P1013,Clothing,LEVI'S,131.0,5.0,1,Sep 07 2025,0,0.08,West,Organic,3.0,3,No,Central DC,3.0,no
+A11167,C5599,P1048,Home,Cuisinart,297.0,11.0,2,Jan 07 2025,11,0.24,Northeast,Paid Search,3.0,3,No,Central DC,4.0,no
+A11168,C5563,P1058,Beauty,L'Oreal,45.0,7.0,1,04/29/2025,5,0.16,South,Organic,5.0,2,Yes,East DC,4.0,no
+A11169,C5115,P1024,Electronics,Samsung,827.69,2.0,2,2025-02-13,24,0.3,Midwest,Social,2.0,3,no,West DC,5.0,no
+A11170,C5550,P1062,Beauty,Maybelline,38.0,0.1,1,03/27/2025,36,0.17,Midwest,Social,3.0,2,Yes,East DC,5.0,no
+A11171,C5177,P1003,clothing,H&M,107.0,12.0,1,2025-06-21,3,,Midwest,Referral,5.0,5,No,Central DC,2.0,yes
+A11172,C5125,P1070,Sports,Puma,13.64,3.0,1,2025-09-01,3,,West,Referral,5.0,3,Yes,West DC,3.0,no
+A11173,C5166,P1063,Beauty,Sephora,58.99,0.06,2,02/24/2025,12,0.34,West,organic,7.0,5,Yes,Central DC,4.0,no
+A11174,C5014,P1013,Clothing,LEVI'S,124.55,0.11,1,2025-08-30,44,0.31,South,Social,4.0,4,No,East DC,4.0,no
+A11175,C5162,P1052,Beauty,L'Oreal,55.01,0.11,1,2025-02-11,23,0.22,Northeast,Organic,6.0,5,Yes,Central DC,5.0,no
+A11176,C5396,P1018,Electronics,JBL,769.35,0.0,1,May 25 2025,1,,Northeast,Organic,5.0,4,Yes,Central DC,5.0,no
+A11177,C5413,P1050,Beauty,Nivea,90.09,13.0,2,2025-03-22,32,0.15,northEast,Referral,2.0,4,No,Central DC,,yes
+A11178,C5246,P1007,CLOTHING,Levi's,23.17,0.0,1,03/17/2025,27,0.1,Midwest,Organic,5.0,5,No,West DC,3.0,no
+A11179,C5527,P1050,Beauty,Nivea,84.85,10.0,1,Jul 04 2025,40,0.33,West,Organic,4.0,5,No,Central DC,4.0,no
+A11180,C5031,P1003,clothing,H&M,97.0,0.0,1,Aug 04 2025,0,0.19,Midwest,Social,2.0,3,no,East DC,5.0,no
+A11181,C5544,P1073,Sports,Wilson,167.0,0.14,1,May 04 2025,30,0.2,West,Referral,3.0,3,No,West DC,,no
+A11182,C5269,P1029,Electronics,JBL,586.48,0.0,1,2025-01-14,15,0.27,South,Organic,2.0,3,N,West DC,4.0,no
+A11183,C5136,P1048,Home,Cuisinart,304.26,0.25,1,Sep 16 2025,4,0.06,South,Email,5.0,3,Yes,West DC,3.0,yes
+A11184,C5384,P1078,Sports,Under Armour,178.36,0.17,1,2025-03-27,25,0.04,South,Social,3.0,3,No,Central DC,4.0,no
+A11185,C5113,P1061,Beauty,Sephora,41.82,1.0,1,Aug 01 2025,8,0.24,South,Referral,2.0,2,No,Central DC,,no
+A11186,C5253,P1004, Clothing ,H&M,,0.1,1,05/26/2025,18,0.17,Midwest,paid search,,2,Yes,West DC,,no
+A11187,C5554,P1041,Home,Dyson,287.46,0.18,1,2025-09-08,44,0.18,West,Email,4.0,3,Y,West DC,5.0,no
+A11188,C5041,P1050,Beauty,Nivea,104.0,5.0,2,2025-07-12,51,0.03,Northeast,Social,3.0,3,No,East DC,3.0,no
+A11189,C5477,P1077,Sports,Puma,33.51,0.0,2,2025-08-18,19,0.22,West,organic,4.0,2,Yes,West DC,4.0,no
+A11190,C5168,P1041,Home,Dyson,250.49,11.0,2,Jun 07 2025,27,0.05,South,Social,1.0,2,No,Central DC,4.0,no
+A11191,C5066,P1077,Sports,Puma,37.22,6.0,2,Jan 28 2025,34,0.16,northEast,Paid Search,7.0,4,Yes,West DC,3.0,yes
+A11192,C5002,P1068,Sports,Under Armour,179.26,17.0,2,2025-01-02,6,,West,Referral,7.0,4,Yes,East DC,3.0,no
+A11193,C5361,P1018,Electronics,JBL,921.54,0.09,2,03/05/2025,0,,Midwest,Organic,20.0,5,yes,Central DC,2.0,yes
+A11194,C5290,P1018,Electronics,JBL,774.01,4.0,1,09/02/2025,19,0.14,South,Paid Search,7.0,5,Y,East DC,4.0,no
+A11195,C5450,P1034,Home,Ikea,118.34,0.0,1,Feb 19 2025,37,0.24,Midwest,Referral,5.0,5,No,Central DC,5.0,no
+A11196,C5295,P1041,Home,Dyson,280.95,0.0,1,Feb 08 2025,25,0.51,South,Referral,2.0,2,No,West DC,4.0,no
+A11197,C5038,P1044,Home,Ikea,111.3,15.0,1,09/19/2025,5,0.1,Northeast,Paid Search,7.0,4,yes,West DC,3.0,no
+A11198,C5293,P1002,clothing,Levi's,154.34,0.11,1,Sep 26 2025,25,0.11,northEast,Referral,,5,No,Central DC,3.0,no
+A11199,C5066,P1059,Beauty,Sephora,32.34,0.15,1,2025-01-15,34,0.16,Northeast,Paid Search,7.0,5,Yes,East DC,4.0,no
+A11200,C5441,P1010,Sports,nike,103.0,0.2,1,2025-04-01,1,,West,Email,0.0,3,No,West DC,4.0,no
+A11201,C5414,P1062,Beauty,Maybelline,36.0,7.0,1,May 26 2025,14,0.03,South,Email,3.0,3,No,Central DC,4.0,yes
+A11202,C5334,P1015,Sports,Adidas,39.0,16.0,2,2025-06-09,30,0.09,West,Referral,3.0,4,No,Central DC,4.0,no
+A11203,C5207,P1018,Electronics,JBL,788.26,0.13,2,2025-08-14,6,0.11,Midwest,Organic,,5,No,West DC,3.0,yes
+A11204,C5260,P1034,Home,Ikea,110.59,4.0,1,03/06/2025,8,0.28,Northeast,paid search,3.0,4,Yes,East DC,4.0,no
+A11205,C5117,P1025,Electronics,Samsung,178.66,0.1,2,09/12/2025,19,0.23,Midwest,Social,3.0,4,No,Central DC,,no
+A11206,C5063,P1046,Home,Dyson,191.72,4.0,1,2025-09-02,56,0.09,West,Organic,6.0,3,Yes,Central DC,5.0,no
+A11207,C5519,P1009,Clothing,levi's,101.0,0.0,1,06/09/2025,42,0.15,Midwest,social,1.0,2,No,East DC,3.0,no
+A11208,C5066,P1034,Home,Ikea,98.23,0.2,2,04/01/2025,34,0.16,Northeast,Paid Search,5.0,2,yes,West DC,5.0,no
+A11209,C5301,P1021,Electronics,Sony,,0.06,1,04/10/2025,43,0.42,Midwest, Referral ,6.0,5,Yes,East DC,4.0,no
+A11210,C5403,P1064,Beauty,Nivea,17.57,4.0,1,2025-03-22,15,0.05,South,Email,5.0,5,Yes,East DC,,no
+A11211,C5402,P1021,Electronics,Sony,273.88,0.0,2,Jun 29 2025,4,,Northeast,Social,7.0,5,Yes,West DC,3.0,no
+A11212,C5048,P1001,clothing,Levi's,62.24,7.0,2,06/09/2025,6,,Northeast,Referral,7.0,3,Yes,West DC,2.0,yes
+A11213,C5316,P1028,Electronics,Samsung,63.0,0.2,1,Apr 29 2025,14,0.15,South,Email,0.0,2,No,East DC,,no
+A11214,C5466,P1007,CLOTHING,Levi's,27.0,16.0,1,09/08/2025,7,0.11,Midwest,Paid Search,6.0,5,Yes,Central DC,5.0,no
+A11215,C5130,P1048,Home,Cuisinart,315.73,0.11,1,06/18/2025,11,0.21,South,Paid Search,,4,Yes,East DC,5.0,no
+A11216,C5475,P1023,Electronics,Samsung,365.54,8.0,2,2025-01-10,58,0.03,Midwest, Social ,3.0,4,N,Central DC,4.0,no
+A11217,C5563,P1038,Home,Cuisinart,57.36,10.0,1,Jun 18 2025,5,0.16,South,Organic,2.0,2,No,East DC,4.0,no
+A11218,C5443,P1016,Clothing,Levi's,43.48,2.0,1,05/15/2025,7,0.06,Northeast,Referral,4.0,3,Y,West DC,4.0,no
+A11219,C5600,P1024,Electronics,Samsung,774.15,2.0,1,Jul 15 2025,31,0.48, West ,Organic,9.0,5,Yes,East DC,4.0,no
+A11220,C5509,P1063,Beauty,Sephora,55.42,0.04,1,Mar 11 2025,2,0.12,Northeast,Social,3.0,2,Yes,West DC,,no
+A11221,C5015,P1034,Home,Ikea,110.56,0.0,1,2025-01-28,53,0.14,South,Paid Search,1.0,2,N,East DC,,no
+A11222,C5560,P1037,Home,KitchenAid,149.15,24.0,1,Jun 06 2025,6,0.08,West,Social,7.0,3,Yes,East DC,,no
+A11223,C5279,P1027,Electronics,Anker,553.99,6.0,2,Jan 08 2025,23,0.07,South,Paid Search,3.0,3,No,East DC,5.0,no
+A11224,C5053,P1014,Sports,NIKE,49.0,0.21,4,01/09/2025,31,0.22,South,Email,7.0,4,No,East DC,3.0,yes
+A11225,C5130,P1075,Sports,Nike,27.51,0.07,1,03/29/2025,11,0.21,South,Paid Search,2.0,3,No,West DC,5.0,no
+A11226,C5111,P1072,Sports,Puma,151.71,0.14,2,2025-07-17,29,0.43,West,Email,25.0,4,Yes,Central DC,3.0,yes
+A11227,C5382,P1049,Beauty,Maybelline,76.81,0.0,1,Mar 04 2025,37,0.26,northEast,Email,4.0,5,No,Central DC,4.0,no
+A11228,C5463,P1073,Sports,Wilson,142.46,8.0,1,07/11/2025,16,0.25,Northeast,Social,4.0,3,Yes,Central DC,4.0,no
+A11229,C5251,P1052,Beauty,L'Oreal,56.0,9.0,1,2025-04-10,6,0.18,South,Social,5.0,5,No,West DC,4.0,no
+A11230,C5480,P1031,Electronics,Apple,87.0,14.0,1,2025-03-22,44,0.08,midwest,Paid Search,4.0,2,Yes,Central DC,3.0,no
+A11231,C5170,P1045,Home,Ikea,178.79,0.1,1,09/26/2025,44,0.16,South,Paid Search,3.0,4,No,East DC,3.0,no
+A11232,C5481,P1071,Sports,Adidas,168.03,0.22,1,09/14/2025,1,,Midwest,Email,7.0,5,yes,East DC,3.0,no
+A11233,C5043,P1042,Home,Cuisinart,87.63,17.0,1,May 05 2025,34,0.24,south ,Social,4.0,4,No,West DC,4.0,no
+A11234,C5087,P1053,Beauty,Dove,79.0,0.0,1,05/15/2025,38,0.07,South,Organic,3.0,2,No,East DC,,no
+A11235,C5525,P1004, Clothing ,H&M,95.0,4.0,2,2025-07-19,26,0.24,Midwest,Organic,5.0,5,No,East DC,,no
+A11236,C5544,P1051,Beauty,L'Oreal,77.4,0.0,1,03/30/2025,30,0.2,West,Referral,4.0,4,No,East DC,4.0,no
+A11237,C5411,P1001,clothing,Levi's,71.23,14.0,2,2025-05-22,16,0.12,South,referral ,2.0,2,no,East DC,3.0,yes
+A11238,C5450,P1034,Home,Ikea,120.23,7.0,2,02/22/2025,37,0.24,Midwest,Referral,3.0,2,Yes,East DC,4.0,no
+A11239,C5368,P1043,Home,HomeBasics,225.0,10.0,1,04/15/2025,28,0.27,West,Paid Search,2.0,4,No,East DC,3.0,no
+A11240,C5400,P1031,Electronics,Apple,81.38,0.0,1,2025-01-09,42,0.09,Midwest,PaidSearch,1.0,2,No,Central DC,4.0,no
+A11241,C5420,P1029,Electronics,JBL,505.7,5.0,2,Feb 15 2025,1,0.16,West,Organic,7.0,3,Yes,West DC,4.0,no
+A11242,C5049,P1065,Sports,Under Armour,203.07,0.1,1,05/25/2025,42,0.38,Northeast,Paid Search,4.0,4,N,East DC,4.0,no
+A11243,C5544,P1007,CLOTHING,Levi's,26.0,0.05,1,08/01/2025,30,0.2,West, Referral ,8.0,5,Yes,Central DC,3.0,yes
+A11244,C5507,P1041,Home,Dyson,293.34,0.0,2,2025-01-10,14,0.2,South,Organic,7.0,5,Yes,East DC,,no
+A11245,C5120,P1013,Clothing,LEVI'S,109.54,15.0,1,2025-09-03,31,0.06,south ,paid search,3.0,2,Yes,East DC,5.0,no
+A11246,C5038,P1053,Beauty,Dove,107.0,0.1,1,2025-08-31,5,0.1,Northeast,Paid Search,7.0,4,No,West DC,4.0,no
+A11247,C5556,P1006, Sports ,Adidas,32.26,8.0,1,2025-09-22,4,,West,Organic,2.0,3,No,Central DC,4.0,no
+A11248,C5458,P1078,Sports,Under Armour,201.0,14.0,1,Jul 27 2025,16,0.21,Northeast,Referral,2.0,4,No,East DC,5.0,no
+A11249,C5417,P1003,clothing,H&M,110.0,0.0,1,2025-08-09,37,0.1, Northeast ,Referral,4.0,3,Yes,West DC,3.0,no
+A11250,C5380,P1067,Sports,Puma,237.82,10.0,2,04/26/2025,1,,South,Organic,5.0,5,No,East DC,5.0,no
+A11251,C5561,P1069,Sports,Adidas,48.75,0.0,2,05/23/2025,23,0.19,South,Referral,3.0,5,No,Central DC,5.0,no
+A11252,C5509,P1010,Sports,nike,98.0,14.0,1,06/18/2025,2,0.12,Northeast,Social,5.0,5,No,Central DC,5.0,no
+A11253,C5103,P1040,Home,KitchenAid,23.47,0.03,1,09/26/2025,0,0.08,West,Organic,20.0,4,Yes,Central DC,,yes
+A11254,C5197,P1018,Electronics,JBL,766.46,7.0,2,2025-03-26,24,0.2,West,Email,4.0,3,Yes,Central DC,,yes
+A11255,C5601,P1042,Home,Cuisinart,88.31,0.15,1,06/09/2025,28,0.08,Midwest,Organic,2.0,2,No,East DC,4.0,no
+A11256,C5458,P1068,Sports,Under Armour,178.0,16.0,1,05/26/2025,16,0.21,Northeast,Referral,5.0,3,Yes,East DC,,yes
+A11257,C5233,P1026,Electronics,JBL,457.34,9.0,1,08/04/2025,20,0.46,Northeast,Social,3.0,2,Yes,West DC,5.0,no
+A11258,C5543,P1034,Home,Ikea,115.6,17.0,1,03/18/2025,2,,Northeast,Email,6.0,5,No,Central DC,4.0,no
+A11259,C5259,P1053,Beauty,Dove,84.63,0.0,1,2025-08-30,12,0.12,South,Organic,6.0,5,Yes,West DC,5.0,no
+A11260,C5602,P1010,Sports,nike,104.43,20.0,1,2025-04-07,62,0.08,South,Paid Search,5.0,3,Yes,West DC,,no
+A11261,C5462,P1077,Sports,Puma,35.0,0.16,1,2025-05-17,1,,South,Email,4.0,4,no,East DC,5.0,no
+A11262,C5334,P1011,Clothing, Levi's ,19.57,18.0,1,2025-04-23,30,0.09,West,Referral,1.0,3,No,Central DC,,yes
+A11263,C5542,P1067,Sports,Puma,234.78,0.0,1,2025-07-20,1,0.07,South,Organic,0.0,3,No,Central DC,5.0,no
+A11264,C5444,P1069,Sports,Adidas,45.81,4.0,1,2025-09-11,40,0.16,Midwest,PaidSearch,4.0,3,Yes,West DC,4.0,no
+A11265,C5516,P1038,Home,Cuisinart,53.0,0.02,1,2025-09-12,37,0.14,West,Paid Search,6.0,4,Yes,West DC,,no
+A11266,C5278,P1005, Sports ,Nike,42.16,0.31,1,Mar 01 2025,5,,West,Paid Search,4.0,3,yes,East DC,,yes
+A11267,C5467,P1007,CLOTHING,Levi's,27.19,12.0,2,May 29 2025,28,0.23,South,Paid Search,5.0,4,Yes,East DC,,yes
+A11268,C5472,P1050,Beauty,Nivea,82.14,5.0,2,01/30/2025,5,,Northeast,Email,3.0,3,No,West DC,4.0,yes
+A11269,C5577,P1024,Electronics,Samsung,760.07,0.0,1,2025-04-02,15,0.39,Northeast,Organic,6.0,5,Yes,West DC,3.0,no
+A11270,C5512,P1050,Beauty,Nivea,89.0,4.0,1,01/08/2025,6,0.16,West,Paid Search,10.0,5,Yes,East DC,,no
+A11271,C5449,P1009,Clothing,levi's,99.0,0.16,2,May 11 2025,45,0.39,Mid-West,Organic,0.0,2,No,Central DC,,no
+A11272,C5390,P1005, Sports ,Nike,33.73,0.16,1,Jun 15 2025,27,0.2,Northeast,Referral,5.0,5,N,Central DC,4.0,yes
+A11273,C5017,P1022,Electronics,Anker,341.0,2.0,1,Feb 06 2025,17,0.33,West,Referral,4.0,4,No,Central DC,4.0,no
+A11274,C5431,P1023,Electronics,Samsung,473.95,8.0,3,07/28/2025,0,,South,PaidSearch,4.0,5,No,East DC,5.0,no
+A11275,C5278,P1078,Sports,Under Armour,168.47,0.25,1,03/21/2025,5,,West,Paid Search,5.0,5,Y,Central DC,4.0,no
+A11276,C5038,P1024,Electronics,Samsung,646.91,19.0,1,Mar 16 2025,5,0.1,Northeast,PaidSearch,5.0,4,Y,West DC,3.0,no
+A11277,C5510,P1080,Sports,Adidas,,9.0,1,2025-06-28,38,0.11,West,Email,2.0,3,No,Central DC,3.0,no
+A11278,C5058,P1073,Sports,Wilson,150.35,0.16,2,01/19/2025,16,0.1,South,Paid Search,2.0,3,No,Central DC,4.0,no
+A11279,C5575,P1056,Beauty,Dove,13.0,17.0,1,2025-06-25,8,0.27,West,Paid Search,5.0,5,No,Central DC,4.0,no
+A11280,C5069,P1056,Beauty,Dove,12.0,0.11,2,2025-07-04,39,0.33,Midwest,Email,6.0,4,No,West DC,5.0,no
+A11281,C5055,P1052,Beauty,L'Oreal,61.0,12.0,1,2025-06-13,56,0.09,South,Email,6.0,5,yes,West DC,,no
+A11282,C5419,P1039,Home,Ikea,162.0,0.12,2,Jul 23 2025,42,0.04,Northeast, Email ,3.0,5,N,Central DC,5.0,no
+A11283,C5289,P1078,Sports,Under Armour,186.3,0.0,1,2025-05-31,37,0.09,Midwest,Paid Search,5.0,5,No,Central DC,,no
+A11284,C5511,P1078,Sports,Under Armour,174.37,0.2,1,2025-04-21,4,,Northeast,Paid Search,4.0,4,No,East DC,5.0,no
+A11285,C5358,P1003,clothing,H&M,104.0,15.0,1,2025-07-06,4,,South,Paid Search,2.0,4,No,Central DC,4.0,yes
+A11286,C5039,P1057,Beauty,Sephora,40.0,22.0,1,06/04/2025,38,0.22,South,Email,4.0,5,no,East DC,5.0,no
+A11287,C5165,P1066,Sports,Puma,28.53,0.18,1,2025-06-16,60,0.14,Northeast,Social,5.0,5,N,East DC,5.0,no
+A11288,C5391,P1004, Clothing ,H&M,,24.0,2,Mar 18 2025,24,0.48,West,Paid Search,3.0,4,No,Central DC,4.0,no
+A11289,C5531,P1062,Beauty,Maybelline,32.27,0.14,1,09/09/2025,24,0.14, West ,Organic,5.0,4,Y,Central DC,3.0,yes
+A11290,C5322,P1025,Electronics,Samsung,207.73,7.0,1,09/08/2025,40,0.13,Midwest,social,4.0,2,Yes,Central DC,5.0,no
+A11291,C5007,P1077,Sports,Puma,38.32,12.0,2,Jan 01 2025,9,0.18,Northeast,paid search,2.0,5,N,East DC,4.0,no
+A11292,C5244,P1014,Sports,NIKE,43.0,20.0,1,2025-04-25,46,0.11,South,Organic,3.0,2,yes,West DC,3.0,yes
+A11293,C5001,P1041,Home,Dyson,336.08,0.0,1,2025-04-09,6,,South,Organic,3.0,3,N,East DC,5.0,no
+A11294,C5167,P1026,Electronics,JBL,547.0,0.0,1,2025-01-18,24,0.12,Northeast,Paid Search,5.0,5,No,West DC,5.0,no
+A11295,C5495,P1013,Clothing,LEVI'S,116.61,0.0,1,02/17/2025,44,0.25,Northeast,Paid Search,3.0,2,Yes,West DC,,no
+A11296,C5018,P1011,Clothing, Levi's ,18.27,0.17,1,2025-04-26,22,0.18,West,Paid Search,3.0,3,No,West DC,5.0,no
+A11297,C5164,P1071,Sports,Adidas,178.49,0.21,3,2025-03-26,31,0.2,South,Email,3.0,4,No,West DC,5.0,no
+A11298,C5383,P1001,clothing,Levi's,64.13,14.0,1,Feb 24 2025,20,0.3,South,Organic,0.0,2,N,Central DC,,no
+A11299,C5304,P1056,Beauty,Dove,10.7,0.04,3,03/12/2025,5,,West,Organic,1.0,2,No,Central DC,5.0,no
+A11300,C5175,P1032,Electronics,Anker,1165.0,4.0,1,Sep 12 2025,42,0.16,Northeast,Paid Search,3.0,2,Y,Central DC,,yes
+A11301,C5223,P1053,Beauty,Dove,82.57,0.09,2,2025-07-05,30,0.3,Midwest,Organic,7.0,5,Yes,East DC,,no
+A11302,C5032,P1066,Sports,Puma,31.04,6.0,2,2025-06-17,46,0.1,South,Social,0.0,4,No,Central DC,4.0,no
+A11303,C5263,P1005, Sports ,Nike,34.0,0.2,1,Jan 03 2025,7,0.12,West,email,6.0,5,Yes,West DC,4.0,no
+A11304,C5214,P1040,Home,KitchenAid,27.73,7.0,1,Feb 21 2025,44,0.22,Northeast,Organic,7.0,4,yes,Central DC,3.0,no
+A11305,C5112,P1039,Home,Ikea,166.69,0.05,1,Jul 29 2025,16,0.44,South,Organic,3.0,3,No,East DC,4.0,no
+A11306,C5089,P1039,Home,Ikea,166.43,18.0,2,2025-03-21,46,0.24,Northeast,Organic,1.0,4,No,Central DC,4.0,yes
+A11307,C5051,P1045,Home,Ikea,174.36,0.16,1,Aug 01 2025,45,0.05, South ,Paid Search,3.0,4,N,Central DC,4.0,no
+A11308,C5343,P1061,Beauty,Sephora,38.3,0.0,1,2025-03-07,25,0.42,Midwest,Paid Search,4.0,4,No,Central DC,3.0,no
+A11309,C5423,P1076,Sports,Puma,83.53,0.15,1,Aug 23 2025,38,0.45,Northeast,Email,3.0,3,No,Central DC,,no
+A11310,C5242,P1025,Electronics,Samsung,194.74,11.0,2,Aug 20 2025,7,0.24,Midwest,Social,4.0,3,Yes,East DC,5.0,no
+A11311,C5359,P1019,Electronics,Apple,581.84,8.0,3,03/07/2025,7,0.3,South,social,2.0,4,No,Central DC,4.0,no
+A11312,C5133,P1009,Clothing,levi's,87.0,0.09,1,2025-06-06,13,0.26, West ,Organic,4.0,3,Yes,West DC,5.0,no
+A11313,C5559,P1022,Electronics,Anker,335.58,0.05,2,Sep 16 2025,25,0.28,Mid-West, Organic ,5.0,3,Yes,West DC,4.0,no
+A11314,C5162,P1045,Home,Ikea,170.0,6.0,2,04/17/2025,23,0.22,Northeast,Organic,4.0,5,no,Central DC,5.0,no
+A11315,C5297,P1057,Beauty,Sephora,34.44,2.0,2,01/19/2025,25,0.21,South,Social,5.0,3,Yes,East DC,4.0,no
+A11316,C5393,P1069,Sports,Adidas,51.99,23.0,1,May 11 2025,4,,South,Paid Search,3.0,4,N,Central DC,3.0,yes
+A11317,C5479,P1025,Electronics,Samsung,203.68,0.12,1,Aug 13 2025,16,0.14,West,Referral,5.0,4,Yes,East DC,4.0,no
+A11318,C5323,P1040,Home,KitchenAid,25.0,18.0,3,Apr 26 2025,24,0.05,South,Social,4.0,3,Yes,West DC,3.0,yes
+A11319,C5067,P1013,Clothing,LEVI'S,130.0,19.0,1,Jul 10 2025,1,,South,Referral,2.0,3,No,West DC,4.0,no
+A11320,C5448,P1075,Sports,Nike,24.36,10.0,1,May 15 2025,17,0.34,Northeast,Organic,6.0,5,Yes,West DC,4.0,no
+A11321,C5254,P1048,Home,Cuisinart,318.69,0.0,2,2025-05-16,37,0.28,West,Social,8.0,4,Yes,East DC,4.0,no
+A11322,C5579,P1004, Clothing ,H&M,91.56,0.15,2,02/13/2025,34,0.19, South ,Social,5.0,4,Yes,West DC,3.0,no
+A11323,C5510,P1048,Home,Cuisinart,287.0,0.0,1,Aug 10 2025,38,0.11,West,Email,5.0,4,yes,Central DC,5.0,no
+A11324,C5210,P1012,Clothing, H&M ,130.94,0.01,1,08/27/2025,28,0.19,West,Referral,9.0,5,N,East DC,2.0,yes
+A11325,C5476,P1022,Electronics,Anker,364.0,8.0,1,2025-05-19,22,0.07,South,Paid Search,4.0,5,No,Central DC,5.0,no
+A11326,C5103,P1017,Electronics,Anker,898.37,0.0,1,Apr 02 2025,0,0.08,West,Organic,6.0,4,Yes,East DC,3.0,no
+A11327,C5611,P1079,Sports,Under Armour,143.34,11.0,2,02/28/2025,37,0.11,south ,Email,3.0,3,No,West DC,4.0,no
+A11328,C5064,P1048,Home,Cuisinart,299.93,0.0,1,2025-04-08,29,0.2,Midwest,Social,5.0,3,Yes,East DC,,yes
+A11329,C5268,P1060,Beauty,Sephora,78.0,15.0,1,Mar 17 2025,0,,South,Social,8.0,4,Yes,West DC,4.0,no
+A11330,C5317,P1002,clothing,Levi's,120.88,10.0,1,07/26/2025,4,0.07,West,Paid Search,1.0,2,N,West DC,4.0,no
+A11331,C5215,P1013,Clothing,LEVI'S,103.84,0.15,1,2025-09-02,3,0.09,South,Social,3.0,3,No,East DC,3.0,yes
+A11332,C5442,P1063,Beauty,Sephora,51.58,21.0,2,Jan 13 2025,0,,Midwest,Paid Search,4.0,3,Yes,Central DC,,yes
+A11333,C5592,P1030,Electronics,Apple,177.33,0.0,1,Feb 12 2025,36,0.18,south ,Referral,4.0,2,Yes,Central DC,4.0,no
+A11334,C5468,P1063,Beauty,Sephora,52.38,0.0,1,Sep 19 2025,6,0.3,Northeast,Organic,3.0,5,No,East DC,4.0,no
+A11335,C5083,P1031,Electronics,Apple,80.11,11.0,1,2025-06-24,1,,South,Social,5.0,5,No,East DC,4.0,no
+A11336,C5180,P1036,Home,HomeBasics,214.67,7.0,1,07/21/2025,13,0.05,Northeast,social,0.0,2,No,East DC,5.0,no
+A11337,C5142,P1078,Sports,Under Armour,210.0,1.0,1,06/28/2025,9,0.1,Northeast,Organic,4.0,4,No,Central DC,4.0,no
+A11338,C5062,P1071,Sports,Adidas,188.64,0.14,2,2025-09-20,4,,South,Organic,2.0,2,No,East DC,4.0,no
+A11339,C5306,P1046,Home,Dyson,215.67,0.15,1,2025-07-14,32,0.21,Northeast,Organic,30.0,4,Yes,Central DC,,yes
+A11340,C5454,P1062,Beauty,Maybelline,38.99,0.05,1,04/08/2025,56,0.15,Midwest,Organic,5.0,2,yes,West DC,4.0,no
+A11341,C5191,P1029,Electronics,JBL,552.05,0.0,1,04/04/2025,3,,South,Organic,3.0,4,No,Central DC,,no
+A11342,C5370,P1034,Home,Ikea,130.38,7.0,1,2025-05-16,32,0.06,midwest,Organic,1.0,2,No,Central DC,4.0,no
+A11343,C5096,P1018,Electronics,JBL,776.7,0.0,1,05/12/2025,4,0.1,South,Social,2.0,3,No,Central DC,4.0,no
+A11344,C5044,P1008,CLOTHING,Levi's,126.0,0.12,2,08/20/2025,3,,Midwest,organic,5.0,2,Yes,West DC,,yes
+A11345,C5428,P1059,Beauty,Sephora,31.85,23.0,1,06/24/2025,28,0.59,West,Paid Search,5.0,3,Yes,West DC,4.0,no
+A11346,C5441,P1054,Beauty,L'Oreal,16.0,14.0,1,02/21/2025,1,,West,Email,11.0,5,Yes,East DC,3.0,yes
+A11347,C5615,P1014,Sports,NIKE,,0.22,2,03/18/2025,0,,Northeast,Organic,3.0,4,N,Central DC,,no
+A11348,C5371,P1037,Home,KitchenAid,159.27,0.0,2,2025-05-18,23,0.19, West ,Organic,8.0,5,Yes,Central DC,,no
+A11349,C5574,P1043,Home,HomeBasics,180.18,0.0,2,2025-06-20,38,0.4,Northeast,Paid Search,7.0,5,Yes,East DC,4.0,no
+A11350,C5503,P1068,Sports,Under Armour,171.61,12.0,1,Mar 10 2025,1,0.28,West,Social,4.0,2,Yes,East DC,4.0,no
+A11351,C5496,P1028,Electronics,Samsung,56.4,7.0,1,2025-01-16,3,0.04,Midwest,Organic,6.0,4,Yes,East DC,4.0,no
+A11352,C5118,P1014,Sports,NIKE,46.71,12.0,1,May 01 2025,33,0.09, Northeast ,Paid Search,4.0,2,Yes,Central DC,3.0,yes
+A11353,C5528,P1053,Beauty,Dove,77.49,7.0,1,2025-03-14,40,0.21,Northeast,Email,4.0,4,No,East DC,4.0,no
+A11354,C5581,P1049,Beauty,Maybelline,68.19,18.0,1,2025-03-16,3,0.08,South,Paid Search,6.0,3,Yes,West DC,3.0,no
+A11355,C5351,P1067,Sports,Puma,197.0,5.0,1,May 13 2025,35,0.37,Midwest,Social,4.0,5,No,East DC,4.0,no
+A11356,C5225,P1054,Beauty,L'Oreal,14.39,0.0,2,2025-02-10,15,0.17,West,Email,4.0,5,No,Central DC,,yes
+A11357,C5456,P1022,Electronics,Anker,374.69,0.0,1,07/28/2025,15,0.14,South,Social,4.0,2,Yes,East DC,,no
+A11358,C5278,P1048,Home,Cuisinart,304.7,5.0,1,Jun 07 2025,5,,West,Paid Search,4.0,3,Yes,East DC,4.0,no
+A11359,C5019,P1055,Beauty,L'Oreal,25.61,7.0,1,07/30/2025,5,, Northeast ,Social,2.0,4,No,East DC,,no
+A11360,C5285,P1020,Electronics,JBL,139.0,0.0,1,05/23/2025,4,,West,Referral,6.0,2,Yes,East DC,2.0,yes
+A11361,C5504,P1026,Electronics,JBL,445.59,0.07,2,04/03/2025,7,0.16,South,Social,1.0,2,No,Central DC,4.0,yes
+A11362,C5358,P1012,Clothing, H&M ,138.0,21.0,1,2025-07-15,4,,South,Paid Search,2.0,3,no,Central DC,4.0,no
+A11363,C5158,P1079,Sports,Under Armour,157.0,10.0,1,2025-07-31,34,0.38,South,Paid Search,5.0,3,Yes,West DC,3.0,yes
+A11364,C5317,P1057,Beauty,Sephora,,0.0,1,03/19/2025,4,0.07,West,Paid Search,6.0,4,Yes,East DC,4.0,no
+A11365,C5277,P1061,Beauty,Sephora,36.0,0.13,2,Jun 02 2025,13,0.15,South,Email,1.0,2,No,East DC,4.0,no
+A11366,C5142,P1078,Sports,Under Armour,200.0,9.0,1,2025-03-05,9,0.1,Northeast,Organic,7.0,5,Yes,East DC,3.0,no
+A11367,C5449,P1016,Clothing,Levi's,34.78,0.0,1,03/26/2025,45,0.39,Midwest,Organic,6.0,5,No,Central DC,,yes
+A11368,C5390,P1024,Electronics,Samsung,684.0,0.0,1,05/20/2025,27,0.2,Northeast,Referral,3.0,3,No,East DC,4.0,no
+A11369,C5440,P1015,Sports,Adidas,42.65,6.0,2,2025-06-10,45,0.32,South,Social,7.0,5,Yes,East DC,3.0,no
+A11370,C5427,P1021,Electronics,Sony,280.78,10.0,1,Aug 24 2025,2,,Midwest,Social,5.0,3,Yes,East DC,,no
+A11371,C5485,P1013,Clothing,LEVI'S,131.82,4.0,1,Mar 17 2025,43,0.34,Midwest,Organic,7.0,5,Yes,West DC,4.0,yes
+A11372,C5329,P1032,Electronics,Anker,1194.0,0.15,1,01/28/2025,47,0.31,South,Paid Search,4.0,5,No,Central DC,3.0,no
+A11373,C5609,P1046,Home,Dyson,166.0,4.0,1,03/28/2025,4,0.16,West,Organic,5.0,5,No,West DC,5.0,no
+A11374,C5078,P1032,Electronics,Anker,1196.0,0.26,1,Jan 24 2025,4,0.18,West,Referral,7.0,5,Y,West DC,,no
+A11375,C5539,P1049,Beauty,Maybelline,79.05,5.0,1,2025-04-08,24,0.16,south ,Paid Search,6.0,4,Yes,East DC,5.0,no
+A11376,C5436,P1040,Home,KitchenAid,27.21,0.0,1,2025-03-10,50,0.28,Midwest,Organic,5.0,5,No,Central DC,4.0,no
+A11377,C5445,P1011,Clothing, Levi's ,21.0,21.0,1,Jun 10 2025,24,0.31,South,Paid Search,2.0,2,No,East DC,4.0,no
+A11378,C5233,P1019,Electronics,Apple,621.23,0.14,1,2025-09-14,20,0.46,Northeast,Social,0.0,2,No,Central DC,4.0,no
+A11379,C5404,P1043,Home,HomeBasics,222.92,15.0,1,Apr 17 2025,12,0.19,South,Paid Search,5.0,2,Yes,Central DC,,no
+A11380,C5400,P1067,Sports,Puma,212.26,6.0,2,Feb 02 2025,42,0.09,Midwest,Paid Search,1.0,2,N,East DC,3.0,yes
+A11381,C5458,P1073,Sports,Wilson,173.41,12.0,1,Mar 29 2025,16,0.21,northEast,Referral,0.0,2,No,East DC,3.0,yes
+A11382,C5016,P1037,Home,KitchenAid,162.0,0.07,2,Aug 16 2025,0,,West,Organic,7.0,4,Yes,East DC,4.0,yes
+A11383,C5367,P1018,Electronics,JBL,685.89,7.0,1,02/01/2025,7,0.08,Northeast,Email,8.0,3,No,West DC,3.0,no
+A11384,C5133,P1064,Beauty,Nivea,17.55,0.0,2,06/05/2025,13,0.26,West,Organic,4.0,3,Yes,East DC,4.0,no
+A11385,C5471,P1036,Home,HomeBasics,235.26,0.05,1,03/27/2025,40,0.39,northEast, Social ,5.0,3,Yes,West DC,5.0,no
+A11386,C5285,P1060,Beauty,Sephora,71.0,1.0,1,Feb 27 2025,4,,West,Referral,2.0,3,N,West DC,,no
+A11387,C5494,P1052,Beauty,L'Oreal,58.97,0.12,1,05/16/2025,52,0.08,South,Organic,5.0,5,No,Central DC,4.0,no
+A11388,C5398,P1008,CLOTHING,Levi's,115.28,19.0,1,Jan 14 2025,1,0.46,South,Organic,8.0,5,Yes,East DC,,no
+A11389,C5482,P1061,Beauty,Sephora,36.31,0.04,3,05/26/2025,35,0.06,northEast,Social,6.0,3,Yes,East DC,4.0,no
+A11390,C5282,P1037,Home,KitchenAid,158.69,0.08,1,Aug 13 2025,18,0.2,Midwest,Social,2.0,4,no,Central DC,4.0,no
+A11391,C5053,P1031,Electronics,Apple,87.18,6.0,1,Jul 24 2025,31,0.22,South,Email,7.0,5,Yes,Central DC,4.0,no
+A11392,C5499,P1068,Sports,Under Armour,158.0,0.0,2,Feb 08 2025,6,0.15,West,Referral,3.0,5,No,West DC,5.0,no
+A11393,C5208,P1059,Beauty,Sephora,31.88,4.0,1,2025-08-21,2,0.12,Northeast,Social,2.0,2,No,Central DC,4.0,no
+A11394,C5066,P1080,Sports,Adidas,90.81,2.0,1,May 04 2025,34,0.16,Northeast,Paid Search,22.0,5,Yes,West DC,,yes
+A11395,C5267,P1022,Electronics,Anker,354.0,9.0,2,2025-03-28,29,0.18,South,Social,0.0,2,No,Central DC,4.0,no
+A11396,C5118,P1072,Sports,Puma,125.09,16.0,1,Mar 14 2025,33,0.09,Northeast,Paid Search,4.0,2,Yes,West DC,5.0,no
+A11397,C5119,P1067,Sports,Puma,228.93,11.0,1,2025-01-31,40,0.22,West,Email,7.0,4,Yes,East DC,3.0,no
+A11398,C5223,P1036,Home,HomeBasics,231.0,0.13,1,03/31/2025,30,0.3,Midwest,Organic,7.0,5,Yes,East DC,5.0,no
+A11399,C5536,P1012,Clothing, H&M ,132.0,9.0,1,2025-07-31,22,0.37,Midwest,Paid Search,7.0,5,Yes,West DC,,yes
+A11400,C5008,P1042,Home,Cuisinart,100.23,0.05,3,Sep 18 2025,41,0.2, Northeast ,Organic,7.0,5,Yes,East DC,4.0,no
+A11401,C5500,P1052,Beauty,L'Oreal,68.06,0.0,1,Aug 07 2025,38,0.34,Northeast,Social,5.0,3,Yes,West DC,5.0,no
+A11402,C5315,P1050,Beauty,Nivea,99.0,22.0,2,03/04/2025,16,0.33,South,Paid Search,6.0,4,Yes,Central DC,4.0,no
+A11403,C5044,P1025,Electronics,Samsung,219.05,0.0,1,04/08/2025,3,,Midwest,Organic,7.0,5,Yes,East DC,,no
+A11404,C5198,P1017,Electronics,Anker,1007.43,0.0,1,05/09/2025,39,0.28,West,Referral,4.0,2,Yes,West DC,4.0,no
+A11405,C5448,P1073,Sports,Wilson,132.95,0.0,1,2025-06-29,17,0.34,Northeast,Organic,5.0,3,Y,East DC,2.0,yes
+A11406,C5325,P1029,Electronics,JBL,534.02,0.16,1,Jul 27 2025,47,0.16,South,Paid Search,3.0,5,No,West DC,3.0,yes
+A11407,C5157,P1016,Clothing,Levi's,37.95,0.06,1,Mar 30 2025,9,0.44,Northeast,Email,3.0,3,No,East DC,,yes
+A11408,C5334,P1024,Electronics,Samsung,830.01,5.0,1,May 20 2025,30,0.09,West,Referral,3.0,5,No,Central DC,3.0,yes
+A11409,C5498,P1063,Beauty,Sephora,54.0,0.11,1,Aug 18 2025,31,0.34,Midwest,Social,4.0,2,Yes,West DC,4.0,no
+A11410,C5137,P1067,Sports,Puma,250.0,0.0,1,Jun 12 2025,6,0.08,Midwest,Organic,3.0,4,No,Central DC,3.0,yes
+A11411,C5471,P1068,Sports,Under Armour,183.55,14.0,1,05/27/2025,40,0.39,Northeast,social,7.0,5,Yes,East DC,3.0,no
+A11412,C5066,P1047,Home,KitchenAid,84.06,11.0,1,2025-02-07,34,0.16,Northeast,PaidSearch,4.0,2,N,West DC,4.0,no
+A11413,C5097,P1023,Electronics,Samsung,448.42,0.0,1,04/14/2025,33,0.17,South,Social,5.0,4,Yes,East DC,4.0,no
+A11414,C5541,P1048,Home,Cuisinart,321.61,13.0,1,06/13/2025,8,0.33,Northeast,Organic,0.0,2,No,East DC,5.0,no
+A11415,C5587,P1033,Home,HomeBasics,265.0,9.0,1,2025-06-25,3,0.12,Northeast, Organic ,3.0,2,Yes,West DC,5.0,no
+A11416,C5485,P1021,Electronics,Sony,268.38,10.0,1,2025-04-06,43,0.34,Midwest,Organic,1.0,3,No,East DC,4.0,no
+A11417,C5173,P1003,clothing,H&M,98.0,17.0,1,Sep 04 2025,0,0.06,Northeast,Social,6.0,5,Y,West DC,,no
+A11418,C5161,P1058,Beauty,L'Oreal,38.54,4.0,2,2025-07-21,40,0.12,Midwest,Paid Search,5.0,2,Yes,East DC,4.0,no
+A11419,C5021,P1079,Sports,Under Armour,153.81,14.0,1,2025-02-11,16,0.12,Northeast,Referral,7.0,5,Yes,West DC,4.0,no
+A11420,C5050,P1018,Electronics,JBL,719.0,0.27,2,02/28/2025,9,0.16,Midwest,Email,6.0,5,Yes,East DC,5.0,no
+A11421,C5076,P1044,Home,Ikea,106.41,0.17,1,Mar 13 2025,24,0.26,South,Paid Search,3.0,2,yes,East DC,5.0,no
+A11422,C5144,P1028,Electronics,Samsung,65.27,0.0,3,2025-05-07,20,0.25,West,Referral,6.0,2,Yes,East DC,3.0,yes
+A11423,C5374,P1059,Beauty,Sephora,32.94,0.0,1,May 25 2025,2,0.03,Northeast,Organic,1.0,2,no,East DC,,no
+A11424,C5186,P1006, Sports ,Adidas,38.17,0.0,2,Jul 12 2025,28,0.25,South,Organic,1.0,2,No,Central DC,,yes
+A11425,C5104,P1044,Home,Ikea,114.0,0.16,1,Jun 14 2025,3,,South,Referral,5.0,5,No,Central DC,5.0,no
+A11426,C5266,P1038,Home,Cuisinart,46.6,13.0,1,01/13/2025,30,0.23,West,PaidSearch,2.0,2,No,West DC,5.0,no
+A11427,C5425,P1012,Clothing, H&M ,,0.0,1,Apr 16 2025,55,0.11,West,Organic,6.0,5,Yes,West DC,5.0,no
+A11428,C5191,P1009,Clothing,levi's,97.37,0.11,1,03/03/2025,3,,South,Organic,7.0,3,Y,West DC,4.0,yes
+A11429,C5119,P1008,CLOTHING,Levi's,116.46,24.0,1,Feb 26 2025,40,0.22,West,Email,5.0,5,No,East DC,3.0,yes
+A11430,C5403,P1067,Sports,Puma,233.66,0.17,2,Mar 03 2025,15,0.05,South,Email,4.0,4,No,West DC,,no
+A11431,C5267,P1073,Sports,Wilson,159.9,5.0,2,04/23/2025,29,0.18,South, Social ,3.0,2,Yes,West DC,4.0,no
+A11432,C5166,P1028,Electronics,Samsung,62.28,0.0,1,2025-08-16,12,0.34,West,Organic,2.0,2,No,West DC,5.0,no
+A11433,C5412,P1063,Beauty,Sephora,48.92,0.11,1,03/05/2025,3,,Midwest,Paid Search,5.0,5,No,West DC,3.0,no
+A11434,C5263,P1070,Sports,Puma,14.0,0.06,4,03/28/2025,7,0.12,West,Email,3.0,3,N,Central DC,,no
+A11435,C5385,P1029,Electronics,JBL,601.76,14.0,2,2025-07-02,4,0.09,south ,Social,1.0,2,No,Central DC,5.0,no
+A11436,C5397,P1019,Electronics,Apple,626.0,1.0,2,07/02/2025,46,0.19,South,Organic,2.0,4,N,West DC,3.0,no
+A11437,C5391,P1044,Home,Ikea,109.61,0.0,1,2025-07-14,24,0.48,West,Paid Search,5.0,4,Yes,East DC,3.0,no
+A11438,C5409,P1078,Sports,Under Armour,194.5,17.0,1,06/11/2025,6,,West,Social,4.0,4,No,Central DC,3.0,no
+A11439,C5344,P1065,Sports,Under Armour,169.65,12.0,1,Jun 10 2025,65,0.08,South,Email,1.0,4,No,Central DC,3.0,no
+A11440,C5089,P1077,Sports,Puma,33.42,0.01,1,2025-02-13,46,0.24,Northeast,Organic,4.0,5,No,Central DC,4.0,no
+A10169,C5196,P1022,Electronics,Anker,307.89,4.0,1,2025-09-08,39,0.4,Northeast,organic,6.0,3,No,West DC,5.0,no
+A10606,C5175,P1054,Beauty,L'Oreal,11.61,8.0,1,04/29/2025,42,0.16,Northeast,Paid Search,6.0,3,Yes,East DC,5.0,no
+A10549,C5612,P1049,Beauty,Maybelline,71.13,0.11,1,2025-09-25,35,0.18,South,Social,4.0,2,Yes,East DC,,no
+A10066,C5125,P1010,Sports,nike,106.0,0.08,1,2025-03-02,3,,West,Referral,5.0,2,yes,East DC,,no
+A10629,C5221,P1024,Electronics,Samsung,630.0,1.0,2,01/14/2025,23,0.04,Northeast,Paid Search,7.0,5,Yes,West DC,4.0,no
+A10965,C5468,P1049,Beauty,Maybelline,66.9,0.0,1,2025-03-24,6,0.3,Northeast,Organic,3.0,2,Yes,East DC,4.0,no
+A11391,C5053,P1031,Electronics,Apple,87.18,6.0,1,Jul 24 2025,31,0.22,South,Email,7.0,5,Yes,Central DC,4.0,no
+A11423,C5374,P1059,Beauty,Sephora,32.94,0.0,1,May 25 2025,2,0.03,Northeast,Organic,1.0,2,no,East DC,3.0,no
+A11200,C5441,P1010,Sports,nike,103.0,0.2,1,2025-04-01,1,,West,Email,0.0,3,No,West DC,5.0,no
+A10245,C5140,P1044,Home,Ikea,123.57,15.0,1,03/07/2025,40,0.2, West ,Referral,5.0,5,No,Central DC,,no
+A10590,C5503,P1072,Sports,Puma,166.76,0.04,1,05/11/2025,1,0.28,West,Social,7.0,4,Yes,West DC,3.0,no
+A10116,C5159,P1073,Sports,Wilson,167.84,0.0,1,Aug 18 2025,47,0.04,Northeast,Organic,3.0,4,No,Central DC,4.0,no
+A11224,C5053,P1014,Sports,NIKE,49.0,0.21,4,01/09/2025,31,0.22,South,Email,7.0,4,No,East DC,3.0,yes
+A10941,C5047,P1019,Electronics,Apple,576.0,9.0,2,2025-06-13,30,0.22,South,Paid Search,3.0,2,Yes,Central DC,5.0,no
+A10142,C5128,P1058,Beauty,L'Oreal,35.0,13.0,1,08/05/2025,29,0.11,Midwest,Paid Search,5.0,5,No,West DC,4.0,no
+A11306,C5089,P1039,Home,Ikea,166.43,18.0,2,2025-03-21,46,0.24,Northeast,Organic,1.0,4,No,Central DC,4.0,yes
+A10696,C5321,P1054,Beauty,L'Oreal,17.72,17.0,1,May 15 2025,3,0.08,South,Organic,0.0,3,No,Central DC,3.0,no
+A10757,C5078,P1050,Beauty,Nivea,85.0,0.09,1,2025-03-25,4,0.18,West,Referral,3.0,2,Yes,West DC,5.0,no
+A10307,C5591,P1042,Home,Cuisinart,95.0,0.02,1,06/18/2025,60,0.03,Midwest,Social,9.0,3,Yes,West DC,5.0,no
+A10351,C5226,P1051,Beauty,L'Oreal,83.83,1.0,2,2025-07-29,5,0.16,south ,Referral,4.0,2,Yes,Central DC,4.0,no
+A11193,C5361,P1018,Electronics,JBL,921.54,0.09,2,03/05/2025,0,,Midwest,Organic,20.0,5,yes,Central DC,3.0,yes
+A11024,C5475,P1079,Sports,Under Armour,139.0,0.0,1,Sep 20 2025,58,0.03,Midwest,Social,10.0,5,Yes,East DC,3.0,no
+A11141,C5619,P1038,Home,Cuisinart,56.8,0.24,2,Feb 15 2025,10,0.45,West,Email,7.0,4,Yes,East DC,4.0,yes
+A10621,C5366,P1037,Home,KitchenAid,147.58,7.0,1,Jun 19 2025,33,0.21,South,Organic,6.0,3,Yes,East DC,3.0,yes
+A10820,C5263,P1003,clothing,H&M,118.49,12.0,1,2025-03-22,7,0.12,West,Email,4.0,3,Yes,East DC,,no
+A10747,C5541,P1048,Home,Cuisinart,273.09,0.1,1,2025-05-13,8,0.33,Northeast,Organic,6.0,3,Yes,Central DC,4.0,no
+A10655,C5410,P1027,Electronics,Anker,579.0,5.0,1,Sep 16 2025,0,0.1,midwest,Paid Search,22.0,3,Yes,West DC,3.0,yes
+A10416,C5290,P1017,Electronics,Anker,836.27,0.11,1,03/24/2025,19,0.14,South,Paid Search,4.0,5,No,Central DC,,no
+A10052,C5414,P1002,clothing,Levi's,132.0,16.0,1,Jul 26 2025,14,0.03,South, Email ,6.0,4,Y,West DC,4.0,no
+A10271,C5281,P1076,Sports,Puma,97.0,0.23,1,2025-03-04,15,0.11,Northeast,Email,8.0,5,Yes,West DC,,no
+A10895,C5389,P1023,Electronics,Samsung,383.05,0.04,1,2025-01-17,32,0.28,Midwest,Social,4.0,4,No,Central DC,,no
+A11114,C5399,P1071,Sports,Adidas,171.5,0.0,2,06/04/2025,25,0.32,Midwest,Referral,5.0,3,Yes,East DC,4.0,no
+A10980,C5402,P1078,Sports,Under Armour,192.58,11.0,1,2025-07-05,4,,Northeast,Social,3.0,4,No,West DC,4.0,no
+A10637,C5552,P1054,Beauty,L'Oreal,15.59,0.16,2,2025-01-12,51,0.17,West,Paid Search,1.0,5,No,West DC,5.0,no
+A10536,C5481,P1024,Electronics,Samsung,,0.01,2,Jul 22 2025,1,,Midwest,Email,4.0,4,N,East DC,5.0,no
+A10848,C5416,P1079,Sports,Under Armour,150.92,0.0,1,2025-04-21,48,0.12,South,Referral,4.0,5,Yes,East DC,4.0,no
+A10050,C5116,P1057,Beauty,Sephora,38.58,0.0,3,07/25/2025,17,0.05,West,Organic,3.0,4,No,Central DC,3.0,no
+A10275,C5247,P1031,Electronics,Apple,83.0,0.0,2,03/21/2025,0,,South,Organic,5.0,5,No,Central DC,3.0,no
+A11160,C5605,P1054,Beauty,L'Oreal,17.06,0.01,1,01/02/2025,29,0.32,West,Referral,2.0,3,No,West DC,4.0,no
+A10030,C5387,P1074,Sports,Nike,182.66,0.19,1,Apr 17 2025,45,0.22,Midwest,Paid Search,2.0,3,N,Central DC,,no
+A10311,C5551,P1046,Home,Dyson,195.46,12.0,1,06/08/2025,37,0.18,South,Social,3.0,3,No,East DC,4.0,yes
+A11081,C5317,P1035,Home,HomeBasics,46.0,0.0,1,2025-02-08,4,0.07,West,Paid Search,3.0,4,no,Central DC,,yes
+A10431,C5202,P1074,Sports,Nike,183.83,0.15,1,07/05/2025,29,0.14,West,Social,6.0,4,Y,East DC,3.0,no
+A10276,C5367,P1077,Sports,Puma,,0.0,2,08/02/2025,7,0.08,Northeast,Email,7.0,4,Yes,West DC,4.0,no
+A10773,C5494,P1048,Home,Cuisinart,388.0,0.23,1,2025-01-21,52,0.08,South,Organic,6.0,5,Yes,Central DC,5.0,no
+A11330,C5317,P1002,clothing,Levi's,120.88,10.0,1,07/26/2025,4,0.07,West,Paid Search,1.0,2,N,West DC,5.0,no
+A10068,C5288,P1011,Clothing, Levi's ,22.05,0.14,2,07/01/2025,17,0.12,South,Paid Search,4.0,4,no,West DC,3.0,yes
+A10241,C5177,P1056,Beauty,Dove,13.03,0.06,1,Jul 08 2025,3,,Midwest,Referral,6.0,3,Yes,East DC,,yes
+A11417,C5173,P1003,clothing,H&M,98.0,17.0,1,Sep 04 2025,0,0.06,Northeast,Social,6.0,5,Y,West DC,4.0,no
+A10325,C5115,P1068,Sports,Under Armour,168.73,12.0,1,06/27/2025,24,0.3,midwest,Social,4.0,3,Yes,West DC,5.0,yes
+A11106,C5408,P1073,Sports,Wilson,175.32,0.2,1,2025-02-05,41,0.21,South,Organic,2.0,2,No,West DC,5.0,no
+A10598,C5097,P1070,Sports,Puma,12.44,0.25,1,Sep 16 2025,33,0.17,South,Social,3.0,5,No,Central DC,,yes
+A11377,C5445,P1011,Clothing, Levi's ,21.0,21.0,1,Jun 10 2025,24,0.31,South,Paid Search,2.0,2,No,East DC,3.0,no
+A11174,C5014,P1013,Clothing,LEVI'S,124.55,0.11,1,2025-08-30,44,0.31,South,Social,4.0,4,No,East DC,5.0,no
+A10661,C5522,P1067,Sports,Puma,208.0,0.0,1,2025-03-08,3,,West,Email,2.0,3,No,West DC,5.0,no
+A10910,C5499,P1018,Electronics,JBL,713.57,0.0,2,05/15/2025,6,0.15,West,Referral,6.0,3,Yes,East DC,5.0,no
+A10429,C5589,P1027,Electronics,Anker,437.0,10.0,1,Feb 17 2025,31,0.19,Midwest,Referral,3.0,3,No,East DC,,no
+A11076,C5404,P1020,Electronics,JBL,146.0,0.02,1,Aug 07 2025,12,0.19,South,Paid Search,6.0,4,Yes,East DC,4.0,no
+A10975,C5087,P1039,Home,Ikea,191.47,0.0,1,08/14/2025,38,0.07,South,Organic,2.0,3,N,East DC,5.0,no
+A10124,C5334,P1048,Home,Cuisinart,301.43,4.0,1,Jan 18 2025,30,0.09,West,referral ,30.0,2,Yes,Central DC,4.0,no
