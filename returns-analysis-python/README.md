@@ -90,7 +90,6 @@ These are starting points for investigation and testing, not proven solutions.
 ## Files
 
 - `returns_analysis.ipynb`: full analysis with code, charts, and written interpretation
-- `images/`: charts used in this README
 
 ## Author
 
